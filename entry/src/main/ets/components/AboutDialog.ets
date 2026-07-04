@@ -21,8 +21,7 @@ export struct AboutDialog {
               .fontSize(15)
               .fontColor('#6b6585')
               .textAlign(TextAlign.Center)
-              .width(32)
-              .height(32)
+              .width(32).height(32)
               .borderRadius(16)
               .backgroundColor('#f0eef7')
               .onClick(() => this.onClose())
@@ -37,7 +36,7 @@ export struct AboutDialog {
 
           Text('智慧闯关')
             .fontSize(22)
-            .fontWeight(FontWeight.Black)
+            .fontWeight(FontWeight.Bold)
             .fontColor('#2d2654')
             .margin({ bottom: 4 })
 

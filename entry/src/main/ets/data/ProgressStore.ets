@@ -23,7 +23,6 @@ export class ProgressStore {
     return ProgressStore.instance!;
   }
 
-  /** 初始化 Preferences */
   async init(): Promise<void> {
     if (this.prefs) {
       return;
@@ -35,8 +34,6 @@ export class ProgressStore {
       console.error(`[ProgressStore] Init failed: ${JSON.stringify(e)}`);
     }
   }
-
-  // ====== 用户资料 ======
 
   async loadProfile(): Promise<UserProfile> {
     if (!this.prefs) return createDefaultProfile();
@@ -60,8 +57,6 @@ export class ProgressStore {
       console.error(`[ProgressStore] Save profile failed: ${JSON.stringify(e)}`);
     }
   }
-
-  // ====== 用户进度 ======
 
   async loadProgress(): Promise<UserProgress> {
     if (!this.prefs) return createDefaultProgress();
@@ -87,8 +82,6 @@ export class ProgressStore {
     }
   }
 
-  // ====== 赛季信息 ======
-
   async loadSeasonInfo(): Promise<SeasonInfo> {
     if (!this.prefs) return createDefaultSeasonInfo();
     try {
@@ -112,18 +105,14 @@ export class ProgressStore {
     }
   }
 
-  // ====== 辅助 ======
-
-  /** 重置进度（赛季切换时调用） */
   async resetProgress(keepStats: boolean): Promise<UserProgress> {
     const old = await this.loadProgress();
     const fresh = createDefaultProgress();
     if (keepStats) {
-      // 累计统计保留，段位进度重置
       fresh.totalCorrect = old.totalCorrect;
       fresh.totalWrong = old.totalWrong;
       fresh.bestCombo = old.bestCombo;
-      fresh.reviveCards = old.reviveCards; // 复活卡不重置
+      fresh.reviveCards = old.reviveCards;
       fresh.lastReviveDate = old.lastReviveDate;
       fresh.lastShareDate = old.lastShareDate;
       fresh.selectedCategories = old.selectedCategories;
@@ -132,9 +121,26 @@ export class ProgressStore {
     return fresh;
   }
 
-  /** 合并默认值，防止旧数据缺字段 */
   private mergeDefaults(progress: UserProgress): UserProgress {
     const def = createDefaultProgress();
-    return { ...def, ...progress };
+    const result: UserProgress = {
+      currentStage: progress.currentStage ?? def.currentStage,
+      currentQuestionIndex: progress.currentQuestionIndex ?? def.currentQuestionIndex,
+      unlockedStage: progress.unlockedStage ?? def.unlockedStage,
+      totalCorrect: progress.totalCorrect ?? def.totalCorrect,
+      totalWrong: progress.totalWrong ?? def.totalWrong,
+      bestCombo: progress.bestCombo ?? def.bestCombo,
+      reviveCards: progress.reviveCards ?? def.reviveCards,
+      lastReviveDate: progress.lastReviveDate ?? def.lastReviveDate,
+      lastShareDate: progress.lastShareDate ?? def.lastShareDate,
+      selectedCategories: progress.selectedCategories ?? def.selectedCategories,
+      stageCorrectCount: progress.stageCorrectCount ?? def.stageCorrectCount,
+      currentCombo: progress.currentCombo ?? def.currentCombo,
+      stageStartTime: progress.stageStartTime ?? def.stageStartTime,
+      reviveUsedInStage: progress.reviveUsedInStage ?? def.reviveUsedInStage,
+      bestComboInStage: progress.bestComboInStage ?? def.bestComboInStage,
+      clearedStages: progress.clearedStages ?? def.clearedStages
+    };
+    return result;
   }
 }

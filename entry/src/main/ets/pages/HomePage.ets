@@ -1,10 +1,9 @@
 /**
  * 首页 - 段位地图
  */
-import { STAGES, getStageById, getStageIndex, StageConfig } from '../model/Stage';
+import { STAGES, getStageById, StageConfig } from '../model/Stage';
 import { UserProgress, UserProfile } from '../model/UserProgress';
 import { SeasonInfo } from '../model/SeasonInfo';
-import { StageId } from '../utils/Constants';
 import { SettingsDialog } from '../components/SettingsDialog';
 import { EditProfileDialog } from '../components/EditProfileDialog';
 import { AboutDialog } from '../components/AboutDialog';
@@ -14,15 +13,15 @@ import { router } from '@kit.ArkUI';
 @Entry
 @Component
 struct HomePage {
-  @State progress: UserProgress = AppStorage.get('progress') as UserProgress;
-  @State profile: UserProfile = AppStorage.get('profile') as UserProfile;
-  @State seasonInfo: SeasonInfo = AppStorage.get('seasonInfo') as SeasonInfo;
+  @State progress: UserProgress = (AppStorage.get('progress') as UserProgress) ?? createDefaultProgress();
+  @State profile: UserProfile = (AppStorage.get('profile') as UserProfile) ?? createDefaultProfile();
+  @State seasonInfo: SeasonInfo = (AppStorage.get('seasonInfo') as SeasonInfo) ?? createDefaultSeasonInfo();
   @State showSettings: boolean = false;
   @State showEdit: boolean = false;
   @State showAbout: boolean = false;
   @State showSeasonDialog: boolean = false;
 
-  aboutToAppear() {
+  aboutToAppear(): void {
     const p = AppStorage.get('progress') as UserProgress;
     const pr = AppStorage.get('profile') as UserProfile;
     const si = AppStorage.get('seasonInfo') as SeasonInfo;
@@ -42,11 +41,29 @@ struct HomePage {
     return 'locked';
   }
 
-  private onStageClick(stage: StageConfig) {
+  private onStageClick(stage: StageConfig): void {
     const status = this.getStageStatus(stage);
     if (status === 'current' || status === 'cleared') {
-      router.pushUrl({ url: 'pages/AnswerPage' });
+      try {
+        router.pushUrl({ url: 'pages/AnswerPage' });
+      } catch (e) {
+        console.error(`router pushUrl failed: ${JSON.stringify(e)}`);
+      }
     }
+  }
+
+  private getStatusText(stage: StageConfig): string {
+    const status = this.getStageStatus(stage);
+    if (status === 'cleared') return '✓ 已通关';
+    if (status === 'current') return `进行中 · ${this.progress.stageCorrectCount}/${stage.count}`;
+    return '未解锁';
+  }
+
+  private getStatusColor(stage: StageConfig): string {
+    const status = this.getStageStatus(stage);
+    if (status === 'cleared') return '#00d9a3';
+    if (status === 'current') return '#7c5cf0';
+    return '#b8b3d0';
   }
 
   build() {
@@ -97,7 +114,7 @@ struct HomePage {
             Row({ space: 10 }) {
               Text(`S${this.seasonInfo.seasonId} 赛季`)
                 .fontSize(13)
-                .fontWeight(FontWeight.Black)
+                .fontWeight(FontWeight.Bold)
                 .fontColor('#2d2654')
                 .padding({ left: 10, right: 10, top: 4, bottom: 4 })
                 .borderRadius(8)
@@ -119,7 +136,7 @@ struct HomePage {
             .backgroundColor('rgba(255,255,255,0.16)')
             .margin({ bottom: 16 })
 
-            // 主卡片：当前段位
+            // 主卡片
             Row({ space: 18 }) {
               Text(getStageById(this.progress.currentStage).icon)
                 .fontSize(34)
@@ -131,11 +148,11 @@ struct HomePage {
               Column() {
                 Text(`${getStageById(this.progress.currentStage).name}段位`)
                   .fontSize(20)
-                  .fontWeight(FontWeight.Black)
+                  .fontWeight(FontWeight.Bold)
                   .fontColor('#2d2654')
                   .margin({ bottom: 4 })
 
-                Text(`第 ${this.progress.stageCorrectCount + 1}/${getStageById(this.progress.currentStage).count} 题 · 连续答对 ${this.progress.stageCorrectCount} 题`)
+                Text(`第 ${this.progress.stageCorrectCount + 1}/${getStageById(this.progress.currentStage).count} 题`)
                   .fontSize(13)
                   .fontColor('#6b6585')
                   .margin({ bottom: 8 })
@@ -152,10 +169,11 @@ struct HomePage {
 
               Row({ space: 4 }) {
                 Text('💊')
+                  .fontSize(13)
                 Text(`${this.progress.reviveCards}`)
+                  .fontSize(13)
+                  .fontWeight(FontWeight.Bold)
               }
-              .fontSize(13)
-              .fontWeight(FontWeight.Bold)
               .fontColor('#e8336e')
               .padding({ left: 12, right: 12, top: 6, bottom: 6 })
               .borderRadius(10)
@@ -185,13 +203,11 @@ struct HomePage {
 
           // ====== 段位地图列表 ======
           Column({ space: 10 }) {
-            Row({ space: 8 }) {
-              Text('🗺️ 闯关地图')
-                .fontSize(18)
-                .fontWeight(FontWeight.Black)
-                .fontColor('#2d2654')
-            }
-            .margin({ bottom: 4 })
+            Text('🗺️ 闯关地图')
+              .fontSize(18)
+              .fontWeight(FontWeight.Bold)
+              .fontColor('#2d2654')
+              .margin({ bottom: 4 })
 
             Text('通关每个阶段，冲击王者段位')
               .fontSize(13)
@@ -210,8 +226,11 @@ struct HomePage {
       .width('100%')
       .height('100%')
 
-      // ====== 弹窗 ======
-      SettingsDialog({ show: this.showSettings, onClose: () => { this.showSettings = false; }, onAbout: () => { this.showSettings = false; setTimeout(() => { this.showAbout = true; }, 200); } })
+      SettingsDialog({
+        show: this.showSettings,
+        onClose: () => { this.showSettings = false; },
+        onAbout: () => { this.showSettings = false; setTimeout(() => { this.showAbout = true; }, 200); }
+      })
       EditProfileDialog({
         show: this.showEdit,
         currentName: this.profile.name,
@@ -240,7 +259,7 @@ struct HomePage {
   StatMini(icon: string, value: string, label: string) {
     Column({ space: 4 }) {
       Text(icon).fontSize(20)
-      Text(value).fontSize(18).fontWeight(FontWeight.Black).fontColor('#2d2654')
+      Text(value).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
       Text(label).fontSize(10).fontColor('#b8b3d0')
     }
     .layoutWeight(1)
@@ -253,7 +272,6 @@ struct HomePage {
   @Builder
   StageItem(stage: StageConfig) {
     Row({ space: 16 }) {
-      // 段位圆形图标
       Stack() {
         Text(stage.icon)
           .fontSize(24)
@@ -262,7 +280,9 @@ struct HomePage {
           .borderRadius(26)
           .borderWidth(3)
           .borderColor('#ffffff')
-          .linearGradient(this.getStageStatus(stage) === 'locked' ? { angle: 0, colors: [['#eceaf5', 0], ['#eceaf5', 1]] } : { angle: 135, colors: stage.gradientColors })
+          .linearGradient(this.getStageStatus(stage) === 'locked'
+            ? { angle: 0, colors: [['#eceaf5', 0], ['#eceaf5', 1]] }
+            : { angle: 135, colors: stage.gradientColors })
       }
       .width(52).height(52)
 
@@ -319,24 +339,12 @@ struct HomePage {
     .backgroundColor('#ffffff')
     .shadow({ radius: 20, color: 'rgba(124,92,240,0.06)', offsetX: 0, offsetY: 4 })
     .borderWidth(this.getStageStatus(stage) === 'current' ? 0 : 0)
-    .borderLeftWidth(this.getStageStatus(stage) === 'current' ? 5 : 0)
     .borderColor('#7c5cf0')
     .onClick(() => this.onStageClick(stage))
   }
-
-  private getStatusText(stage: StageConfig): string {
-    const status = this.getStageStatus(stage);
-    if (status === 'cleared') return '✓ 已通关';
-    if (status === 'current') return `进行中 · ${this.progress.stageCorrectCount}/${stage.count}`;
-    return '未解锁';
-  }
-
-  private getStatusColor(stage: StageConfig): string {
-    const status = this.getStageStatus(stage);
-    if (status === 'cleared') return '#00d9a3';
-    if (status === 'current') return '#7c5cf0';
-    return '#b8b3d0';
-  }
 }
+
+import { createDefaultProgress, createDefaultProfile } from '../model/UserProgress';
+import { createDefaultSeasonInfo } from '../model/SeasonInfo';
 
 export default HomePage;

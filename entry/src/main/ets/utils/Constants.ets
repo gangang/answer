@@ -11,27 +11,33 @@ export type QuestionType = 'single' | 'multi' | 'judge';
 /** 阶段 ID */
 export type StageId = 'bronze' | 'silver' | 'gold' | 'platinum' | 'diamond' | 'king';
 
-/** 分类显示名 */
-export const CATEGORY_NAMES: Record<Category, string> = {
-  history: '历史人文',
-  literature: '文学典籍',
-  math: '数理逻辑',
-  geo: '地理常识',
-  entertainment: '影视娱乐',
-  life: '生活常识',
-  science: '科学百科',
-};
+/** 获取分类显示名 */
+export function getCategoryName(cat: Category): string {
+  switch (cat) {
+    case 'history': return '历史人文';
+    case 'literature': return '文学典籍';
+    case 'math': return '数理逻辑';
+    case 'geo': return '地理常识';
+    case 'entertainment': return '影视娱乐';
+    case 'life': return '生活常识';
+    case 'science': return '科学百科';
+    default: return '';
+  }
+}
 
-/** 分类图标 */
-export const CATEGORY_ICONS: Record<Category, string> = {
-  history: '🏛',
-  literature: '📚',
-  math: '🔢',
-  geo: '🌍',
-  entertainment: '🎬',
-  life: '🚗',
-  science: '🔬',
-};
+/** 获取分类图标 */
+export function getCategoryIcon(cat: Category): string {
+  switch (cat) {
+    case 'history': return '🏛';
+    case 'literature': return '📚';
+    case 'math': return '🔢';
+    case 'geo': return '🌍';
+    case 'entertainment': return '🎬';
+    case 'life': return '🚗';
+    case 'science': return '🔬';
+    default: return '';
+  }
+}
 
 /** 所有分类列表 */
 export const ALL_CATEGORIES: Category[] = ['history', 'literature', 'math', 'geo', 'entertainment', 'life', 'science'];

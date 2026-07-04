@@ -25,8 +25,7 @@ export struct SeasonStartDialog {
               .fontSize(15)
               .fontColor('#ffffff')
               .textAlign(TextAlign.Center)
-              .width(32)
-              .height(32)
+              .width(32).height(32)
               .borderRadius(16)
               .backgroundColor('rgba(255,255,255,0.3)')
               .onClick(() => this.onClose())
@@ -35,14 +34,13 @@ export struct SeasonStartDialog {
           .justifyContent(FlexAlign.End)
           .padding({ right: 14, top: 14 })
 
-          // 庆祝区
           Column() {
             Text('🎉')
               .fontSize(56)
               .margin({ bottom: 8 })
             Text('新赛季开始！')
               .fontSize(24)
-              .fontWeight(FontWeight.Black)
+              .fontWeight(FontWeight.Bold)
               .fontColor('#ffffff')
               .margin({ bottom: 4 })
             Text(`S${this.seasonInfo.seasonId} 已正式开启`)

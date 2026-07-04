@@ -1,7 +1,7 @@
 /**
  * 阶段通关弹窗 + 分享卡片
  */
-import { StageConfig, STAGE_SLOGANS, getNextStage } from '../model/Stage';
+import { StageConfig, getStageSlogan, getNextStage } from '../model/Stage';
 import { UserProgress } from '../model/UserProgress';
 
 @Component
@@ -28,7 +28,7 @@ export struct StageClearDialog {
 
   private getSlogan(): string {
     if (!this.clearedStage) return '';
-    return STAGE_SLOGANS[this.clearedStage.id] ?? '';
+    return getStageSlogan(this.clearedStage.id);
   }
 
   build() {
@@ -46,8 +46,7 @@ export struct StageClearDialog {
               .fontSize(15)
               .fontColor('#ffffff')
               .textAlign(TextAlign.Center)
-              .width(32)
-              .height(32)
+              .width(32).height(32)
               .borderRadius(16)
               .backgroundColor('rgba(255,255,255,0.3)')
               .onClick(() => this.onClose())
@@ -63,7 +62,7 @@ export struct StageClearDialog {
               .margin({ bottom: 8 })
             Text('恭喜通关！')
               .fontSize(24)
-              .fontWeight(FontWeight.Black)
+              .fontWeight(FontWeight.Bold)
               .fontColor('#ffffff')
               .margin({ bottom: 4 })
             Text(`${this.clearedStage.name}段位已完成`)
@@ -113,7 +112,7 @@ export struct StageClearDialog {
           }
           .padding({ left: 24, right: 24, bottom: 24 })
 
-          // 分享卡片预览
+          // 分享卡片
           Column() {
             Text('🏆 智慧闯关 · 通关成就')
               .fontSize(13)
@@ -124,7 +123,7 @@ export struct StageClearDialog {
               .margin({ bottom: 8 })
             Text(`${this.clearedStage.name}段位`)
               .fontSize(22)
-              .fontWeight(FontWeight.Black)
+              .fontWeight(FontWeight.Bold)
               .fontColor('#ffffff')
               .margin({ bottom: 16 })
 
@@ -232,7 +231,7 @@ export struct StageClearDialog {
   StatCard(icon: string, value: string, label: string) {
     Column({ space: 4 }) {
       Text(icon).fontSize(20)
-      Text(value).fontSize(18).fontWeight(FontWeight.Black).fontColor('#2d2654')
+      Text(value).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
       Text(label).fontSize(11).fontColor('#b8b3d0')
     }
     .layoutWeight(1)

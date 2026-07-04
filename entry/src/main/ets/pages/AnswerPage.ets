@@ -3,9 +3,9 @@
  */
 import { router } from '@kit.ArkUI';
 import { Question } from '../model/Question';
-import { UserProgress } from '../model/UserProgress';
-import { getStageById, getNextStage, STAGE_SLOGANS, StageConfig } from '../model/Stage';
-import { StageId, Category, DAILY_REVIVE_CARDS, SHARE_REVIVE_CARDS } from '../utils/Constants';
+import { UserProgress, createDefaultProgress } from '../model/UserProgress';
+import { getStageById, getNextStage, StageConfig } from '../model/Stage';
+import { StageId, Category, SHARE_REVIVE_CARDS } from '../utils/Constants';
 import { QuestionRepository } from '../data/QuestionRepository';
 import { ProgressStore } from '../data/ProgressStore';
 import { SeasonManager } from '../data/SeasonManager';
@@ -17,12 +17,12 @@ import { StageClearDialog } from '../components/StageClearDialog';
 @Entry
 @Component
 struct AnswerPage {
-  @State progress: UserProgress = AppStorage.get('progress') as UserProgress;
+  @State progress: UserProgress = (AppStorage.get('progress') as UserProgress) ?? createDefaultProgress();
   @State currentQuestion: Question | null = null;
   @State questionList: Question[] = [];
   @State selectedOptions: number[] = [];
   @State submitted: boolean = false;
-  @State optionStates: number[] = []; // 0=normal, 1=selected, 2=correct, 3=wrong
+  @State optionStates: number[] = [];
   @State showExplanation: boolean = false;
   @State showFailDialog: boolean = false;
   @State showClearDialog: boolean = false;
@@ -39,7 +39,7 @@ struct AnswerPage {
   private stageStartTime: number = 0;
   private questionRepo: QuestionRepository = QuestionRepository.getInstance();
 
-  aboutToAppear() {
+  aboutToAppear(): void {
     const p = AppStorage.get('progress') as UserProgress;
     if (p) {
       this.progress = p;
@@ -47,30 +47,26 @@ struct AnswerPage {
     this.initStage();
   }
 
-  aboutToDisappear() {
+  aboutToDisappear(): void {
     this.stopTimer();
   }
 
-  private async initStage() {
+  private async initStage(): Promise<void> {
     await this.questionRepo.load();
     const stage = getStageById(this.progress.currentStage);
     this.totalTime = stage.timeLimit;
     this.stageStartTime = this.progress.stageStartTime > 0 ? this.progress.stageStartTime : Date.now();
 
-    // 获取题目列表
     this.questionList = this.questionRepo.getQuestions(this.progress.currentStage, this.progress.selectedCategories as Category[]);
     if (this.questionList.length === 0) {
-      // 兜底：获取该阶段所有题
       this.questionList = this.questionRepo.getQuestions(this.progress.currentStage);
     }
-
     this.loadQuestion();
   }
 
-  private loadQuestion() {
+  private loadQuestion(): void {
     const idx = this.progress.currentQuestionIndex;
     if (idx >= this.questionList.length) {
-      // 题目不够，重新洗牌
       this.questionList = this.questionRepo.getQuestions(this.progress.currentStage, this.progress.selectedCategories as Category[]);
       this.progress.currentQuestionIndex = 0;
     }
@@ -84,7 +80,7 @@ struct AnswerPage {
     this.startTimer();
   }
 
-  private startTimer() {
+  private startTimer(): void {
     this.stopTimer();
     this.timerId = setInterval(() => {
       this.timeLeft--;
@@ -100,14 +96,14 @@ struct AnswerPage {
     }, 1000);
   }
 
-  private stopTimer() {
+  private stopTimer(): void {
     if (this.timerId !== -1) {
       clearInterval(this.timerId);
       this.timerId = -1;
     }
   }
 
-  private onTimeout() {
+  private onTimeout(): void {
     this.submitted = true;
     this.markAnswers();
     setTimeout(() => {
@@ -115,41 +111,47 @@ struct AnswerPage {
     }, 1000);
   }
 
-  private toggleOption(index: number) {
+  private toggleOption(index: number): void {
     if (this.submitted || !this.currentQuestion) return;
     if (this.currentQuestion.type === 'single' || this.currentQuestion.type === 'judge') {
       this.selectedOptions = [index];
     } else {
       if (this.selectedOptions.includes(index)) {
-        this.selectedOptions = this.selectedOptions.filter(i => i !== index);
+        this.selectedOptions = this.selectedOptions.filter((i: number) => i !== index);
       } else {
-        this.selectedOptions = [...this.selectedOptions, index];
+        this.selectedOptions.push(index);
       }
     }
     this.updateOptionStates();
 
-    // 单选和判断题直接提交
     if (this.currentQuestion.type === 'single' || this.currentQuestion.type === 'judge') {
       setTimeout(() => this.submitAnswer(), 200);
     }
   }
 
-  private updateOptionStates() {
+  private updateOptionStates(): void {
     if (!this.currentQuestion) return;
-    this.optionStates = this.currentQuestion.options.map((_, i) => {
-      return this.selectedOptions.includes(i) ? 1 : 0;
-    });
+    const states: number[] = [];
+    for (let i = 0; i < this.currentQuestion.options.length; i++) {
+      states.push(this.selectedOptions.includes(i) ? 1 : 0);
+    }
+    this.optionStates = states;
   }
 
-  private submitAnswer() {
+  private submitAnswer(): void {
     if (this.submitted || this.selectedOptions.length === 0 || !this.currentQuestion) return;
     this.submitted = true;
     this.stopTimer();
     this.markAnswers();
 
-    const correctSet = new Set(this.currentQuestion.answer);
-    const selectedSet = new Set(this.selectedOptions);
-    const isCorrect = correctSet.size === selectedSet.size && [...correctSet].every(i => selectedSet.has(i));
+    const correctSet = new Set<number>(this.currentQuestion.answer);
+    const selectedSet = new Set<number>(this.selectedOptions);
+    let isCorrect = correctSet.size === selectedSet.size;
+    if (isCorrect) {
+      correctSet.forEach((v: number) => {
+        if (!selectedSet.has(v)) isCorrect = false;
+      });
+    }
 
     if (isCorrect) {
       this.onCorrect();
@@ -160,20 +162,21 @@ struct AnswerPage {
     }
   }
 
-  private markAnswers() {
+  private markAnswers(): void {
     if (!this.currentQuestion) return;
-    this.optionStates = this.currentQuestion.options.map((_, i) => {
-      const isCorrect = this.currentQuestion!.answer.includes(i);
+    const states: number[] = [];
+    for (let i = 0; i < this.currentQuestion.options.length; i++) {
+      const isCorrect = this.currentQuestion.answer.includes(i);
       const isSelected = this.selectedOptions.includes(i);
-      if (isCorrect) return 2;
-      if (isSelected) return 3;
-      return 0;
-    });
+      if (isCorrect) states.push(2);
+      else if (isSelected) states.push(3);
+      else states.push(0);
+    }
+    this.optionStates = states;
     this.showExplanation = true;
   }
 
-  private async onCorrect() {
-    // 更新进度
+  private onCorrect(): void {
     this.progress.stageCorrectCount++;
     this.progress.currentCombo++;
     this.progress.totalCorrect++;
@@ -185,20 +188,17 @@ struct AnswerPage {
       this.progress.bestComboInStage = this.progress.currentCombo;
     }
 
-    // 连击徽章
     if (this.progress.currentCombo >= 3 && this.progress.currentCombo % 3 === 0) {
       this.showComboBadge = true;
       setTimeout(() => { this.showComboBadge = false; }, 1500);
     }
 
-    // 检查阶段通关
     const stage = getStageById(this.progress.currentStage);
     if (this.progress.stageCorrectCount >= stage.count) {
-      await this.onStageClear();
+      this.onStageClear();
       return;
     }
 
-    // Toast → 下一题
     this.toastShow = true;
     setTimeout(() => {
       this.toastShow = false;
@@ -208,16 +208,14 @@ struct AnswerPage {
     }, 1200);
   }
 
-  private async onStageClear() {
+  private onStageClear(): void {
     const stage = getStageById(this.progress.currentStage);
     this.clearedStage = stage;
 
-    // 记录通关
     if (!this.progress.clearedStages.includes(stage.id)) {
       this.progress.clearedStages.push(stage.id);
     }
 
-    // 计算用时
     const elapsed = Date.now() - this.stageStartTime;
     const minutes = Math.floor(elapsed / 60000);
     const seconds = Math.floor((elapsed % 60000) / 1000);
@@ -227,7 +225,7 @@ struct AnswerPage {
     this.showClearDialog = true;
   }
 
-  private useRevive() {
+  private useRevive(): void {
     if (this.progress.reviveCards <= 0) return;
     this.progress.reviveCards--;
     this.progress.reviveUsedInStage++;
@@ -242,7 +240,7 @@ struct AnswerPage {
     this.startTimer();
   }
 
-  private restartStage() {
+  private restartStage(): void {
     this.showFailDialog = false;
     this.progress.stageCorrectCount = 0;
     this.progress.currentCombo = 0;
@@ -256,7 +254,7 @@ struct AnswerPage {
     this.loadQuestion();
   }
 
-  private continueNextStage() {
+  private continueNextStage(): void {
     this.showClearDialog = false;
     const next = getNextStage(this.progress.currentStage);
     if (next) {
@@ -271,12 +269,11 @@ struct AnswerPage {
       this.saveProgress();
       this.initStage();
     } else {
-      // 全部通关
-      router.back();
+      try { router.back(); } catch (e) { console.error(`router back failed: ${JSON.stringify(e)}`); }
     }
   }
 
-  private saveProgress() {
+  private saveProgress(): void {
     AppStorage.setOrCreate('progress', this.progress);
     const store = ProgressStore.getInstance();
     store.saveProgress(this.progress);
@@ -284,18 +281,49 @@ struct AnswerPage {
 
   private getCorrectAnswerText(): string {
     if (!this.currentQuestion) return '';
-    return this.currentQuestion.answer.map(i => this.currentQuestion!.options[i]).join('、');
+    const parts: string[] = [];
+    for (const i of this.currentQuestion.answer) {
+      parts.push(this.currentQuestion.options[i]);
+    }
+    return parts.join('、');
   }
 
   private getSelectedText(): string {
     if (!this.currentQuestion) return '';
-    return this.selectedOptions.map(i => this.currentQuestion!.options[i]).join('、');
+    const parts: string[] = [];
+    for (const i of this.selectedOptions) {
+      parts.push(this.currentQuestion.options[i]);
+    }
+    return parts.join('、');
+  }
+
+  private getTypeLabel(type: string): string {
+    switch (type) {
+      case 'single': return '📝 单选题';
+      case 'multi': return '📝 多选题';
+      case 'judge': return '✓✗ 判断题';
+      default: return '📝';
+    }
+  }
+
+  private handleShare(): void {
+    const today = SeasonManager.getToday();
+    if (this.progress.lastShareDate !== today) {
+      this.progress.lastShareDate = today;
+      this.progress.reviveCards += SHARE_REVIVE_CARDS;
+      this.saveProgress();
+    }
+  }
+
+  private goBack(): void {
+    this.saveProgress();
+    try { router.back(); } catch (e) { console.error(`router back failed: ${JSON.stringify(e)}`); }
   }
 
   build() {
     Stack() {
       Column() {
-        // ====== 顶部栏 ======
+        // 顶部栏
         Row() {
           Text('‹')
             .fontSize(20)
@@ -304,7 +332,7 @@ struct AnswerPage {
             .textAlign(TextAlign.Center)
             .borderRadius(18)
             .backgroundColor('#f5f3ff')
-            .onClick(() => { this.saveProgress(); router.back(); })
+            .onClick(() => this.goBack())
 
           Text(`${getStageById(this.progress.currentStage).icon} ${getStageById(this.progress.currentStage).name}段位`)
             .fontSize(14)
@@ -315,11 +343,9 @@ struct AnswerPage {
             .linearGradient({ angle: 135, colors: [['#f5f3ff', 0], ['#ede8ff', 1]] })
 
           Row({ space: 4 }) {
-            Text('💊')
-            Text(`${this.progress.reviveCards}`)
+            Text('💊').fontSize(14)
+            Text(`${this.progress.reviveCards}`).fontSize(14).fontWeight(FontWeight.Bold)
           }
-          .fontSize(14)
-          .fontWeight(FontWeight.Bold)
           .fontColor('#e8336e')
           .padding({ left: 12, right: 12, top: 6, bottom: 6 })
           .borderRadius(12)
@@ -330,7 +356,7 @@ struct AnswerPage {
         .backgroundColor('#ffffff')
         .shadow({ radius: 12, color: 'rgba(124,92,240,0.04)', offsetX: 0, offsetY: 2 })
 
-        // ====== 内容区（可滚动） ======
+        // 内容区
         Scroll() {
           Column() {
             // 进度条
@@ -397,30 +423,29 @@ struct AnswerPage {
 
             // 选项
             if (this.currentQuestion) {
-              ForEach(this.currentQuestion.options, (opt: string, index: number) => {
-                OptionCard({
-                  label: String.fromCharCode(65 + index),
-                  text: opt,
-                  state: this.optionStates[index] ?? 0,
-                  disabled: this.submitted,
-                  onTap: (label: string) => {
-                    this.toggleOption(index);
-                  }
-                })
-              }, (opt: string, index: number) => `${index}`)
+              Column({ space: 12 }) {
+                ForEach(this.currentQuestion.options, (opt: string, index: number) => {
+                  OptionCard({
+                    label: String.fromCharCode(65 + index),
+                    text: opt,
+                    state: this.optionStates[index] ?? 0,
+                    disabled: this.submitted,
+                    onTap: (label: string) => {
+                      this.toggleOption(index);
+                    }
+                  })
+                }, (opt: string, index: number) => `${index}`)
+              }
+              .padding({ left: 20, right: 20 })
             }
-            .padding({ left: 20, right: 20 })
-            .space(12)
 
             // 解析
             if (this.showExplanation && this.currentQuestion) {
               Column({ space: 8 }) {
-                Row({ space: 6 }) {
-                  Text('📖 答案解析')
-                    .fontSize(14)
-                    .fontWeight(FontWeight.Bold)
-                    .fontColor('#00d9a3')
-                }
+                Text('📖 答案解析')
+                  .fontSize(14)
+                  .fontWeight(FontWeight.Bold)
+                  .fontColor('#00d9a3')
                 Text(this.currentQuestion.explanation)
                   .fontSize(14)
                   .fontColor('#6b6585')
@@ -441,7 +466,7 @@ struct AnswerPage {
         .scrollBar(BarState.Off)
         .layoutWeight(1)
 
-        // ====== 吸底提交按钮 ======
+        // 吸底提交按钮
         if (this.currentQuestion && this.currentQuestion.type === 'multi' && !this.submitted) {
           Row() {
             Button('确认提交')
@@ -463,7 +488,7 @@ struct AnswerPage {
       .height('100%')
       .backgroundColor('#f5f3ff')
 
-      // ====== 连击徽章 ======
+      // 连击徽章
       if (this.showComboBadge) {
         Text(`🔥 ${this.progress.currentCombo} 连击！`)
           .fontSize(14)
@@ -473,23 +498,21 @@ struct AnswerPage {
           .borderRadius(16)
           .linearGradient({ angle: 135, colors: [['#ff6b9d', 0], ['#ff5c7c', 1]] })
           .shadow({ radius: 16, color: 'rgba(255,92,124,0.35)', offsetX: 0, offsetY: 4 })
-          .position({ x: '60%', y: 140 })
+          .position({ x: '55%', y: 140 })
       }
 
-      // ====== 答对 Toast ======
+      // Toast
       QuizToast({ show: this.toastShow, emoji: '🎉', text: '答对了！' })
 
-      // ====== 失败弹窗 ======
+      // 失败弹窗
       if (this.showFailDialog) {
         Stack() {
           Column()
             .width('100%')
             .height('100%')
             .backgroundColor('rgba(45,38,84,0.4)')
-            .onClick(() => {})
 
           Column() {
-            // 关闭按钮 = 重新开始
             Row() {
               Text('↻')
                 .fontSize(18)
@@ -505,38 +528,32 @@ struct AnswerPage {
             .padding({ right: 14, top: 14 })
 
             Text('😵').fontSize(56).margin({ top: 4, bottom: 12 })
-            Text('答错了！').fontSize(22).fontWeight(FontWeight.Black).fontColor('#2d2654').margin({ bottom: 4 })
+            Text('答错了！').fontSize(22).fontWeight(FontWeight.Bold).fontColor('#2d2654').margin({ bottom: 4 })
             Text('差一点就过了，要不要复活？').fontSize(14).fontColor('#b8b3d0').margin({ bottom: 24 })
 
-            // 失败统计
             Row({ space: 28 }) {
               Column({ space: 2 }) {
-                Text(`${this.progress.stageCorrectCount}`).fontSize(20).fontWeight(FontWeight.Black).fontColor('#ff5c7c')
+                Text(`${this.progress.stageCorrectCount}`).fontSize(20).fontWeight(FontWeight.Bold).fontColor('#ff5c7c')
                 Text('已答对').fontSize(11).fontColor('#b8b3d0')
               }
               Column({ space: 2 }) {
-                Text(`${getStageById(this.progress.currentStage).count}`).fontSize(20).fontWeight(FontWeight.Black).fontColor('#ff5c7c')
+                Text(`${getStageById(this.progress.currentStage).count}`).fontSize(20).fontWeight(FontWeight.Bold).fontColor('#ff5c7c')
                 Text('目标题数').fontSize(11).fontColor('#b8b3d0')
               }
               Column({ space: 2 }) {
-                Text(`${this.progress.bestComboInStage}`).fontSize(20).fontWeight(FontWeight.Black).fontColor('#ff5c7c')
+                Text(`${this.progress.bestComboInStage}`).fontSize(20).fontWeight(FontWeight.Bold).fontColor('#ff5c7c')
                 Text('最高连击').fontSize(11).fontColor('#b8b3d0')
               }
             }
             .margin({ bottom: 20 })
 
-            // 答案展示
             Column({ space: 10 }) {
               Text('✓ 正确答案').fontSize(13).fontWeight(FontWeight.Bold).fontColor('#00d9a3')
               Text(this.getCorrectAnswerText()).fontSize(14).fontColor('#6b6585')
-
               Divider().color('#eceaf5').margin({ top: 6, bottom: 6 })
-
               Text('✗ 你选了').fontSize(13).fontWeight(FontWeight.Bold).fontColor('#ff5c7c')
               Text(this.getSelectedText() || '未选择').fontSize(14).fontColor('#6b6585')
-
               Divider().color('#eceaf5').margin({ top: 6, bottom: 6 })
-
               Text('📖 解析').fontSize(13).fontWeight(FontWeight.Bold).fontColor('#6b6585')
               Text(this.currentQuestion?.explanation ?? '').fontSize(14).fontColor('#6b6585').lineHeight(22)
             }
@@ -546,7 +563,6 @@ struct AnswerPage {
             .backgroundColor('#f8f7fc')
             .margin({ left: 24, right: 24, bottom: 24 })
 
-            // 按钮
             Button(`💊 使用复活卡 (剩余${this.progress.reviveCards}张)`)
               .fontSize(16)
               .fontWeight(FontWeight.Bold)
@@ -579,13 +595,13 @@ struct AnswerPage {
         .alignContent(Alignment.Center)
       }
 
-      // ====== 通关弹窗 ======
+      // 通关弹窗
       StageClearDialog({
         show: this.showClearDialog,
         clearedStage: this.clearedStage,
         progress: this.progress,
         stageTimeStr: this.stageTimeStr,
-        onClose: () => { this.showClearDialog = false; router.back(); },
+        onClose: () => { this.showClearDialog = false; this.goBack(); },
         onContinue: () => { this.continueNextStage(); },
         onShare: () => { this.handleShare(); }
       })
@@ -593,25 +609,6 @@ struct AnswerPage {
     .width('100%')
     .height('100%')
     .backgroundColor('#f5f3ff')
-  }
-
-  private getTypeLabel(type: string): string {
-    switch (type) {
-      case 'single': return '📝 单选题';
-      case 'multi': return '📝 多选题';
-      case 'judge': return '✓✗ 判断题';
-      default: return '📝';
-    }
-  }
-
-  private async handleShare() {
-    // 分享得复活卡
-    const today = SeasonManager.getToday();
-    if (this.progress.lastShareDate !== today) {
-      this.progress.lastShareDate = today;
-      this.progress.reviveCards += SHARE_REVIVE_CARDS;
-      this.saveProgress();
-    }
   }
 }
 

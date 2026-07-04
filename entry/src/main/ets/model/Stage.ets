@@ -5,29 +5,17 @@ import { StageId } from '../utils/Constants';
 
 /** 阶段配置 */
 export interface StageConfig {
-  /** 阶段 ID */
   id: StageId;
-  /** 阶段名称 */
   name: string;
-  /** 段位图标 emoji */
   icon: string;
-  /** 题目起始编号 */
   start: number;
-  /** 题目结束编号 */
   end: number;
-  /** 题数 */
   count: number;
-  /** 答题时间限制（秒） */
   timeLimit: number;
-  /** 多选题占比 0-1 */
   multiRatio: number;
-  /** 判断题占比 0-1 */
   judgeRatio: number;
-  /** 难度等级 1-6 */
   difficulty: number;
-  /** 段位主色 */
   color: string;
-  /** 段位渐变色 */
   gradientColors: [ResourceColor, number][];
 }
 
@@ -101,34 +89,50 @@ export const STAGES: StageConfig[] = [
   }
 ];
 
-/** 各段位通关专属文案 */
-export const STAGE_SLOGANS: Record<StageId, string> = {
-  bronze: '智慧之路，初露锋芒！',
-  silver: '智慧之路，白银已成！',
-  gold: '黄金段位，博古通今！',
-  platinum: '白金实力，非同凡响！',
-  diamond: '钻石之智，璀璨夺目！',
-  king: '王者归来，天下无双！'
-};
+/** 获取段位通关文案 */
+export function getStageSlogan(id: StageId): string {
+  switch (id) {
+    case 'bronze': return '智慧之路，初露锋芒！';
+    case 'silver': return '智慧之路，白银已成！';
+    case 'gold': return '黄金段位，博古通今！';
+    case 'platinum': return '白金实力，非同凡响！';
+    case 'diamond': return '钻石之智，璀璨夺目！';
+    case 'king': return '王者归来，天下无双！';
+    default: return '';
+  }
+}
 
-/** 赛季奖励：上赛季段位 → 复活卡数 */
-export const SEASON_REWARDS: Record<StageId, number> = {
-  bronze: 0,
-  silver: 1,
-  gold: 2,
-  platinum: 3,
-  diamond: 4,
-  king: 5
-};
+/** 获取赛季奖励复活卡数 */
+export function getSeasonReward(id: StageId): number {
+  switch (id) {
+    case 'bronze': return 0;
+    case 'silver': return 1;
+    case 'gold': return 2;
+    case 'platinum': return 3;
+    case 'diamond': return 4;
+    case 'king': return 5;
+    default: return 0;
+  }
+}
 
 /** 根据 ID 获取阶段配置 */
 export function getStageById(id: StageId): StageConfig {
-  return STAGES.find(s => s.id === id) ?? STAGES[0];
+  for (const s of STAGES) {
+    if (s.id === id) {
+      return s;
+    }
+  }
+  return STAGES[0];
 }
 
 /** 获取阶段在数组中的索引 */
 export function getStageIndex(id: StageId): number {
-  return STAGES.findIndex(s => s.id === id);
+  for (let i = 0; i < STAGES.length; i++) {
+    if (STAGES[i].id === id) {
+      return i;
+    }
+  }
+  return -1;
 }
 
 /** 获取下一个阶段 */
