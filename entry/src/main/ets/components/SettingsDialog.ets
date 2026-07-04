@@ -1,0 +1,101 @@
+/**
+ * 设置弹窗
+ */
+import { ColorTheme } from '../utils/ColorTheme';
+
+@Component
+export struct SettingsDialog {
+  @Prop show: boolean;
+  onClose: () => void = () => {};
+  onAbout: () => void = () => {};
+
+  build() {
+    if (this.show) {
+      Stack() {
+        // 遮罩
+        Column()
+          .width('100%')
+          .height('100%')
+          .backgroundColor('rgba(45,38,84,0.4)')
+          .onClick(() => this.onClose())
+
+        // 弹窗
+        Column() {
+          // 关闭按钮
+          Row() {
+            Text('✕')
+              .fontSize(15)
+              .fontColor('#6b6585')
+              .textAlign(TextAlign.Center)
+              .width(32)
+              .height(32)
+              .borderRadius(16)
+              .backgroundColor('#f0eef7')
+              .onClick(() => this.onClose())
+          }
+          .width('100%')
+          .justifyContent(FlexAlign.End)
+          .padding({ right: 14, top: 14 })
+
+          Text('设置')
+            .fontSize(18)
+            .fontWeight(FontWeight.Bold)
+            .fontColor('#2d2654')
+            .padding({ top: 8, bottom: 16, left: 24 })
+
+          this.SettingsItem('ℹ️', '关于', '了解智慧闯关', '#e8f5e9', () => { this.onAbout() })
+          this.SettingsItem('📋', '版本号', 'v1.0.0 (MVP)', '#e3f2fd', () => {})
+          this.SettingsItem('🔒', '权限说明', '存储、网络等权限用途', '#fff3e0', () => {})
+          this.SettingsItem('📤', '分享设置', '分享得复活卡', '#fce4ec', () => {})
+          this.SettingsItem('💬', '意见反馈', '帮助我们改进', '#f3e5f5', () => {})
+        }
+        .width('88%')
+        .backgroundColor('#ffffff')
+        .borderRadius(28)
+        .padding({ bottom: 24 })
+      }
+      .width('100%')
+      .height('100%')
+      .alignContent(Alignment.Center)
+    }
+  }
+
+  @Builder
+  SettingsItem(icon: string, label: string, sub: string, iconBg: string, action: () => void) {
+    Row({ space: 14 }) {
+      Text(icon)
+        .fontSize(18)
+        .width(38)
+        .height(38)
+        .textAlign(TextAlign.Center)
+        .borderRadius(11)
+        .backgroundColor(iconBg)
+
+      Column() {
+        Text(label)
+          .fontSize(15)
+          .fontWeight(FontWeight.Medium)
+          .fontColor('#2d2654')
+        Text(sub)
+          .fontSize(12)
+          .fontColor('#b8b3d0')
+          .margin({ top: 2 })
+      }
+      .alignItems(HorizontalAlign.Start)
+      .layoutWeight(1)
+
+      if (label === '版本号') {
+        Text('已是最新')
+          .fontSize(12)
+          .fontColor('#b8b3d0')
+      } else {
+        Text('›')
+          .fontSize(18)
+          .fontColor('#b8b3d0')
+      }
+    }
+    .width('100%')
+    .padding({ left: 24, right: 24, top: 14, bottom: 14 })
+    .onClick(() => action())
+  }
+}
