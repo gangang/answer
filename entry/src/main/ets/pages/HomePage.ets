@@ -170,11 +170,12 @@ struct HomePage {
               Row({ space: 4 }) {
                 Text('💊')
                   .fontSize(13)
+                  .fontColor('#e8336e')
                 Text(`${this.progress.reviveCards}`)
                   .fontSize(13)
                   .fontWeight(FontWeight.Bold)
+                  .fontColor('#e8336e')
               }
-              .fontColor('#e8336e')
               .padding({ left: 12, right: 12, top: 6, bottom: 6 })
               .borderRadius(10)
               .linearGradient({ angle: 135, colors: [['#fff0f4', 0], ['#ffd6e0', 1]] })

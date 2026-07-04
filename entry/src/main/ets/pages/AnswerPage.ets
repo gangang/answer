@@ -343,10 +343,9 @@ struct AnswerPage {
             .linearGradient({ angle: 135, colors: [['#f5f3ff', 0], ['#ede8ff', 1]] })
 
           Row({ space: 4 }) {
-            Text('💊').fontSize(14)
-            Text(`${this.progress.reviveCards}`).fontSize(14).fontWeight(FontWeight.Bold)
+            Text('💊').fontSize(14).fontColor('#e8336e')
+            Text(`${this.progress.reviveCards}`).fontSize(14).fontWeight(FontWeight.Bold).fontColor('#e8336e')
           }
-          .fontColor('#e8336e')
           .padding({ left: 12, right: 12, top: 6, bottom: 6 })
           .borderRadius(12)
           .linearGradient({ angle: 135, colors: [['#fff0f4', 0], ['#ffd6e0', 1]] })
