@@ -3,9 +3,9 @@
  */
 @Component
 export struct QuizToast {
-  @Prop show: boolean;
-  @Prop emoji: string;
-  @Prop text: string;
+  @Prop show: boolean = false;
+  @Prop emoji: string = '🎉';
+  @Prop text: string = '答对了！';
 
   build() {
     if (this.show) {

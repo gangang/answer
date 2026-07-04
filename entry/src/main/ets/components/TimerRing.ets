@@ -3,9 +3,9 @@
  */
 @Component
 export struct TimerRing {
-  @Prop timeLeft: number;
-  @Prop totalTime: number;
-  @Prop isWarning: boolean;
+  @Prop timeLeft: number = 30;
+  @Prop totalTime: number = 30;
+  @Prop isWarning: boolean = false;
 
   build() {
     Stack() {

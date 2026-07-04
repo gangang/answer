@@ -2,9 +2,10 @@
  * 题库仓库 - 从 rawfile 加载题目，按阶段/分类查询
  */
 import { common } from '@kit.AbilityKit';
+import { util } from '@kit.ArkTS';
 import { Question } from '../model/Question';
 import { StageId, Category, ALL_CATEGORIES, QUESTIONS_FILE } from '../utils/Constants';
-import { STAGES, getStageById } from '../model/Stage';
+import { getStageById } from '../model/Stage';
 
 export class QuestionRepository {
   private static instance: QuestionRepository | null = null;
@@ -29,10 +30,8 @@ export class QuestionRepository {
     }
     try {
       const rawFile = await this.context.resourceManager.getRawFileContent(QUESTIONS_FILE);
-      let text = '';
-      for (let i = 0; i < rawFile.length; i++) {
-        text += String.fromCharCode(rawFile[i] & 0xFF);
-      }
+      const decoder = util.TextDecoder.create('utf-8');
+      const text = decoder.decodeToString(rawFile);
       this.questions = JSON.parse(text) as Question[];
       this.loaded = true;
       console.info(`[QuestionRepository] Loaded ${this.questions.length} questions`);

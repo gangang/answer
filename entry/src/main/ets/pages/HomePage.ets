@@ -161,7 +161,6 @@ struct HomePage {
                   .style({ strokeWidth: 10 })
                   .color('#7c5cf0')
                   .backgroundColor('#f0eef7')
-                  .borderRadius(5)
                   .layoutWeight(1)
               }
               .alignItems(HorizontalAlign.Start)
@@ -273,19 +272,16 @@ struct HomePage {
   @Builder
   StageItem(stage: StageConfig) {
     Row({ space: 16 }) {
-      Stack() {
-        Text(stage.icon)
-          .fontSize(24)
-          .width(52).height(52)
-          .textAlign(TextAlign.Center)
-          .borderRadius(26)
-          .borderWidth(3)
-          .borderColor('#ffffff')
-          .linearGradient(this.getStageStatus(stage) === 'locked'
-            ? { angle: 0, colors: [['#eceaf5', 0], ['#eceaf5', 1]] }
-            : { angle: 135, colors: stage.gradientColors })
-      }
-      .width(52).height(52)
+      Text(stage.icon)
+        .fontSize(24)
+        .width(52).height(52)
+        .textAlign(TextAlign.Center)
+        .borderRadius(26)
+        .borderWidth(3)
+        .borderColor('#ffffff')
+        .linearGradient(this.getStageStatus(stage) === 'locked'
+          ? { angle: 0, colors: [['#eceaf5', 0], ['#eceaf5', 1]] }
+          : { angle: 135, colors: stage.gradientColors })
 
       Column({ space: 2 }) {
         Row({ space: 8 }) {
@@ -339,8 +335,6 @@ struct HomePage {
     .borderRadius(20)
     .backgroundColor('#ffffff')
     .shadow({ radius: 20, color: 'rgba(124,92,240,0.06)', offsetX: 0, offsetY: 4 })
-    .borderWidth(this.getStageStatus(stage) === 'current' ? 0 : 0)
-    .borderColor('#7c5cf0')
     .onClick(() => this.onStageClick(stage))
   }
 }
