@@ -1,0 +1,70 @@
+/**
+ * 全局常量定义
+ */
+
+/** 题目分类 */
+export type Category = 'history' | 'literature' | 'math' | 'geo' | 'entertainment' | 'life' | 'science';
+
+/** 题目类型 */
+export type QuestionType = 'single' | 'multi' | 'judge';
+
+/** 阶段 ID */
+export type StageId = 'bronze' | 'silver' | 'gold' | 'platinum' | 'diamond' | 'king';
+
+/** 分类显示名 */
+export const CATEGORY_NAMES: Record<Category, string> = {
+  history: '历史人文',
+  literature: '文学典籍',
+  math: '数理逻辑',
+  geo: '地理常识',
+  entertainment: '影视娱乐',
+  life: '生活常识',
+  science: '科学百科',
+};
+
+/** 分类图标 */
+export const CATEGORY_ICONS: Record<Category, string> = {
+  history: '🏛',
+  literature: '📚',
+  math: '🔢',
+  geo: '🌍',
+  entertainment: '🎬',
+  life: '🚗',
+  science: '🔬',
+};
+
+/** 所有分类列表 */
+export const ALL_CATEGORIES: Category[] = ['history', 'literature', 'math', 'geo', 'entertainment', 'life', 'science'];
+
+/** 每日免费复活卡数量 */
+export const DAILY_REVIVE_CARDS = 1;
+
+/** 每日分享复活卡数量 */
+export const SHARE_REVIVE_CARDS = 1;
+
+/** 每天最多获得复活卡数（登录 + 分享） */
+export const MAX_DAILY_REVIVE = 2;
+
+/** 用户至少选择的分类数 */
+export const MIN_CATEGORIES = 3;
+
+/** 赛季起始日期（第一个周一）ISO 格式 */
+export const SEASON_START_DATE = '2026-07-06';
+
+/** 赛季时长（天） */
+export const SEASON_DURATION_DAYS = 7;
+
+/** 题库文件名 */
+export const QUESTIONS_FILE = 'questions.json';
+
+/** Preferences 存储名 */
+export const PREFS_NAME = 'wisdom_quiz_prefs';
+
+/** 用户资料 key */
+export const KEY_USER_PROFILE = 'user_profile';
+
+/** 用户进度 key */
+export const KEY_USER_PROGRESS = 'user_progress';
+
+/** 赛季信息 key */
+export const KEY_SEASON_INFO = 'season_info';

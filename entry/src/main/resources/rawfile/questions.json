@@ -1,0 +1,9487 @@
+[
+  {
+    "id": "q_bronze_history_0001",
+    "stage": "bronze",
+    "category": "history",
+    "type": "single",
+    "difficulty": 1,
+    "question": "秦始皇统一六国是在公元前221年。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "公元前221年，秦始皇完成统一六国大业。",
+    "tags": [
+      "秦朝",
+      "历史"
+    ]
+  },
+  {
+    "id": "q_bronze_history_0002",
+    "stage": "bronze",
+    "category": "history",
+    "type": "single",
+    "difficulty": 1,
+    "question": "下列哪位是唐朝诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "辛弃疾",
+      "李清照"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白（701-762）是唐代诗人，其余为宋代。",
+    "tags": [
+      "唐诗",
+      "唐代"
+    ]
+  },
+  {
+    "id": "q_bronze_history_0003",
+    "stage": "bronze",
+    "category": "history",
+    "type": "single",
+    "difficulty": 1,
+    "question": "长城是世界上最长的人造建筑。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "长城总长度超过2万公里，是世界上最长的人造建筑。",
+    "tags": [
+      "建筑"
+    ]
+  },
+  {
+    "id": "q_bronze_history_0004",
+    "stage": "bronze",
+    "category": "history",
+    "type": "single",
+    "difficulty": 1,
+    "question": "秦始皇统一六国是在公元前221年。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "公元前221年，秦始皇完成统一六国大业。",
+    "tags": [
+      "秦朝",
+      "历史"
+    ]
+  },
+  {
+    "id": "q_bronze_history_0005",
+    "stage": "bronze",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "秦始皇统一六国是在公元前221年。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "公元前221年，秦始皇完成统一六国大业。",
+    "tags": [
+      "秦朝",
+      "历史"
+    ]
+  },
+  {
+    "id": "q_bronze_history_0006",
+    "stage": "bronze",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "秦始皇统一六国是在公元前221年。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "公元前221年，秦始皇完成统一六国大业。",
+    "tags": [
+      "秦朝",
+      "历史"
+    ]
+  },
+  {
+    "id": "q_bronze_history_0007",
+    "stage": "bronze",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "秦始皇统一六国是在公元前221年。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "公元前221年，秦始皇完成统一六国大业。",
+    "tags": [
+      "秦朝",
+      "历史"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0008",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 1,
+    "question": "《红楼梦》的作者是？",
+    "options": [
+      "施耐庵",
+      "曹雪芹",
+      "罗贯中",
+      "吴承恩"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《红楼梦》前80回由曹雪芹所著。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0009",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 1,
+    "question": "《西游记》的作者是吴承恩。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《西游记》作者为明代吴承恩。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0010",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 1,
+    "question": "《三国演义》的作者是？",
+    "options": [
+      "施耐庵",
+      "罗贯中",
+      "曹雪芹",
+      "吴承恩"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《三国演义》作者为元末明初罗贯中。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0011",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 1,
+    "question": "《红楼梦》的作者是？",
+    "options": [
+      "施耐庵",
+      "曹雪芹",
+      "罗贯中",
+      "吴承恩"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《红楼梦》前80回由曹雪芹所著。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0012",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "《红楼梦》的作者是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《红楼梦》前80回由曹雪芹所著。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0013",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "《红楼梦》的作者是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《红楼梦》前80回由曹雪芹所著。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_literature_0014",
+    "stage": "bronze",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "《红楼梦》的作者是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《红楼梦》前80回由曹雪芹所著。",
+    "tags": [
+      "四大名著"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0015",
+    "stage": "bronze",
+    "category": "math",
+    "type": "single",
+    "difficulty": 1,
+    "question": "2 + 3 × 4 = ?",
+    "options": [
+      "20",
+      "14",
+      "24",
+      "11"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "先乘除后加减：3×4=12，2+12=14。",
+    "tags": [
+      "四则运算"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0016",
+    "stage": "bronze",
+    "category": "math",
+    "type": "single",
+    "difficulty": 1,
+    "question": "一个偶数加一个偶数一定是偶数。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "偶数+偶数=偶数，这是基本数学性质。",
+    "tags": [
+      "数论"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0017",
+    "stage": "bronze",
+    "category": "math",
+    "type": "single",
+    "difficulty": 1,
+    "question": "一个三角形内角和是多少度？",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "任意三角形内角和为180°。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0018",
+    "stage": "bronze",
+    "category": "math",
+    "type": "single",
+    "difficulty": 1,
+    "question": "2 + 3 × 4 = ?",
+    "options": [
+      "20",
+      "14",
+      "24",
+      "11"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "先乘除后加减：3×4=12，2+12=14。",
+    "tags": [
+      "四则运算"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0019",
+    "stage": "bronze",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "2 + 3 × 4 = ?",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "先乘除后加减：3×4=12，2+12=14。",
+    "tags": [
+      "四则运算"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0020",
+    "stage": "bronze",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "2 + 3 × 4 = ?",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "先乘除后加减：3×4=12，2+12=14。",
+    "tags": [
+      "四则运算"
+    ]
+  },
+  {
+    "id": "q_bronze_math_0021",
+    "stage": "bronze",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "2 + 3 × 4 = ?",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "先乘除后加减：3×4=12，2+12=14。",
+    "tags": [
+      "四则运算"
+    ]
+  },
+  {
+    "id": "q_bronze_geo_0022",
+    "stage": "bronze",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 1,
+    "question": "太阳从东方升起。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "地球自西向东自转，太阳从东方升起。",
+    "tags": [
+      "常识"
+    ]
+  },
+  {
+    "id": "q_bronze_geo_0023",
+    "stage": "bronze",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 1,
+    "question": "世界最高峰是？",
+    "options": [
+      "乔戈里峰",
+      "珠穆朗玛峰",
+      "干城章嘉峰",
+      "马卡鲁峰"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "珠穆朗玛峰海拔8848.86米，世界最高。",
+    "tags": [
+      "山脉"
+    ]
+  },
+  {
+    "id": "q_bronze_geo_0024",
+    "stage": "bronze",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 1,
+    "question": "中国的首都是？",
+    "options": [
+      "上海",
+      "北京",
+      "广州",
+      "南京"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "北京是中华人民共和国首都。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_bronze_geo_0025",
+    "stage": "bronze",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "太阳从东方升起。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "地球自西向东自转，太阳从东方升起。",
+    "tags": [
+      "常识"
+    ]
+  },
+  {
+    "id": "q_bronze_geo_0026",
+    "stage": "bronze",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "太阳从东方升起。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "地球自西向东自转，太阳从东方升起。",
+    "tags": [
+      "常识"
+    ]
+  },
+  {
+    "id": "q_bronze_geo_0027",
+    "stage": "bronze",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "太阳从东方升起。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "地球自西向东自转，太阳从东方升起。",
+    "tags": [
+      "常识"
+    ]
+  },
+  {
+    "id": "q_bronze_entertainment_0028",
+    "stage": "bronze",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 1,
+    "question": "电影《流浪地球》的导演是？",
+    "options": [
+      "张艺谋",
+      "郭帆",
+      "陈凯歌",
+      "吴京"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《流浪地球》由郭帆执导。",
+    "tags": [
+      "电影"
+    ]
+  },
+  {
+    "id": "q_bronze_entertainment_0029",
+    "stage": "bronze",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 1,
+    "question": "《哪吒之魔童降世》是中国动画电影。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《哪吒之魔童降世》是2019年国产动画电影。",
+    "tags": [
+      "动画"
+    ]
+  },
+  {
+    "id": "q_bronze_entertainment_0030",
+    "stage": "bronze",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 1,
+    "question": "《复仇者联盟》是漫威出品的电影。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《复仇者联盟》是漫威电影宇宙系列。",
+    "tags": [
+      "电影"
+    ]
+  },
+  {
+    "id": "q_bronze_entertainment_0031",
+    "stage": "bronze",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "电影《流浪地球》的导演是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《流浪地球》由郭帆执导。",
+    "tags": [
+      "电影"
+    ]
+  },
+  {
+    "id": "q_bronze_entertainment_0032",
+    "stage": "bronze",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "电影《流浪地球》的导演是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《流浪地球》由郭帆执导。",
+    "tags": [
+      "电影"
+    ]
+  },
+  {
+    "id": "q_bronze_entertainment_0033",
+    "stage": "bronze",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "电影《流浪地球》的导演是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《流浪地球》由郭帆执导。",
+    "tags": [
+      "电影"
+    ]
+  },
+  {
+    "id": "q_bronze_life_0034",
+    "stage": "bronze",
+    "category": "life",
+    "type": "single",
+    "difficulty": 1,
+    "question": "红灯停，绿灯行，这是基本的交通规则。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "红灯停绿灯行是基本交通规则。",
+    "tags": [
+      "交通"
+    ]
+  },
+  {
+    "id": "q_bronze_life_0035",
+    "stage": "bronze",
+    "category": "life",
+    "type": "single",
+    "difficulty": 1,
+    "question": "遇到火灾时应该拨打哪个电话？",
+    "options": [
+      "110",
+      "119",
+      "120",
+      "122"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "119是消防报警电话。",
+    "tags": [
+      "安全常识"
+    ]
+  },
+  {
+    "id": "q_bronze_life_0036",
+    "stage": "bronze",
+    "category": "life",
+    "type": "single",
+    "difficulty": 1,
+    "question": "遇到交通事故应拨打哪个电话？",
+    "options": [
+      "110",
+      "120",
+      "119",
+      "12315"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "110是报警电话，交通事故先报警。",
+    "tags": [
+      "安全常识"
+    ]
+  },
+  {
+    "id": "q_bronze_life_0037",
+    "stage": "bronze",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "红灯停，绿灯行，这是基本的交通规则。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "红灯停绿灯行是基本交通规则。",
+    "tags": [
+      "交通"
+    ]
+  },
+  {
+    "id": "q_bronze_life_0038",
+    "stage": "bronze",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "红灯停，绿灯行，这是基本的交通规则。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "红灯停绿灯行是基本交通规则。",
+    "tags": [
+      "交通"
+    ]
+  },
+  {
+    "id": "q_bronze_life_0039",
+    "stage": "bronze",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "红灯停，绿灯行，这是基本的交通规则。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "红灯停绿灯行是基本交通规则。",
+    "tags": [
+      "交通"
+    ]
+  },
+  {
+    "id": "q_bronze_science_0040",
+    "stage": "bronze",
+    "category": "science",
+    "type": "single",
+    "difficulty": 1,
+    "question": "光速比声速快。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "光速约30万km/s，声速约340m/s。",
+    "tags": [
+      "物理"
+    ]
+  },
+  {
+    "id": "q_bronze_science_0041",
+    "stage": "bronze",
+    "category": "science",
+    "type": "single",
+    "difficulty": 1,
+    "question": "水的化学式是？",
+    "options": [
+      "CO₂",
+      "H₂O",
+      "O₂",
+      "NaCl"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "水由2个氢原子和1个氧原子组成。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_bronze_science_0042",
+    "stage": "bronze",
+    "category": "science",
+    "type": "single",
+    "difficulty": 1,
+    "question": "地球是太阳系的行星之一。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "地球是太阳系八大行星之一。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_bronze_science_0043",
+    "stage": "bronze",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "光速比声速快。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "光速约30万km/s，声速约340m/s。",
+    "tags": [
+      "物理"
+    ]
+  },
+  {
+    "id": "q_bronze_science_0044",
+    "stage": "bronze",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "光速比声速快。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "光速约30万km/s，声速约340m/s。",
+    "tags": [
+      "物理"
+    ]
+  },
+  {
+    "id": "q_bronze_science_0045",
+    "stage": "bronze",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 1,
+    "question": "光速比声速快。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "光速约30万km/s，声速约340m/s。",
+    "tags": [
+      "物理"
+    ]
+  },
+  {
+    "id": "q_silver_history_0046",
+    "stage": "silver",
+    "category": "history",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "夏朝",
+      "商朝",
+      "周朝",
+      "秦朝"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0047",
+    "stage": "silver",
+    "category": "history",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国古代四大发明不包括下列哪项？",
+    "options": [
+      "造纸术",
+      "印刷术",
+      "地动仪",
+      "火药"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "四大发明是造纸术、印刷术、火药、指南针。地动仪是张衡发明。",
+    "tags": [
+      "发明"
+    ]
+  },
+  {
+    "id": "q_silver_history_0048",
+    "stage": "silver",
+    "category": "history",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "夏朝",
+      "商朝",
+      "周朝",
+      "秦朝"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0049",
+    "stage": "silver",
+    "category": "history",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "夏朝",
+      "商朝",
+      "周朝",
+      "秦朝"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0050",
+    "stage": "silver",
+    "category": "history",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "夏朝",
+      "商朝",
+      "周朝",
+      "秦朝"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0051",
+    "stage": "silver",
+    "category": "history",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "夏朝",
+      "商朝",
+      "周朝",
+      "秦朝"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0052",
+    "stage": "silver",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0053",
+    "stage": "silver",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_history_0054",
+    "stage": "silver",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "中国历史上第一个王朝是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "夏朝约公元前2070年建立，是中国第一个王朝。",
+    "tags": [
+      "夏朝",
+      "上古"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0055",
+    "stage": "silver",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "《狂人日记》",
+      "《阿Q正传》",
+      "《骆驼祥子》",
+      "《呐喊》"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0056",
+    "stage": "silver",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 2,
+    "question": "《诗经》是中国最早的诗歌总集。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《诗经》收集了西周至春秋的诗歌305篇。",
+    "tags": [
+      "诗歌"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0057",
+    "stage": "silver",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "《狂人日记》",
+      "《阿Q正传》",
+      "《骆驼祥子》",
+      "《呐喊》"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0058",
+    "stage": "silver",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "《狂人日记》",
+      "《阿Q正传》",
+      "《骆驼祥子》",
+      "《呐喊》"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0059",
+    "stage": "silver",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "《狂人日记》",
+      "《阿Q正传》",
+      "《骆驼祥子》",
+      "《呐喊》"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0060",
+    "stage": "silver",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "《狂人日记》",
+      "《阿Q正传》",
+      "《骆驼祥子》",
+      "《呐喊》"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0061",
+    "stage": "silver",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0062",
+    "stage": "silver",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_literature_0063",
+    "stage": "silver",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "下列哪部不是鲁迅的作品？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《骆驼祥子》是老舍的作品。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_silver_math_0064",
+    "stage": "silver",
+    "category": "math",
+    "type": "single",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "24",
+      "32",
+      "20",
+      "64"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0065",
+    "stage": "silver",
+    "category": "math",
+    "type": "single",
+    "difficulty": 2,
+    "question": "12 的因数有几个？",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "12的因数：1,2,3,4,6,12，共6个。",
+    "tags": [
+      "数论"
+    ]
+  },
+  {
+    "id": "q_silver_math_0066",
+    "stage": "silver",
+    "category": "math",
+    "type": "single",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "24",
+      "32",
+      "20",
+      "64"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0067",
+    "stage": "silver",
+    "category": "math",
+    "type": "single",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "24",
+      "32",
+      "20",
+      "64"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0068",
+    "stage": "silver",
+    "category": "math",
+    "type": "single",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "24",
+      "32",
+      "20",
+      "64"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0069",
+    "stage": "silver",
+    "category": "math",
+    "type": "single",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "24",
+      "32",
+      "20",
+      "64"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0070",
+    "stage": "silver",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0071",
+    "stage": "silver",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_math_0072",
+    "stage": "silver",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "数列 2, 4, 8, 16, ? 的下一项是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "等比数列，公比为2，16×2=32。",
+    "tags": [
+      "数列"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0073",
+    "stage": "silver",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "960万平方公里",
+      "1040万平方公里",
+      "860万平方公里",
+      "1200万平方公里"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0074",
+    "stage": "silver",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 2,
+    "question": "太平洋是世界上最大的海洋。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太平洋面积约1.65亿平方公里，最大。",
+    "tags": [
+      "海洋"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0075",
+    "stage": "silver",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "960万平方公里",
+      "1040万平方公里",
+      "860万平方公里",
+      "1200万平方公里"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0076",
+    "stage": "silver",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "960万平方公里",
+      "1040万平方公里",
+      "860万平方公里",
+      "1200万平方公里"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0077",
+    "stage": "silver",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "960万平方公里",
+      "1040万平方公里",
+      "860万平方公里",
+      "1200万平方公里"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0078",
+    "stage": "silver",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "960万平方公里",
+      "1040万平方公里",
+      "860万平方公里",
+      "1200万平方公里"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0079",
+    "stage": "silver",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0080",
+    "stage": "silver",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_geo_0081",
+    "stage": "silver",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "中国的国土面积约为？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "中国国土面积约960万平方公里。",
+    "tags": [
+      "中国地理"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0082",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "J.R.R.托尔金",
+      "J.K.罗琳",
+      "C.S.刘易斯",
+      "乔治·R·R·马丁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0083",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 2,
+    "question": "动漫《海贼王》的作者是？",
+    "options": [
+      "岸本齐史",
+      "尾田荣一郎",
+      "久保带人",
+      "富坚义博"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《海贼王》作者为尾田荣一郎。",
+    "tags": [
+      "动漫"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0084",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "J.R.R.托尔金",
+      "J.K.罗琳",
+      "C.S.刘易斯",
+      "乔治·R·R·马丁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0085",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "J.R.R.托尔金",
+      "J.K.罗琳",
+      "C.S.刘易斯",
+      "乔治·R·R·马丁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0086",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "J.R.R.托尔金",
+      "J.K.罗琳",
+      "C.S.刘易斯",
+      "乔治·R·R·马丁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0087",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0088",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_entertainment_0089",
+    "stage": "silver",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "《哈利·波特》的作者是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《哈利·波特》系列由J.K.罗琳创作。",
+    "tags": [
+      "文学改编"
+    ]
+  },
+  {
+    "id": "q_silver_life_0090",
+    "stage": "silver",
+    "category": "life",
+    "type": "single",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "礼让行人",
+      "闯红灯",
+      "系安全带",
+      "保持车距"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0091",
+    "stage": "silver",
+    "category": "life",
+    "type": "single",
+    "difficulty": 2,
+    "question": "酒后驾驶是违法行为。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "酒驾属违法行为，血液酒精≥20mg/100ml即为酒驾。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0092",
+    "stage": "silver",
+    "category": "life",
+    "type": "single",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "礼让行人",
+      "闯红灯",
+      "系安全带",
+      "保持车距"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0093",
+    "stage": "silver",
+    "category": "life",
+    "type": "single",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "礼让行人",
+      "闯红灯",
+      "系安全带",
+      "保持车距"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0094",
+    "stage": "silver",
+    "category": "life",
+    "type": "single",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "礼让行人",
+      "闯红灯",
+      "系安全带",
+      "保持车距"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0095",
+    "stage": "silver",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0096",
+    "stage": "silver",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_life_0097",
+    "stage": "silver",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "驾考中，以下哪种行为会被扣分？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "闯红灯记6分罚200元。",
+    "tags": [
+      "驾考"
+    ]
+  },
+  {
+    "id": "q_silver_science_0098",
+    "stage": "silver",
+    "category": "science",
+    "type": "single",
+    "difficulty": 2,
+    "question": "太阳系中最大的行星是？",
+    "options": [
+      "地球",
+      "火星",
+      "木星",
+      "土星"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "木星是太阳系最大行星。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_silver_science_0099",
+    "stage": "silver",
+    "category": "science",
+    "type": "single",
+    "difficulty": 2,
+    "question": "声音在真空中可以传播。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "声音需要介质传播，真空中不能传声。",
+    "tags": [
+      "物理"
+    ]
+  },
+  {
+    "id": "q_silver_science_0100",
+    "stage": "silver",
+    "category": "science",
+    "type": "single",
+    "difficulty": 2,
+    "question": "人体血液中数量最多的细胞是？",
+    "options": [
+      "白细胞",
+      "红细胞",
+      "血小板",
+      "血浆"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "红细胞是血液中数量最多的细胞。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_silver_science_0101",
+    "stage": "silver",
+    "category": "science",
+    "type": "single",
+    "difficulty": 2,
+    "question": "太阳系中最大的行星是？",
+    "options": [
+      "地球",
+      "火星",
+      "木星",
+      "土星"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "木星是太阳系最大行星。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_silver_science_0102",
+    "stage": "silver",
+    "category": "science",
+    "type": "single",
+    "difficulty": 2,
+    "question": "太阳系中最大的行星是？",
+    "options": [
+      "地球",
+      "火星",
+      "木星",
+      "土星"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "木星是太阳系最大行星。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_silver_science_0103",
+    "stage": "silver",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "太阳系中最大的行星是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "木星是太阳系最大行星。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_silver_science_0104",
+    "stage": "silver",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "太阳系中最大的行星是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "木星是太阳系最大行星。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_silver_science_0105",
+    "stage": "silver",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 2,
+    "question": "太阳系中最大的行星是？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "木星是太阳系最大行星。",
+    "tags": [
+      "天文"
+    ]
+  },
+  {
+    "id": "q_gold_history_0106",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0107",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "贞观之治是哪位皇帝的年号？",
+    "options": [
+      "李渊",
+      "李世民",
+      "李治",
+      "武则天"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "贞观是唐太宗李世民的年号。",
+    "tags": [
+      "唐朝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0108",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0109",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0110",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0111",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0112",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0113",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0114",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0115",
+    "stage": "gold",
+    "category": "history",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0116",
+    "stage": "gold",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0117",
+    "stage": "gold",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "李世民",
+      "赵匡胤",
+      "李隆基",
+      "朱元璋"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_history_0118",
+    "stage": "gold",
+    "category": "history",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "下列哪些是唐朝的皇帝？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李世民（唐太宗）和李隆基（唐玄宗）是唐朝皇帝。",
+    "tags": [
+      "唐朝",
+      "皇帝"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0119",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0120",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "《背影》的作者是？",
+    "options": [
+      "朱自清",
+      "鲁迅",
+      "巴金",
+      "老舍"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《背影》是朱自清的散文代表作。",
+    "tags": [
+      "散文"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0121",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0122",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0123",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0124",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0125",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0126",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0127",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0128",
+    "stage": "gold",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0129",
+    "stage": "gold",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0130",
+    "stage": "gold",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "李白",
+      "苏轼",
+      "杜甫",
+      "白居易"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_literature_0131",
+    "stage": "gold",
+    "category": "literature",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "下列哪些是唐代诗人？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "李白、杜甫、白居易均为唐代诗人。苏轼是北宋文学家。",
+    "tags": [
+      "唐诗"
+    ]
+  },
+  {
+    "id": "q_gold_math_0132",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0133",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "0 是偶数。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "0 能被2整除，是偶数。",
+    "tags": [
+      "数论"
+    ]
+  },
+  {
+    "id": "q_gold_math_0134",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0135",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0136",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0137",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0138",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0139",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0140",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0141",
+    "stage": "gold",
+    "category": "math",
+    "type": "single",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0142",
+    "stage": "gold",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0143",
+    "stage": "gold",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_math_0144",
+    "stage": "gold",
+    "category": "math",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "一个正方形有几条对角线？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "正方形有2条对角线。",
+    "tags": [
+      "几何"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0145",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0146",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "黄河发源于哪个省？",
+    "options": [
+      "西藏",
+      "青海",
+      "四川",
+      "甘肃"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "黄河发源于青海省巴颜喀拉山。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0147",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0148",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0149",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0150",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0151",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0152",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0153",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0154",
+    "stage": "gold",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0155",
+    "stage": "gold",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0156",
+    "stage": "gold",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "泰国",
+      "埃及",
+      "越南",
+      "巴西"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_geo_0157",
+    "stage": "gold",
+    "category": "geo",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "下列哪些国家位于亚洲？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "泰国和越南在亚洲。埃及在非洲，巴西在南美洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0158",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0159",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "《让子弹飞》的导演是？",
+    "options": [
+      "姜文",
+      "张艺谋",
+      "冯小刚",
+      "陈凯歌"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《让子弹飞》（2010）由姜文执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0160",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0161",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0162",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0163",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0164",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0165",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0166",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0167",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0168",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0169",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "《千与千寻》",
+      "《你的名字》",
+      "《龙猫》",
+      "《天空之城》"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_entertainment_0170",
+    "stage": "gold",
+    "category": "entertainment",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "下列哪些是宫崎骏执导的动画电影？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《千与千寻》《龙猫》《天空之城》是宫崎骏作品。《你的名字》是新海诚作品。",
+    "tags": [
+      "日本动画"
+    ]
+  },
+  {
+    "id": "q_gold_life_0171",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0172",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "以下哪种食物富含维生素C？",
+    "options": [
+      "米饭",
+      "橙子",
+      "猪肉",
+      "鸡蛋"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "橙子等柑橘类水果富含维生素C。",
+    "tags": [
+      "营养"
+    ]
+  },
+  {
+    "id": "q_gold_life_0173",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0174",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0175",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0176",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0177",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0178",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0179",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0180",
+    "stage": "gold",
+    "category": "life",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0181",
+    "stage": "gold",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0182",
+    "stage": "gold",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "烫伤后立即用冷水冲洗",
+      "鼻子出血时仰头",
+      "触电后先切断电源",
+      "骨折后随意搬动"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_life_0183",
+    "stage": "gold",
+    "category": "life",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "下列哪些是正确的急救常识？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "烫伤冷水冲洗、触电先断电是正确的。仰头和随意搬动是错误做法。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_gold_science_0184",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0185",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "人体正常体温约为多少度？",
+    "options": [
+      "35°C",
+      "37°C",
+      "39°C",
+      "40°C"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "人体正常体温约36.5-37.5°C。",
+    "tags": [
+      "生理"
+    ]
+  },
+  {
+    "id": "q_gold_science_0186",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "植物通过光合作用释放氧气。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "光合作用吸收CO₂释放O₂。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_gold_science_0187",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0188",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0189",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0190",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0191",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0192",
+    "stage": "gold",
+    "category": "science",
+    "type": "single",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0193",
+    "stage": "gold",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0194",
+    "stage": "gold",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "太阳能",
+      "石油",
+      "风能",
+      "核能"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_gold_science_0195",
+    "stage": "gold",
+    "category": "science",
+    "type": "judge",
+    "difficulty": 3,
+    "question": "下列哪些是可再生能源？",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "太阳能和风能是可再生能源。石油和核能不可再生。",
+    "tags": [
+      "能源"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0196",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0197",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "郑和下西洋发生在明朝。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "1405-1433年郑和七下西洋，发生在明成祖时期。",
+    "tags": [
+      "明朝"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0198",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0199",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0200",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0201",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0202",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0203",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0204",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0205",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0206",
+    "stage": "platinum",
+    "category": "history",
+    "type": "single",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0207",
+    "stage": "platinum",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0208",
+    "stage": "platinum",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0209",
+    "stage": "platinum",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_history_0210",
+    "stage": "platinum",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "靖康之变发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1127年靖康之变，金兵攻破开封，北宋灭亡。",
+    "tags": [
+      "宋金",
+      "北宋"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0211",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0212",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "下列哪些是莎士比亚的戏剧？",
+    "options": [
+      "《哈姆雷特》",
+      "《茶花女》",
+      "《罗密欧与朱丽叶》",
+      "《李尔王》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《哈姆雷特》《罗密欧与朱丽叶》《李尔王》是莎士比亚作品。《茶花女》是小仲马作品。",
+    "tags": [
+      "外国文学"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0213",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0214",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0215",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0216",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0217",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0218",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0219",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0220",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0221",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0222",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0223",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0224",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_literature_0225",
+    "stage": "platinum",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "《资治通鉴》的作者是？",
+    "options": [
+      "司马迁",
+      "司马光",
+      "班固",
+      "欧阳修"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《资治通鉴》由北宋司马光主编。",
+    "tags": [
+      "史书"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0226",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0227",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "下列哪些是无理数？",
+    "options": [
+      "√2",
+      "π",
+      "1/3",
+      "0.5"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "√2和π是无理数。1/3和0.5是有理数。",
+    "tags": [
+      "数论"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0228",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0229",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0230",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0231",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0232",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0233",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0234",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0235",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0236",
+    "stage": "platinum",
+    "category": "math",
+    "type": "single",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0237",
+    "stage": "platinum",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0238",
+    "stage": "platinum",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0239",
+    "stage": "platinum",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_math_0240",
+    "stage": "platinum",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "log₂(32) = ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "16"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "2⁵=32，所以log₂(32)=5。",
+    "tags": [
+      "对数"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0241",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0242",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "下列哪些国家位于欧洲？",
+    "options": [
+      "葡萄牙",
+      "土耳其",
+      "瑞典",
+      "蒙古"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "葡萄牙和瑞典在欧洲。土耳其跨欧亚，蒙古在亚洲。",
+    "tags": [
+      "世界地理"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0243",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0244",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0245",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0246",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0247",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0248",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0249",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0250",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0251",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0252",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0253",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0254",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_geo_0255",
+    "stage": "platinum",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "世界上最长的河流是？",
+    "options": [
+      "长江",
+      "亚马逊河",
+      "尼罗河",
+      "密西西比河"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "尼罗河约6650公里，是世界最长河流。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0256",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0257",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "《权力的游戏》改编自乔治·R·R·马丁的小说。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "改编自马丁的《冰与火之歌》系列。",
+    "tags": [
+      "美剧"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0258",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0259",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0260",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0261",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0262",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0263",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0264",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0265",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0266",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0267",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0268",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0269",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_entertainment_0270",
+    "stage": "platinum",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "电影《霸王别姬》的导演是？",
+    "options": [
+      "张艺谋",
+      "陈凯歌",
+      "冯小刚",
+      "姜文"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《霸王别姬》（1993）由陈凯歌执导。",
+    "tags": [
+      "华语电影"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0271",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0272",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "下列哪些是正确的灭火方法？",
+    "options": [
+      "油锅起火盖锅盖",
+      "电器起火先断电",
+      "身上着火奔跑",
+      "煤气泄漏开灯检查"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "盖锅盖隔氧、断电是正确的。奔跑会加速燃烧，开灯会引爆煤气。",
+    "tags": [
+      "安全"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0273",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0274",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0275",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0276",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0277",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0278",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0279",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0280",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0281",
+    "stage": "platinum",
+    "category": "life",
+    "type": "single",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0282",
+    "stage": "platinum",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0283",
+    "stage": "platinum",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0284",
+    "stage": "platinum",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_life_0285",
+    "stage": "platinum",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "中国法律规定，多大年龄可以考驾照？",
+    "options": [
+      "16岁",
+      "18岁",
+      "20岁",
+      "22岁"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "中国法律规定18周岁以上可考取驾照。",
+    "tags": [
+      "法律常识"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0286",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0287",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "下列哪些属于哺乳动物？",
+    "options": [
+      "鲸鱼",
+      "鲨鱼",
+      "蝙蝠",
+      "鳄鱼"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "鲸鱼和蝙蝠是哺乳动物。鲨鱼是鱼类，鳄鱼是爬行动物。",
+    "tags": [
+      "动物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0288",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0289",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0290",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0291",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0292",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0293",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0294",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0295",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0296",
+    "stage": "platinum",
+    "category": "science",
+    "type": "single",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0297",
+    "stage": "platinum",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0298",
+    "stage": "platinum",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0299",
+    "stage": "platinum",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_platinum_science_0300",
+    "stage": "platinum",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 4,
+    "question": "人体最大的器官是？",
+    "options": [
+      "心脏",
+      "肝脏",
+      "皮肤",
+      "大脑"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "皮肤是人体最大的器官。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0301",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0302",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "王安石变法发生在哪个朝代？",
+    "options": [
+      "唐朝",
+      "北宋",
+      "南宋",
+      "明朝"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "王安石变法是宋神宗时期的政治改革。",
+    "tags": [
+      "宋朝"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0303",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0304",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0305",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0306",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0307",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0308",
+    "stage": "diamond",
+    "category": "history",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0309",
+    "stage": "diamond",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0310",
+    "stage": "diamond",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0311",
+    "stage": "diamond",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0312",
+    "stage": "diamond",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_history_0313",
+    "stage": "diamond",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些事件发生在三国时期？",
+    "options": [
+      "赤壁之战",
+      "淝水之战",
+      "官渡之战",
+      "夷陵之战"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "赤壁之战(208)、官渡之战(200)、夷陵之战(222)均在三国时期。淝水之战是东晋。",
+    "tags": [
+      "三国"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0314",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0315",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "《岳阳楼记》的作者是？",
+    "options": [
+      "欧阳修",
+      "范仲淹",
+      "苏洵",
+      "王安石"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《岳阳楼记》为北宋范仲淹所作。",
+    "tags": [
+      "古文"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0316",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0317",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0318",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0319",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0320",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0321",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0322",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0323",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0324",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0325",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_literature_0326",
+    "stage": "diamond",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些属于唐宋八大家？",
+    "options": [
+      "韩愈",
+      "柳宗元",
+      "李白",
+      "苏洵"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "唐宋八大家：韩愈、柳宗元、欧阳修、苏洵、苏轼、苏辙、王安石、曾巩。李白不是。",
+    "tags": [
+      "唐宋八大家"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0327",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0328",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "sin30° 的值是？",
+    "options": [
+      "1/2",
+      "√2/2",
+      "√3/2",
+      "1"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "sin30°=1/2。",
+    "tags": [
+      "三角函数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0329",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0330",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0331",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0332",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0333",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0334",
+    "stage": "diamond",
+    "category": "math",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0335",
+    "stage": "diamond",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0336",
+    "stage": "diamond",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0337",
+    "stage": "diamond",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0338",
+    "stage": "diamond",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_math_0339",
+    "stage": "diamond",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是质数？",
+    "options": [
+      "17",
+      "21",
+      "29",
+      "33"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "17和29是质数。21=3×7，33=3×11，不是质数。",
+    "tags": [
+      "质数"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0340",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0341",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "世界上最深的海沟是？",
+    "options": [
+      "波多黎各海沟",
+      "马里亚纳海沟",
+      "汤加海沟",
+      "千岛海沟"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "马里亚纳海沟最深处约11034米。",
+    "tags": [
+      "海洋"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0342",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0343",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0344",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0345",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0346",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0347",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0348",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0349",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0350",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0351",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_geo_0352",
+    "stage": "diamond",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是中国五大淡水湖？",
+    "options": [
+      "鄱阳湖",
+      "青海湖",
+      "洞庭湖",
+      "太湖"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "五大淡水湖：鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖。青海湖是咸水湖。",
+    "tags": [
+      "湖泊"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0353",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0354",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是克里斯托弗·诺兰执导的电影？",
+    "options": [
+      "《盗梦空间》",
+      "《星际穿越》",
+      "《阿凡达》",
+      "《信条》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《盗梦空间》《星际穿越》《信条》是诺兰作品。《阿凡达》是卡梅隆作品。",
+    "tags": [
+      "电影"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0355",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0356",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0357",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0358",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0359",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0360",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0361",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0362",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0363",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0364",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_entertainment_0365",
+    "stage": "diamond",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些电影获得过奥斯卡最佳影片？",
+    "options": [
+      "《泰坦尼克号》",
+      "《阿凡达》",
+      "《寄生虫》",
+      "《盗梦空间》"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《泰坦尼克号》(1998)、《寄生虫》(2020)获最佳影片。《阿凡达》《盗梦空间》未获。",
+    "tags": [
+      "奥斯卡"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0366",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0367",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "心肺复苏时胸外按压的频率应为每分钟多少次？",
+    "options": [
+      "60-80次",
+      "100-120次",
+      "150-180次",
+      "200次以上"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "2020指南建议胸外按压频率100-120次/分钟。",
+    "tags": [
+      "急救"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0368",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0369",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0370",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0371",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0372",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0373",
+    "stage": "diamond",
+    "category": "life",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0374",
+    "stage": "diamond",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0375",
+    "stage": "diamond",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0376",
+    "stage": "diamond",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0377",
+    "stage": "diamond",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_life_0378",
+    "stage": "diamond",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些食物不宜空腹食用？",
+    "options": [
+      "牛奶",
+      "柿子",
+      "香蕉",
+      "白开水"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "柿子和香蕉不宜空腹食用。牛奶和白开水可以。",
+    "tags": [
+      "健康"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0379",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0380",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "相对论是谁提出的？",
+    "options": [
+      "牛顿",
+      "爱因斯坦",
+      "霍金",
+      "伽利略"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1905年爱因斯坦提出狭义相对论。",
+    "tags": [
+      "物理"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0381",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0382",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0383",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0384",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0385",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0386",
+    "stage": "diamond",
+    "category": "science",
+    "type": "single",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0387",
+    "stage": "diamond",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0388",
+    "stage": "diamond",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0389",
+    "stage": "diamond",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_diamond_science_0390",
+    "stage": "diamond",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 5,
+    "question": "下列哪些是化学变化？",
+    "options": [
+      "冰融化",
+      "铁生锈",
+      "纸张燃烧",
+      "水蒸发"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "铁生锈和纸张燃烧是化学变化。冰融化和水蒸发是物理变化。",
+    "tags": [
+      "化学"
+    ]
+  },
+  {
+    "id": "q_king_history_0391",
+    "stage": "king",
+    "category": "history",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0392",
+    "stage": "king",
+    "category": "history",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些是中国古代的著名变法？",
+    "options": [
+      "商鞅变法",
+      "王安石变法",
+      "戊戌变法",
+      "洋务运动"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "商鞅变法(秦)、王安石变法(宋)、戊戌变法(清)是著名变法。洋务运动不是变法。",
+    "tags": [
+      "变法"
+    ]
+  },
+  {
+    "id": "q_king_history_0393",
+    "stage": "king",
+    "category": "history",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0394",
+    "stage": "king",
+    "category": "history",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0395",
+    "stage": "king",
+    "category": "history",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0396",
+    "stage": "king",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0397",
+    "stage": "king",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0398",
+    "stage": "king",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_history_0399",
+    "stage": "king",
+    "category": "history",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "下列哪些是明清时期的内阁首辅？",
+    "options": [
+      "张居正",
+      "严嵩",
+      "王安石",
+      "和珅"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "张居正（明万历首辅）和严嵩（明嘉靖首辅）。王安石是北宋，和珅是清朝军机大臣非内阁。",
+    "tags": [
+      "明朝",
+      "内阁"
+    ]
+  },
+  {
+    "id": "q_king_literature_0400",
+    "stage": "king",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0401",
+    "stage": "king",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些是鲁迅的小说集？",
+    "options": [
+      "《呐喊》",
+      "《彷徨》",
+      "《朝花夕拾》",
+      "《野草》"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《呐喊》《彷徨》是小说集。《朝花夕拾》是散文集，《野草》是散文诗集。",
+    "tags": [
+      "现代文学"
+    ]
+  },
+  {
+    "id": "q_king_literature_0402",
+    "stage": "king",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0403",
+    "stage": "king",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0404",
+    "stage": "king",
+    "category": "literature",
+    "type": "single",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0405",
+    "stage": "king",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0406",
+    "stage": "king",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0407",
+    "stage": "king",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_literature_0408",
+    "stage": "king",
+    "category": "literature",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "《文心雕龙》的作者是？",
+    "options": [
+      "刘勰",
+      "钟嵘",
+      "陆机",
+      "曹丕"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《文心雕龙》为南朝刘勰所著文学理论专著。",
+    "tags": [
+      "文学理论"
+    ]
+  },
+  {
+    "id": "q_king_math_0409",
+    "stage": "king",
+    "category": "math",
+    "type": "single",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0410",
+    "stage": "king",
+    "category": "math",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些方程的解为 x=2？",
+    "options": [
+      "x²-4=0",
+      "x²-3x+2=0",
+      "x²+2x-8=0",
+      "x²-2x=0"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "x²-3x+2=0 → x=1或2；x²+2x-8=0 → x=2或-4。x²-4=0 → x=±2。x²-2x=0 → x=0或2。只有B和C的解集包含x=2。",
+    "tags": [
+      "方程"
+    ]
+  },
+  {
+    "id": "q_king_math_0411",
+    "stage": "king",
+    "category": "math",
+    "type": "single",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0412",
+    "stage": "king",
+    "category": "math",
+    "type": "single",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0413",
+    "stage": "king",
+    "category": "math",
+    "type": "single",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0414",
+    "stage": "king",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0415",
+    "stage": "king",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0416",
+    "stage": "king",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_math_0417",
+    "stage": "king",
+    "category": "math",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "∫₀¹ x² dx = ?",
+    "options": [
+      "1/2",
+      "1/3",
+      "1/4",
+      "1"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "∫x²dx = x³/3，代入0和1得 1/3。",
+    "tags": [
+      "微积分"
+    ]
+  },
+  {
+    "id": "q_king_geo_0418",
+    "stage": "king",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0419",
+    "stage": "king",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 6,
+    "question": "下列哪些河流最终注入太平洋？",
+    "options": [
+      "长江",
+      "黄河",
+      "湄公河",
+      "伏尔加河"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "长江、黄河、湄公河注入太平洋。伏尔加河注入里海（内流河）。",
+    "tags": [
+      "河流"
+    ]
+  },
+  {
+    "id": "q_king_geo_0420",
+    "stage": "king",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0421",
+    "stage": "king",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0422",
+    "stage": "king",
+    "category": "geo",
+    "type": "single",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0423",
+    "stage": "king",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0424",
+    "stage": "king",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0425",
+    "stage": "king",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_geo_0426",
+    "stage": "king",
+    "category": "geo",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "非洲最长的河流是？",
+    "options": [
+      "刚果河",
+      "尼罗河",
+      "尼日尔河",
+      "赞比西河"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "尼罗河约6650公里，既是非洲最长也是世界最长。",
+    "tags": [
+      "非洲"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0427",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0428",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 6,
+    "question": "黑泽明电影《罗生门》改编自谁的小说？",
+    "options": [
+      "川端康成",
+      "芥川龙之介",
+      "三岛由纪夫",
+      "村上春树"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "《罗生门》改编自芥川龙之介的短篇小说。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0429",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0430",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "single",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0431",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0432",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0433",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_entertainment_0434",
+    "stage": "king",
+    "category": "entertainment",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "黑泽明的《七武士》上映于哪一年？",
+    "options": [
+      "1954",
+      "1960",
+      "1948",
+      "1965"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "《七武士》于1954年上映，是黑泽明的代表作。",
+    "tags": [
+      "日本电影"
+    ]
+  },
+  {
+    "id": "q_king_life_0435",
+    "stage": "king",
+    "category": "life",
+    "type": "single",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0436",
+    "stage": "king",
+    "category": "life",
+    "type": "single",
+    "difficulty": 6,
+    "question": "根据《劳动法》，下列哪些属于法定节假日？",
+    "options": [
+      "春节",
+      "国庆节",
+      "圣诞节",
+      "中秋节"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "春节、国庆、中秋是法定节假日。圣诞节不是中国法定节假日。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0437",
+    "stage": "king",
+    "category": "life",
+    "type": "single",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0438",
+    "stage": "king",
+    "category": "life",
+    "type": "single",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0439",
+    "stage": "king",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0440",
+    "stage": "king",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0441",
+    "stage": "king",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_life_0442",
+    "stage": "king",
+    "category": "life",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "根据《民法典》，诉讼时效一般为几年？",
+    "options": [
+      "1年",
+      "2年",
+      "3年",
+      "5年"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "《民法典》规定一般诉讼时效为3年。",
+    "tags": [
+      "法律"
+    ]
+  },
+  {
+    "id": "q_king_science_0443",
+    "stage": "king",
+    "category": "science",
+    "type": "single",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0444",
+    "stage": "king",
+    "category": "science",
+    "type": "single",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0445",
+    "stage": "king",
+    "category": "science",
+    "type": "single",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0446",
+    "stage": "king",
+    "category": "science",
+    "type": "single",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0447",
+    "stage": "king",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0448",
+    "stage": "king",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0449",
+    "stage": "king",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  },
+  {
+    "id": "q_king_science_0450",
+    "stage": "king",
+    "category": "science",
+    "type": "multi",
+    "difficulty": 6,
+    "question": "DNA的双螺旋结构由谁发现？",
+    "options": [
+      "爱因斯坦",
+      "沃森和克里克",
+      "达尔文",
+      "孟德尔"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "1953年沃森和克里克发现DNA双螺旋结构。",
+    "tags": [
+      "生物"
+    ]
+  }
+]
