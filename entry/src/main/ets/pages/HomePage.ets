@@ -2,8 +2,8 @@
  * 首页 - 段位地图
  */
 import { STAGES, getStageById, StageConfig } from '../model/Stage';
-import { UserProgress, UserProfile } from '../model/UserProgress';
-import { SeasonInfo } from '../model/SeasonInfo';
+import { UserProgress, UserProfile, createDefaultProgress, createDefaultProfile } from '../model/UserProgress';
+import { SeasonInfo, createDefaultSeasonInfo } from '../model/SeasonInfo';
 import { SettingsDialog } from '../components/SettingsDialog';
 import { EditProfileDialog } from '../components/EditProfileDialog';
 import { AboutDialog } from '../components/AboutDialog';
@@ -343,8 +343,5 @@ struct HomePage {
     .onClick(() => this.onStageClick(stage))
   }
 }
-
-import { createDefaultProgress, createDefaultProfile } from '../model/UserProgress';
-import { createDefaultSeasonInfo } from '../model/SeasonInfo';
 
 export default HomePage;

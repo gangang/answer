@@ -29,7 +29,10 @@ export class QuestionRepository {
     }
     try {
       const rawFile = await this.context.resourceManager.getRawFileContent(QUESTIONS_FILE);
-      const text = rawFile.map((b: number) => String.fromCharCode(b & 0xFF)).join('');
+      let text = '';
+      for (let i = 0; i < rawFile.length; i++) {
+        text += String.fromCharCode(rawFile[i] & 0xFF);
+      }
       this.questions = JSON.parse(text) as Question[];
       this.loaded = true;
       console.info(`[QuestionRepository] Loaded ${this.questions.length} questions`);
