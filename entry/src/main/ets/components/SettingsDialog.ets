@@ -2,6 +2,7 @@
  * 设置弹窗
  */
 import { ColorTheme } from '../utils/ColorTheme';
+import { promptAction } from '@kit.ArkUI';
 
 @Component
 export struct SettingsDialog {
@@ -45,9 +46,27 @@ export struct SettingsDialog {
 
           this.SettingsItem('ℹ️', '关于', '了解智慧闯关', '#e8f5e9', () => { this.onAbout() })
           this.SettingsItem('📋', '版本号', 'v1.0.0 (MVP)', '#e3f2fd', () => {})
-          this.SettingsItem('🔒', '权限说明', '存储、网络等权限用途', '#fff3e0', () => {})
-          this.SettingsItem('📤', '分享设置', '分享得复活卡', '#fce4ec', () => {})
-          this.SettingsItem('💬', '意见反馈', '帮助我们改进', '#f3e5f5', () => {})
+          this.SettingsItem('🔒', '权限说明', '存储、网络等权限用途', '#fff3e0', () => {
+            promptAction.showDialog({
+              title: '权限说明',
+              message: '存储权限：保存答题进度和用户设置\n网络权限：后续版本获取题库更新\n\n本应用不收集任何个人信息。',
+              buttons: [{ text: '知道了', color: '#7c5cf0' }]
+            });
+          })
+          this.SettingsItem('📤', '分享设置', '分享得复活卡', '#fce4ec', () => {
+            promptAction.showDialog({
+              title: '分享设置',
+              message: '通关阶段后可分享成就卡片到微信、QQ 等平台。\n每日首次分享可获得 1 张复活卡。',
+              buttons: [{ text: '知道了', color: '#7c5cf0' }]
+            });
+          })
+          this.SettingsItem('💬', '意见反馈', '帮助我们改进', '#f3e5f5', () => {
+            promptAction.showDialog({
+              title: '意见反馈',
+              message: '反馈邮箱：support@zhimei-chuangguan.com',
+              buttons: [{ text: '知道了', color: '#7c5cf0' }]
+            });
+          })
         }
         .width('88%')
         .backgroundColor('#ffffff')

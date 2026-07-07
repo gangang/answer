@@ -13,6 +13,7 @@ export struct StageClearDialog {
   onClose: () => void = () => {};
   onContinue: () => void = () => {};
   onShare: () => void = () => {};
+  onSave: () => void = () => {};
 
   private getNextStageName(): string {
     if (!this.clearedStage) return '';
@@ -34,192 +35,210 @@ export struct StageClearDialog {
   build() {
     if (this.show && this.clearedStage) {
       Stack() {
+        // 遮罩
         Column()
           .width('100%')
           .height('100%')
           .backgroundColor('rgba(45,38,84,0.4)')
           .onClick(() => this.onClose())
 
+        // 弹窗
         Column() {
-          Row() {
-            Text('✕')
-              .fontSize(15)
-              .fontColor('#ffffff')
-              .textAlign(TextAlign.Center)
-              .width(32).height(32)
-              .borderRadius(16)
-              .backgroundColor('rgba(255,255,255,0.3)')
-              .onClick(() => this.onClose())
-          }
-          .width('100%')
-          .justifyContent(FlexAlign.End)
-          .padding({ right: 14, top: 14 })
+          Scroll() {
+            Column() {
+              // 头部庆祝区（渐变）+ 关闭按钮浮在右上
+              Stack({ alignContent: Alignment.TopEnd }) {
+                Column() {
+                  Text('🎉')
+                    .fontSize(56)
+                    .margin({ bottom: 8 })
+                  Text('恭喜通关！')
+                    .fontSize(24)
+                    .fontWeight(FontWeight.Bold)
+                    .fontColor('#ffffff')
+                    .margin({ bottom: 4 })
+                  Text(`${this.clearedStage.name}段位已完成`)
+                    .fontSize(14)
+                    .fontColor('rgba(255,255,255,0.85)')
+                }
+                .width('100%')
+                .padding({ top: 36, bottom: 28 })
+                .linearGradient({
+                  angle: 155,
+                  colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
+                })
 
-          // 庆祝区
-          Column() {
-            Text('🎉')
-              .fontSize(56)
-              .margin({ bottom: 8 })
-            Text('恭喜通关！')
-              .fontSize(24)
-              .fontWeight(FontWeight.Bold)
-              .fontColor('#ffffff')
-              .margin({ bottom: 4 })
-            Text(`${this.clearedStage.name}段位已完成`)
-              .fontSize(14)
-              .fontColor('rgba(255,255,255,0.85)')
-          }
-          .width('100%')
-          .padding({ top: 8, bottom: 28 })
-          .linearGradient({
-            angle: 155,
-            colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
-          })
-
-          // 段位升级
-          Row({ space: 20 }) {
-            Column({ space: 4 }) {
-              Text(this.clearedStage.icon)
-                .fontSize(36)
-                .opacity(0.35)
-              Text(this.clearedStage.name)
-                .fontSize(12)
-                .fontColor('#b8b3d0')
-            }
-            Text('→')
-              .fontSize(24)
-              .fontColor('#b8b3d0')
-            Column({ space: 4 }) {
-              Text(this.getNextStageIcon())
-                .fontSize(48)
-              Text(this.getNextStageName())
-                .fontSize(14)
-                .fontWeight(FontWeight.Bold)
-                .fontColor('#2d2654')
-            }
-          }
-          .padding({ top: 24, bottom: 16 })
-
-          // 统计
-          Row({ space: 10 }) {
-            this.StatCard('⏱', this.stageTimeStr, '通关用时')
-            this.StatCard('✅', `${this.clearedStage.count}`, '答对题数')
-          }
-          .padding({ left: 24, right: 24, bottom: 10 })
-          Row({ space: 10 }) {
-            this.StatCard('💊', `${this.progress?.reviveUsedInStage ?? 0}`, '复活卡')
-            this.StatCard('🔥', `${this.progress?.bestComboInStage ?? 0}`, '最高连击')
-          }
-          .padding({ left: 24, right: 24, bottom: 24 })
-
-          // 分享卡片
-          Column() {
-            Text('🏆 智慧闯关 · 通关成就')
-              .fontSize(13)
-              .fontColor('rgba(255,255,255,0.8)')
-              .margin({ bottom: 16 })
-            Text(this.clearedStage.icon)
-              .fontSize(52)
-              .margin({ bottom: 8 })
-            Text(`${this.clearedStage.name}段位`)
-              .fontSize(22)
-              .fontWeight(FontWeight.Bold)
-              .fontColor('#ffffff')
-              .margin({ bottom: 16 })
-
-            Row({ space: 24 }) {
-              Column({ space: 2 }) {
-                Text(this.stageTimeStr).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#ffffff')
-                Text('用时').fontSize(10).fontColor('rgba(255,255,255,0.7)')
+                Text('✕')
+                  .fontSize(15)
+                  .fontColor('#ffffff')
+                  .textAlign(TextAlign.Center)
+                  .width(32).height(32)
+                  .borderRadius(16)
+                  .backgroundColor('rgba(255,255,255,0.3)')
+                  .margin({ top: 14, right: 14 })
+                  .onClick(() => this.onClose())
               }
-              Column({ space: 2 }) {
-                Text(`${this.clearedStage.count}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#ffffff')
-                Text('答对').fontSize(10).fontColor('rgba(255,255,255,0.7)')
-              }
-              Column({ space: 2 }) {
-                Text(`${this.progress?.bestComboInStage ?? 0}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#ffffff')
-                Text('最高连击').fontSize(10).fontColor('rgba(255,255,255,0.7)')
-              }
-            }
-            .margin({ bottom: 16 })
 
-            Text(`"${this.getSlogan()}"`)
-              .fontSize(15)
-              .fontWeight(FontWeight.Medium)
-              .fontColor('#ffffff')
-              .padding({ top: 10, bottom: 10 })
-              .borderWidth({ top: 1, bottom: 1 })
-              .borderColor('rgba(255,255,255,0.2)')
+              // 段位升级
+              Row({ space: 20 }) {
+                Column({ space: 4 }) {
+                  Text(this.clearedStage.icon)
+                    .fontSize(36)
+                    .opacity(0.35)
+                  Text(this.clearedStage.name)
+                    .fontSize(12)
+                    .fontColor('#b8b3d0')
+                }
+                Text('→')
+                  .fontSize(24)
+                  .fontColor('#b8b3d0')
+                Column({ space: 4 }) {
+                  Text(this.getNextStageIcon())
+                    .fontSize(48)
+                  Text(this.getNextStageName())
+                    .fontSize(14)
+                    .fontWeight(FontWeight.Bold)
+                    .fontColor('#2d2654')
+                }
+              }
+              .padding({ top: 24, bottom: 16 })
+
+              // 统计
+              Row({ space: 10 }) {
+                this.StatCard('⏱', this.stageTimeStr, '通关用时')
+                this.StatCard('✅', `${this.clearedStage.count}`, '答对题数')
+              }
+              .padding({ left: 24, right: 24, bottom: 10 })
+              Row({ space: 10 }) {
+                this.StatCard('💊', `${this.progress?.reviveUsedInStage ?? 0}`, '复活卡')
+                this.StatCard('🔥', `${this.progress?.bestComboInStage ?? 0}`, '最高连击')
+              }
+              .padding({ left: 24, right: 24, bottom: 24 })
+
+              // 分享卡片
+              Column() {
+                Text('🏆 智慧闯关 · 通关成就')
+                  .fontSize(13)
+                  .fontColor('rgba(255,255,255,0.8)')
+                  .margin({ bottom: 16 })
+                Text(this.clearedStage.icon)
+                  .fontSize(52)
+                  .margin({ bottom: 8 })
+                Text(`${this.clearedStage.name}段位`)
+                  .fontSize(22)
+                  .fontWeight(FontWeight.Bold)
+                  .fontColor('#ffffff')
+                  .margin({ bottom: 16 })
+
+                Row({ space: 24 }) {
+                  Column({ space: 2 }) {
+                    Text(this.stageTimeStr).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#ffffff')
+                    Text('用时').fontSize(10).fontColor('rgba(255,255,255,0.7)')
+                  }
+                  Column({ space: 2 }) {
+                    Text(`${this.clearedStage.count}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#ffffff')
+                    Text('答对').fontSize(10).fontColor('rgba(255,255,255,0.7)')
+                  }
+                  Column({ space: 2 }) {
+                    Text(`${this.progress?.bestComboInStage ?? 0}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#ffffff')
+                    Text('最高连击').fontSize(10).fontColor('rgba(255,255,255,0.7)')
+                  }
+                }
+                .margin({ bottom: 16 })
+
+                Text(`"${this.getSlogan()}"`)
+                  .fontSize(15)
+                  .fontWeight(FontWeight.Medium)
+                  .fontColor('#ffffff')
+                  .padding({ top: 10, bottom: 10 })
+                  .borderWidth({ top: 1, bottom: 1 })
+                  .borderColor('rgba(255,255,255,0.2)')
+                  .width('100%')
+                  .textAlign(TextAlign.Center)
+                  .margin({ bottom: 16 })
+
+                Row({ space: 8 }) {
+                  Text('📱')
+                    .fontSize(26)
+                    .width(44).height(44)
+                    .textAlign(TextAlign.Center)
+                    .borderRadius(8)
+                    .backgroundColor('#ffffff')
+                  Text('扫码来挑战')
+                    .fontSize(12)
+                    .fontColor('rgba(255,255,255,0.7)')
+                }
+              }
               .width('100%')
-              .textAlign(TextAlign.Center)
-              .margin({ bottom: 16 })
+              .padding({ left: 20, right: 20, top: 24, bottom: 24 })
+              .borderRadius(20)
+              .linearGradient({
+                angle: 155,
+                colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
+              })
+              .margin({ left: 24, right: 24, bottom: 20 })
+              .shadow({ radius: 24, color: 'rgba(124,92,240,0.25)', offsetX: 0, offsetY: 8 })
+              .id('shareCard')
 
-            Row({ space: 8 }) {
-              Text('📱')
-                .fontSize(26)
-                .width(44).height(44)
-                .textAlign(TextAlign.Center)
-                .borderRadius(8)
-                .backgroundColor('#ffffff')
-              Text('扫码来挑战')
-                .fontSize(12)
-                .fontColor('rgba(255,255,255,0.7)')
+              // 按钮区（统一左右 24 边距）
+              Column({ space: 8 }) {
+                Button('📤 分享炫耀')
+                  .fontSize(16)
+                  .fontWeight(FontWeight.Bold)
+                  .fontColor('#ffffff')
+                  .backgroundColor('#00d9a3')
+                  .borderRadius(16)
+                  .width('100%')
+                  .onClick(() => this.onShare())
+
+                Text('💡 每日首次分享可额外获得 1 张复活卡')
+                  .fontSize(12)
+                  .fontColor('#00d9a3')
+
+                Button('💾 保存到相册')
+                  .fontSize(16)
+                  .fontWeight(FontWeight.Bold)
+                  .fontColor('#6b6585')
+                  .backgroundColor('#f8f7fc')
+                  .borderRadius(16)
+                  .width('100%')
+                  .borderWidth(2)
+                  .borderColor('#eceaf5')
+                  .onClick(() => this.onSave())
+
+                if (getNextStage(this.clearedStage.id)) {
+                  Button(`继续挑战${this.getNextStageName()} →`)
+                    .fontSize(16)
+                    .fontWeight(FontWeight.Bold)
+                    .fontColor('#ffffff')
+                    .backgroundColor('#7c5cf0')
+                    .borderRadius(16)
+                    .width('100%')
+                    .onClick(() => this.onContinue())
+                }
+
+                Button('休息一下')
+                  .fontSize(16)
+                  .fontWeight(FontWeight.Bold)
+                  .fontColor('#6b6585')
+                  .backgroundColor('#f8f7fc')
+                  .borderRadius(16)
+                  .width('100%')
+                  .borderWidth(2)
+                  .borderColor('#eceaf5')
+                  .onClick(() => this.onClose())
+              }
+              .width('100%')
+              .padding({ left: 24, right: 24, bottom: 24 })
             }
           }
-          .width('100%')
-          .padding({ left: 20, right: 20, top: 24, bottom: 24 })
-          .borderRadius(20)
-          .linearGradient({
-            angle: 155,
-            colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
-          })
-          .margin({ left: 24, right: 24, bottom: 20 })
-          .shadow({ radius: 24, color: 'rgba(124,92,240,0.25)', offsetX: 0, offsetY: 8 })
-
-          // 按钮
-          Button('📤 分享炫耀')
-            .fontSize(16)
-            .fontWeight(FontWeight.Bold)
-            .fontColor('#ffffff')
-            .backgroundColor('#00d9a3')
-            .borderRadius(16)
-            .width('100%')
-            .margin({ bottom: 8 })
-            .onClick(() => this.onShare())
-
-          Text('💡 每日首次分享可额外获得 1 张复活卡')
-            .fontSize(12)
-            .fontColor('#00d9a3')
-            .margin({ bottom: 8 })
-
-          if (getNextStage(this.clearedStage.id)) {
-            Button(`继续挑战${this.getNextStageName()} →`)
-              .fontSize(16)
-              .fontWeight(FontWeight.Bold)
-              .fontColor('#ffffff')
-              .backgroundColor('#7c5cf0')
-              .borderRadius(16)
-              .width('100%')
-              .margin({ bottom: 8 })
-              .onClick(() => this.onContinue())
-          }
-
-          Button('休息一下')
-            .fontSize(16)
-            .fontWeight(FontWeight.Bold)
-            .fontColor('#6b6585')
-            .backgroundColor('#f8f7fc')
-            .borderRadius(16)
-            .width('100%')
-            .borderWidth(2)
-            .borderColor('#eceaf5')
-            .margin({ bottom: 24 })
-            .onClick(() => this.onClose())
+          .scrollBar(BarState.Off)
+          .constraintSize({ maxHeight: '85%' })
         }
         .width('88%')
         .backgroundColor('#ffffff')
         .borderRadius(28)
-        .constraintSize({ maxHeight: '90%' })
+        .clip(true)
       }
       .width('100%')
       .height('100%')

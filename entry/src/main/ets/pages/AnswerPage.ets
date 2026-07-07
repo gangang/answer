@@ -1,7 +1,10 @@
 /**
  * 答题页 - 核心交互页面
  */
-import { router } from '@kit.ArkUI';
+import { router, promptAction } from '@kit.ArkUI';
+import { common } from '@kit.AbilityKit';
+import { ShareUtil } from '../utils/ShareUtil';
+import { WindowUtil } from '../utils/WindowUtil';
 import { Question } from '../model/Question';
 import { UserProgress, createDefaultProgress } from '../model/UserProgress';
 import { getStageById, getNextStage, StageConfig } from '../model/Stage';
@@ -14,10 +17,14 @@ import { OptionCard } from '../components/OptionCard';
 import { QuizToast } from '../components/QuizToast';
 import { StageClearDialog } from '../components/StageClearDialog';
 
+const OPTION_LABELS: string[] = ['A', 'B', 'C', 'D', 'E', 'F'];
+
 @Entry
 @Component
 struct AnswerPage {
   @State progress: UserProgress = (AppStorage.get('progress') as UserProgress) ?? createDefaultProgress();
+  @State statusBarHeight: number = (AppStorage.get('statusBarHeight') as number) ?? 0;
+  @State navBarHeight: number = (AppStorage.get('navBarHeight') as number) ?? 0;
   @State currentQuestion: Question | null = null;
   @State questionList: Question[] = [];
   @State selectedOptions: number[] = [];
@@ -49,6 +56,14 @@ struct AnswerPage {
 
   aboutToDisappear(): void {
     this.stopTimer();
+  }
+
+  onPageShow(): void {
+    WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext, '#2d2654');
+  }
+
+  onPageHide(): void {
+    WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext, '#ffffff');
   }
 
   private async initStage(): Promise<void> {
@@ -123,10 +138,6 @@ struct AnswerPage {
       }
     }
     this.updateOptionStates();
-
-    if (this.currentQuestion.type === 'single' || this.currentQuestion.type === 'judge') {
-      setTimeout(() => this.submitAnswer(), 200);
-    }
   }
 
   private updateOptionStates(): void {
@@ -221,6 +232,19 @@ struct AnswerPage {
     const seconds = Math.floor((elapsed % 60000) / 1000);
     this.stageTimeStr = `${minutes}分${seconds}秒`;
 
+    // 通关即解锁下一阶段：把 currentStage 推进到下一阶段（重置该阶段进度）
+    // 这样无论"继续挑战"还是"休息一下"返回首页，下一阶段都是可进入的 current 状态
+    const next = getNextStage(stage.id);
+    if (next) {
+      this.progress.currentStage = next.id;
+      this.progress.currentQuestionIndex = 0;
+      this.progress.stageCorrectCount = 0;
+      this.progress.currentCombo = 0;
+      this.progress.stageStartTime = Date.now();
+      this.progress.reviveUsedInStage = 0;
+      this.progress.bestComboInStage = 0;
+    }
+
     this.saveProgress();
     this.showClearDialog = true;
   }
@@ -256,20 +280,13 @@ struct AnswerPage {
 
   private continueNextStage(): void {
     this.showClearDialog = false;
-    const next = getNextStage(this.progress.currentStage);
+    const next = getNextStage(this.clearedStage?.id ?? this.progress.currentStage);
     if (next) {
-      this.progress.currentStage = next.id;
-      this.progress.currentQuestionIndex = 0;
-      this.progress.stageCorrectCount = 0;
-      this.progress.currentCombo = 0;
-      this.progress.stageStartTime = Date.now();
-      this.stageStartTime = Date.now();
-      this.progress.reviveUsedInStage = 0;
-      this.progress.bestComboInStage = 0;
-      this.saveProgress();
+      // currentStage 已在 onStageClear 推进到 next，直接开始下一阶段答题
+      this.stageStartTime = this.progress.stageStartTime > 0 ? this.progress.stageStartTime : Date.now();
       this.initStage();
     } else {
-      try { router.back(); } catch (e) { console.error(`router back failed: ${JSON.stringify(e)}`); }
+      this.goBack();
     }
   }
 
@@ -281,18 +298,28 @@ struct AnswerPage {
 
   private getCorrectAnswerText(): string {
     if (!this.currentQuestion) return '';
+    const isJudge = this.currentQuestion.type === 'judge';
     const parts: string[] = [];
     for (const i of this.currentQuestion.answer) {
-      parts.push(this.currentQuestion.options[i]);
+      if (isJudge) {
+        parts.push(this.currentQuestion.options[i]);
+      } else {
+        parts.push(`${OPTION_LABELS[i] ?? ''} ${this.currentQuestion.options[i]}`);
+      }
     }
     return parts.join('、');
   }
 
   private getSelectedText(): string {
     if (!this.currentQuestion) return '';
+    const isJudge = this.currentQuestion.type === 'judge';
     const parts: string[] = [];
     for (const i of this.selectedOptions) {
-      parts.push(this.currentQuestion.options[i]);
+      if (isJudge) {
+        parts.push(this.currentQuestion.options[i]);
+      } else {
+        parts.push(`${OPTION_LABELS[i] ?? ''} ${this.currentQuestion.options[i]}`);
+      }
     }
     return parts.join('、');
   }
@@ -306,13 +333,20 @@ struct AnswerPage {
     }
   }
 
-  private handleShare(): void {
+  private async handleShare(): Promise<void> {
+    const ctx = getContext(this) as common.UIAbilityContext;
+    const ok = await ShareUtil.captureAndShare(ctx, 'shareCard');
     const today = SeasonManager.getToday();
-    if (this.progress.lastShareDate !== today) {
+    if (ok && this.progress.lastShareDate !== today) {
       this.progress.lastShareDate = today;
       this.progress.reviveCards += SHARE_REVIVE_CARDS;
       this.saveProgress();
     }
+  }
+
+  private async handleSave(): Promise<void> {
+    const ctx = getContext(this) as common.UIAbilityContext;
+    await ShareUtil.captureAndSave(ctx, 'shareCard');
   }
 
   private goBack(): void {
@@ -334,6 +368,9 @@ struct AnswerPage {
             .backgroundColor('#f5f3ff')
             .onClick(() => this.goBack())
 
+          Blank()
+            .layoutWeight(1)
+
           Text(`${getStageById(this.progress.currentStage).icon} ${getStageById(this.progress.currentStage).name}段位`)
             .fontSize(14)
             .fontWeight(FontWeight.Bold)
@@ -341,6 +378,9 @@ struct AnswerPage {
             .padding({ left: 16, right: 16, top: 6, bottom: 6 })
             .borderRadius(14)
             .linearGradient({ angle: 135, colors: [['#f5f3ff', 0], ['#ede8ff', 1]] })
+
+          Blank()
+            .layoutWeight(1)
 
           Row({ space: 4 }) {
             Text('💊').fontSize(14).fontColor('#e8336e')
@@ -351,7 +391,7 @@ struct AnswerPage {
           .linearGradient({ angle: 135, colors: [['#fff0f4', 0], ['#ffd6e0', 1]] })
         }
         .width('100%')
-        .padding({ left: 20, right: 20, top: 14, bottom: 12 })
+        .padding({ left: 20, right: 20, top: this.statusBarHeight + 14, bottom: 12 })
         .backgroundColor('#ffffff')
         .shadow({ radius: 12, color: 'rgba(124,92,240,0.04)', offsetX: 0, offsetY: 2 })
 
@@ -405,6 +445,7 @@ struct AnswerPage {
                   .lineHeight(30)
               }
               .width('100%')
+              .alignItems(HorizontalAlign.Start)
               .padding({ left: 24, right: 24, top: 28, bottom: 28 })
               .borderRadius(20)
               .backgroundColor('#ffffff')
@@ -425,7 +466,7 @@ struct AnswerPage {
               Column({ space: 12 }) {
                 ForEach(this.currentQuestion.options, (opt: string, index: number) => {
                   OptionCard({
-                    label: String.fromCharCode(65 + index),
+                    label: OPTION_LABELS[index] ?? '',
                     text: opt,
                     state: this.optionStates[index] ?? 0,
                     disabled: this.submitted,
@@ -433,7 +474,7 @@ struct AnswerPage {
                       this.toggleOption(index);
                     }
                   })
-                }, (opt: string, index: number) => `${index}`)
+                }, (opt: string, index: number) => `${this.currentQuestion?.id ?? ''}_${index}`)
               }
               .padding({ left: 20, right: 20 })
             }
@@ -465,8 +506,8 @@ struct AnswerPage {
         .scrollBar(BarState.Off)
         .layoutWeight(1)
 
-        // 吸底提交按钮
-        if (this.currentQuestion && this.currentQuestion.type === 'multi' && !this.submitted) {
+        // 吸底提交按钮（所有题型统一确认提交）
+        if (this.currentQuestion && !this.submitted) {
           Row() {
             Button('确认提交')
               .fontSize(18)
@@ -479,7 +520,8 @@ struct AnswerPage {
               .onClick(() => this.submitAnswer())
           }
           .width('100%')
-          .padding({ left: 20, right: 20, top: 12, bottom: 24 })
+          .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.BOTTOM])
+          .padding({ left: 20, right: 20, top: 12, bottom: this.navBarHeight + 24 })
           .backgroundColor('#f5f3ff')
         }
       }
@@ -562,28 +604,43 @@ struct AnswerPage {
             .backgroundColor('#f8f7fc')
             .margin({ left: 24, right: 24, bottom: 24 })
 
-            Button(`💊 使用复活卡 (剩余${this.progress.reviveCards}张)`)
-              .fontSize(16)
-              .fontWeight(FontWeight.Bold)
-              .fontColor('#ffffff')
-              .backgroundColor('#ff6b9d')
-              .borderRadius(16)
-              .width('100%')
-              .margin({ left: 24, right: 24, bottom: 10 })
-              .enabled(this.progress.reviveCards > 0)
-              .onClick(() => this.useRevive())
+            Column({ space: 10 }) {
+              Button(`💊 使用复活卡 (剩余${this.progress.reviveCards}张)`)
+                .fontSize(16)
+                .fontWeight(FontWeight.Bold)
+                .fontColor('#ffffff')
+                .backgroundColor('#ff6b9d')
+                .borderRadius(16)
+                .width('100%')
+                .enabled(this.progress.reviveCards > 0)
+                .onClick(() => this.useRevive())
 
-            Button(`🔄 从${getStageById(this.progress.currentStage).name}第1题重新开始`)
-              .fontSize(16)
-              .fontWeight(FontWeight.Bold)
-              .fontColor('#6b6585')
-              .backgroundColor('#f8f7fc')
-              .borderRadius(16)
-              .width('100%')
-              .borderWidth(2)
-              .borderColor('#eceaf5')
-              .margin({ left: 24, right: 24, bottom: 24 })
-              .onClick(() => this.restartStage())
+              Button('📺 看广告复活')
+                .fontSize(16)
+                .fontWeight(FontWeight.Bold)
+                .fontColor('#6b6585')
+                .backgroundColor('#f8f7fc')
+                .borderRadius(16)
+                .width('100%')
+                .borderWidth(2)
+                .borderColor('#eceaf5')
+                .onClick(() => {
+                  promptAction.showToast({ message: '广告功能开发中，MVP 暂未接入', duration: 2000 });
+                })
+
+              Button(`🔄 从${getStageById(this.progress.currentStage).name}第1题重新开始`)
+                .fontSize(16)
+                .fontWeight(FontWeight.Bold)
+                .fontColor('#6b6585')
+                .backgroundColor('#f8f7fc')
+                .borderRadius(16)
+                .width('100%')
+                .borderWidth(2)
+                .borderColor('#eceaf5')
+                .onClick(() => this.restartStage())
+            }
+            .width('100%')
+            .padding({ left: 20, right: 20, bottom: 24 })
           }
           .width('88%')
           .backgroundColor('#ffffff')
@@ -602,7 +659,8 @@ struct AnswerPage {
         stageTimeStr: this.stageTimeStr,
         onClose: () => { this.showClearDialog = false; this.goBack(); },
         onContinue: () => { this.continueNextStage(); },
-        onShare: () => { this.handleShare(); }
+        onShare: () => { this.handleShare(); },
+        onSave: () => { this.handleSave(); }
       })
     }
     .width('100%')

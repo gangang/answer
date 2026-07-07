@@ -25,3 +25,6 @@ Thumbs.db
 *.keystore
 *.p12
 signConfig.json
+
+# Claude Code
+.claude/

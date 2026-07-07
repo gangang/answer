@@ -70,13 +70,31 @@ export default class EntryAbility extends UIAbility {
   }
 
   onWindowStageCreate(windowStage: window.WindowStage): void {
-    windowStage.loadContent('pages/HomePage', (err) => {
+    windowStage.loadContent('pages/HomePage', async (err) => {
       if (err.code) {
         hilog.error(DOMAIN, 'AnswerApp', 'Failed to load content. Cause: %{public}s', JSON.stringify(err));
         return;
       }
       hilog.info(DOMAIN, 'AnswerApp', 'Succeeded in loading content.');
+      await this.setupWindow(windowStage);
     });
+  }
+
+  private async setupWindow(windowStage: window.WindowStage): Promise<void> {
+    try {
+      const mainWin = await windowStage.getMainWindow();
+      await mainWin.setWindowLayoutFullScreen(true);
+      await mainWin.setWindowSystemBarProperties({
+        statusBarContentColor: '#ffffff',
+        isStatusBarLightIcon: true
+      });
+      const sysAvoid = mainWin.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM);
+      AppStorage.setOrCreate('statusBarHeight', px2vp(sysAvoid.topRect.height));
+      const navAvoid = mainWin.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR);
+      AppStorage.setOrCreate('navBarHeight', px2vp(navAvoid.bottomRect.height));
+    } catch (err) {
+      hilog.error(DOMAIN, 'AnswerApp', 'Failed to setup window. Cause: %{public}s', JSON.stringify(err));
+    }
   }
 
   onWindowStageDestroy(): void {

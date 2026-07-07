@@ -24,7 +24,7 @@ export const STAGES: StageConfig[] = [
   {
     id: 'bronze',
     name: '青铜',
-    icon: '🔶',
+    icon: '🥉',
     start: 1, end: 30, count: 30,
     timeLimit: 30,
     multiRatio: 0, judgeRatio: 0.5,
@@ -35,7 +35,7 @@ export const STAGES: StageConfig[] = [
   {
     id: 'silver',
     name: '白银',
-    icon: '🔷',
+    icon: '🥈',
     start: 31, end: 70, count: 40,
     timeLimit: 25,
     multiRatio: 0, judgeRatio: 0.4,
@@ -46,7 +46,7 @@ export const STAGES: StageConfig[] = [
   {
     id: 'gold',
     name: '黄金',
-    icon: '🟡',
+    icon: '🥇',
     start: 71, end: 130, count: 60,
     timeLimit: 20,
     multiRatio: 0.2, judgeRatio: 0.1,
@@ -57,7 +57,7 @@ export const STAGES: StageConfig[] = [
   {
     id: 'platinum',
     name: '白金',
-    icon: '⚪',
+    icon: '💠',
     start: 131, end: 200, count: 70,
     timeLimit: 15,
     multiRatio: 0.3, judgeRatio: 0.05,
