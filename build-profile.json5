@@ -1,12 +1,26 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/zhangbaobao/DevEcoStudioProjects/answer/signing/zhiminchuangguan.p12",
+          "storePassword": "00000018FB615D1A8D217B06382047060427D3D83F395260A142876D52943E854D775F6396CA6646",
+          "keyAlias": "zhiminchuangguan",
+          "keyPassword": "0000001844F659E028170BEB39111ED7F39138CC07DC898D2A031E2EDD5CD7D491DEFA3A9FA4F9E1",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/zhangbaobao/DevEcoStudioProjects/answer/signing/chuangguanRelease.p7b",
+          "certpath": "/Users/zhangbaobao/DevEcoStudioProjects/answer/signing/闯关.cer"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
         "signingConfig": "default",
-        "targetSdkVersion": "26.0.0",
-        "compatibleSdkVersion": "26.0.0",
+        "targetSdkVersion": "6.1.0(23)",
+        "compatibleSdkVersion": "6.1.0(23)",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {

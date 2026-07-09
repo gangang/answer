@@ -291,7 +291,8 @@ struct AnswerPage {
   }
 
   private saveProgress(): void {
-    AppStorage.setOrCreate('progress', this.progress);
+    // 写入新对象引用，触发 @StorageLink 监听方（首页）刷新
+    AppStorage.setOrCreate('progress', JSON.parse(JSON.stringify(this.progress)) as UserProgress);
     const store = ProgressStore.getInstance();
     store.saveProgress(this.progress);
   }

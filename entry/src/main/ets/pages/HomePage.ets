@@ -19,7 +19,7 @@ const HERO_HEIGHT = 320;
 @Entry
 @Component
 struct HomePage {
-  @State progress: UserProgress = (AppStorage.get('progress') as UserProgress) ?? createDefaultProgress();
+  @StorageLink('progress') progress: UserProgress = createDefaultProgress();
   @State profile: UserProfile = (AppStorage.get('profile') as UserProfile) ?? createDefaultProfile();
   @State seasonInfo: SeasonInfo = (AppStorage.get('seasonInfo') as SeasonInfo) ?? createDefaultSeasonInfo();
   @State statusBarHeight: number = (AppStorage.get('statusBarHeight') as number) ?? 0;
@@ -31,10 +31,8 @@ struct HomePage {
   @State showSeasonDialog: boolean = false;
 
   aboutToAppear(): void {
-    const p = AppStorage.get('progress') as UserProgress;
     const pr = AppStorage.get('profile') as UserProfile;
     const si = AppStorage.get('seasonInfo') as SeasonInfo;
-    if (p) this.progress = p;
     if (pr) this.profile = pr;
     if (si) {
       this.seasonInfo = si;

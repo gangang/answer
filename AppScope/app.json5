@@ -1,7 +1,7 @@
 {
   "app": {
-    "bundleName": "com.example.answer",
-    "vendor": "example",
+    "bundleName": "com.zhiminchuangguan.app",
+    "vendor": "zhiminchuangguan",
     "versionCode": 1000000,
     "versionName": "1.0.0",
     "buildVersion": "1",
