@@ -44,7 +44,7 @@ export struct SettingsDialog {
             .fontColor('#2d2654')
             .padding({ top: 8, bottom: 16, left: 24 })
 
-          this.SettingsItem('ℹ️', '关于', '了解智慧闯关', '#e8f5e9', () => { this.onAbout() })
+          this.SettingsItem('ℹ️', '关于', '了解开窍一刻', '#e8f5e9', () => { this.onAbout() })
           this.SettingsItem('📋', '版本号', 'v1.0.0 (MVP)', '#e3f2fd', () => {})
           this.SettingsItem('🔒', '权限说明', '存储、网络等权限用途', '#fff3e0', () => {
             promptAction.showDialog({

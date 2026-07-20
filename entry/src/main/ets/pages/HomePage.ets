@@ -223,7 +223,7 @@ struct HomePage {
 
             // ====== 段位地图列表 ======
             Column({ space: 10 }) {
-              Text('🗺️ 闯关地图')
+              Text('🗺️ 题目地图')
                 .fontSize(18)
                 .fontWeight(FontWeight.Bold)
                 .fontColor('#2d2654')

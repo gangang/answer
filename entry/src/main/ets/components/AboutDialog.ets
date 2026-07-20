@@ -8,7 +8,7 @@ export struct AboutDialog {
   onClose: () => void = () => {};
 
   private readonly privacyText: string =
-    '智慧闯关 隐私政策\n\n更新日期：2026年7月5日\n\n' +
+    '开窍一刻 隐私政策\n\n更新日期：2026年7月5日\n\n' +
     '我们尊重并保护您的隐私。本应用不收集、不上传、不分享您的任何个人信息。\n\n' +
     '1. 信息存储\n您的答题进度、昵称、头像、设置等仅保存在设备本地，不会上传至服务器。卸载应用后数据将被清除。\n\n' +
     '2. 权限使用\n· 存储：保存答题进度与应用设置（应用沙箱内，无需额外授权）\n' +
@@ -74,7 +74,7 @@ export struct AboutDialog {
               .fontSize(48)
               .margin({ top: 12, bottom: 12 })
 
-            Text('智慧闯关')
+            Text('开窍一刻')
               .fontSize(22)
               .fontWeight(FontWeight.Bold)
               .fontColor('#2d2654')
@@ -85,7 +85,7 @@ export struct AboutDialog {
               .fontColor('#b8b3d0')
               .margin({ bottom: 24 })
 
-            Text('一款卡通风格的益智答题闯关 App。\n300 道趣味题目，6 大段位挑战。\n每周更新赛季，知识永不停歇！\n\n© 2026 智慧闯关团队')
+            Text('一款卡通风格的益智答题 App。\n300 道趣味题目，6 大段位挑战。\n每周更新赛季，知识永不停歇！\n\n© 2026 开窍一刻团队')
               .fontSize(14)
               .fontColor('#6b6585')
               .textAlign(TextAlign.Center)

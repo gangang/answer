@@ -25,6 +25,10 @@ Thumbs.db
 *.keystore
 *.p12
 signConfig.json
+# HarmonyOS 签名材料目录（含 .cer/.p7b/.csr/material 等，均为本地敏感文件）
+/signing/
+# 签名流程文档含明文密钥库密码，勿提交
+docs/signing.md
 
 # Claude Code
 .claude/

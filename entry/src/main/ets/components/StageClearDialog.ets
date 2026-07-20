@@ -117,7 +117,7 @@ export struct StageClearDialog {
 
               // 分享卡片
               Column() {
-                Text('🏆 智慧闯关 · 通关成就')
+                Text('🏆 开窍一刻 · 通关成就')
                   .fontSize(13)
                   .fontColor('rgba(255,255,255,0.8)')
                   .margin({ bottom: 16 })

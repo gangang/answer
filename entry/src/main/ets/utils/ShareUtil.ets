@@ -57,8 +57,8 @@ export class ShareUtil {
       const sharedData = new systemShare.SharedData({
         utd: 'general.png',
         uri: uri,
-        title: '智慧闯关通关成就',
-        description: '来自智慧闯关'
+        title: '开窍一刻通关成就',
+        description: '来自开窍一刻'
       });
       const controller = new systemShare.ShareController(sharedData);
       await controller.show(context, {
@@ -79,7 +79,7 @@ export class ShareUtil {
       if (!uri) return false;
       const helper = photoAccessHelper.getPhotoAccessHelper(context);
       const configs: photoAccessHelper.PhotoCreationConfig[] = [{
-        title: `智慧闯关_${Date.now()}`,
+        title: `开窍一刻_${Date.now()}`,
         fileNameExtension: 'png',
         photoType: photoAccessHelper.PhotoType.IMAGE,
         subtype: photoAccessHelper.PhotoSubtype.DEFAULT

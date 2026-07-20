@@ -2,15 +2,15 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "智慧闯关主模块"
+      "value": "开窍一刻主模块"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "智慧闯关"
+      "value": "开窍一刻"
     },
     {
       "name": "EntryAbility_label",
-      "value": "智慧闯关"
+      "value": "开窍一刻"
     }
   ]
 }
