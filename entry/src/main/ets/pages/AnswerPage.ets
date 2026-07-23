@@ -22,7 +22,7 @@ const OPTION_LABELS: string[] = ['A', 'B', 'C', 'D', 'E', 'F'];
 @Entry
 @Component
 struct AnswerPage {
-  @State progress: UserProgress = (AppStorage.get('progress') as UserProgress) ?? createDefaultProgress();
+  @State progress: UserProgress = (AppStorage.get("progress") as UserProgress) ?? createDefaultProgress();
   @State statusBarHeight: number = (AppStorage.get('statusBarHeight') as number) ?? 0;
   @State navBarHeight: number = (AppStorage.get('navBarHeight') as number) ?? 0;
   @State currentQuestion: Question | null = null;
@@ -56,6 +56,12 @@ struct AnswerPage {
 
   aboutToDisappear(): void {
     this.stopTimer();
+    this.saveProgress();
+  }
+
+  onBackPress(): boolean {
+    this.saveProgress();
+    return false;
   }
 
   onPageShow(): void {
@@ -63,6 +69,8 @@ struct AnswerPage {
   }
 
   onPageHide(): void {
+    this.saveProgress();
+    console.info('[AnswerPage] onPageHide saved, totalCorrect=' + this.progress.totalCorrect);
     WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext, '#ffffff');
   }
 
@@ -291,7 +299,8 @@ struct AnswerPage {
   }
 
   private saveProgress(): void {
-    // 写入新对象引用，触发 @StorageLink 监听方（首页）刷新
+    // 同步最新进度到 AppStorage，供首页 onPageShow 读取
+    console.info('[AnswerPage] saveProgress totalCorrect=' + this.progress.totalCorrect);
     AppStorage.setOrCreate('progress', JSON.parse(JSON.stringify(this.progress)) as UserProgress);
     const store = ProgressStore.getInstance();
     store.saveProgress(this.progress);
@@ -616,6 +625,7 @@ struct AnswerPage {
                 .enabled(this.progress.reviveCards > 0)
                 .onClick(() => this.useRevive())
 
+              // 广告功能未接入，暂时隐藏；恢复时删除下方 .visibility(Visibility.None)
               Button('📺 看广告复活')
                 .fontSize(16)
                 .fontWeight(FontWeight.Bold)
@@ -625,6 +635,7 @@ struct AnswerPage {
                 .width('100%')
                 .borderWidth(2)
                 .borderColor('#eceaf5')
+                .visibility(Visibility.None)
                 .onClick(() => {
                   promptAction.showToast({ message: '广告功能开发中，MVP 暂未接入', duration: 2000 });
                 })

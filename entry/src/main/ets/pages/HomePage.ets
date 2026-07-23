@@ -10,6 +10,7 @@ import { AboutDialog } from '../components/AboutDialog';
 import { SeasonStartDialog } from '../components/SeasonStartDialog';
 import { ColorUtil } from '../utils/ColorUtil';
 import { WindowUtil } from '../utils/WindowUtil';
+import { ProgressStore } from '../data/ProgressStore';
 import { router } from '@kit.ArkUI';
 import { common } from '@kit.AbilityKit';
 
@@ -19,8 +20,8 @@ const HERO_HEIGHT = 320;
 @Entry
 @Component
 struct HomePage {
-  @StorageLink('progress') progress: UserProgress = createDefaultProgress();
-  @State profile: UserProfile = (AppStorage.get('profile') as UserProfile) ?? createDefaultProfile();
+  @State progress: UserProgress = (AppStorage.get("progress") as UserProgress) ?? createDefaultProgress();
+  @State profile: UserProfile = (AppStorage.get("profile") as UserProfile) ?? createDefaultProfile();
   @State seasonInfo: SeasonInfo = (AppStorage.get('seasonInfo') as SeasonInfo) ?? createDefaultSeasonInfo();
   @State statusBarHeight: number = (AppStorage.get('statusBarHeight') as number) ?? 0;
   @State headerProgress: number = 0;
@@ -31,9 +32,11 @@ struct HomePage {
   @State showSeasonDialog: boolean = false;
 
   aboutToAppear(): void {
+    const p = AppStorage.get('progress') as UserProgress;
+    if (p) this.progress = p;
     const pr = AppStorage.get('profile') as UserProfile;
-    const si = AppStorage.get('seasonInfo') as SeasonInfo;
     if (pr) this.profile = pr;
+    const si = AppStorage.get('seasonInfo') as SeasonInfo;
     if (si) {
       this.seasonInfo = si;
       this.showSeasonDialog = si.isNewSeason;
@@ -41,6 +44,18 @@ struct HomePage {
   }
 
   onPageShow(): void {
+    const dbgP = AppStorage.get('progress') as UserProgress;
+    console.info('[HomePage] onPageShow, AppStorage totalCorrect=' + (dbgP?.totalCorrect ?? -1));
+    // 返回首页时强制刷新引用：UserProgress 是 interface（非 @Observed），
+    // @State 顶层赋值必定触发重绘，确保返回首页时刷新
+    const p = AppStorage.get('progress') as UserProgress;
+    if (p) {
+      this.progress = JSON.parse(JSON.stringify(p)) as UserProgress;
+    }
+    const pr = AppStorage.get('profile') as UserProfile;
+    if (pr) {
+      this.profile = JSON.parse(JSON.stringify(pr)) as UserProfile;
+    }
     WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext,
       this.headerProgress > 0.5 ? '#2d2654' : '#ffffff');
   }
@@ -207,9 +222,38 @@ struct HomePage {
 
               // 统计条
               Row({ space: 10 }) {
-                this.StatMini('✅', `${this.progress.totalCorrect}`, '累计答对')
-                this.StatMini('🔥', `${this.progress.bestCombo}`, '最高连击')
-                this.StatMini('🏆', `${this.progress.clearedStages.length}/6`, '已通关')
+                Column({ space: 4 }) {
+                  Text('✅').fontSize(20)
+                  Text(`${this.progress.totalCorrect}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
+                  Text('累计答对').fontSize(10).fontColor('#b8b3d0')
+                }
+                .layoutWeight(1)
+                .padding({ top: 14, bottom: 14 })
+                .borderRadius(16)
+                .backgroundColor('#ffffff')
+                .shadow({ radius: 20, color: 'rgba(124,92,240,0.06)', offsetX: 0, offsetY: 4 })
+
+                Column({ space: 4 }) {
+                  Text('🔥').fontSize(20)
+                  Text(`${this.progress.bestCombo}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
+                  Text('最高连击').fontSize(10).fontColor('#b8b3d0')
+                }
+                .layoutWeight(1)
+                .padding({ top: 14, bottom: 14 })
+                .borderRadius(16)
+                .backgroundColor('#ffffff')
+                .shadow({ radius: 20, color: 'rgba(124,92,240,0.06)', offsetX: 0, offsetY: 4 })
+
+                Column({ space: 4 }) {
+                  Text('🏆').fontSize(20)
+                  Text(`${this.progress.clearedStages.length}/6`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
+                  Text('已通关').fontSize(10).fontColor('#b8b3d0')
+                }
+                .layoutWeight(1)
+                .padding({ top: 14, bottom: 14 })
+                .borderRadius(16)
+                .backgroundColor('#ffffff')
+                .shadow({ radius: 20, color: 'rgba(124,92,240,0.06)', offsetX: 0, offsetY: 4 })
               }
               .margin({ bottom: 28 })
             }
@@ -272,6 +316,7 @@ struct HomePage {
         onSave: (name: string, avatar: string) => {
           this.profile = { name, avatar };
           AppStorage.setOrCreate('profile', this.profile);
+          ProgressStore.getInstance().saveProfile(this.profile);
           this.showEdit = false;
         }
       })
