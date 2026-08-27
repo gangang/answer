@@ -3,8 +3,8 @@
  */
 import { preferences } from '@kit.ArkData';
 import { common } from '@kit.AbilityKit';
-import { UserProgress, UserProfile, createDefaultProgress, createDefaultProfile } from '../model/UserProgress';
-import { SeasonInfo, createDefaultSeasonInfo } from '../model/SeasonInfo';
+import { UserProgress, UserProfile } from '../model/UserProgress';
+import { SeasonInfo } from '../model/SeasonInfo';
 import { PREFS_NAME, KEY_USER_PROFILE, KEY_USER_PROGRESS, KEY_SEASON_INFO } from '../utils/Constants';
 
 export class ProgressStore {
@@ -36,16 +36,16 @@ export class ProgressStore {
   }
 
   async loadProfile(): Promise<UserProfile> {
-    if (!this.prefs) return createDefaultProfile();
+    if (!this.prefs) return new UserProfile();
     try {
       const json = await this.prefs.get(KEY_USER_PROFILE, '');
       if (typeof json === 'string' && json.length > 0) {
-        return JSON.parse(json) as UserProfile;
+        return UserProfile.fromJson(json);
       }
     } catch (e) {
       console.error(`[ProgressStore] Load profile failed: ${JSON.stringify(e)}`);
     }
-    return createDefaultProfile();
+    return new UserProfile();
   }
 
   async saveProfile(profile: UserProfile): Promise<void> {
@@ -59,17 +59,16 @@ export class ProgressStore {
   }
 
   async loadProgress(): Promise<UserProgress> {
-    if (!this.prefs) return createDefaultProgress();
+    if (!this.prefs) return new UserProgress();
     try {
       const json = await this.prefs.get(KEY_USER_PROGRESS, '');
       if (typeof json === 'string' && json.length > 0) {
-        const progress = JSON.parse(json) as UserProgress;
-        return this.mergeDefaults(progress);
+        return UserProgress.fromJson(json);
       }
     } catch (e) {
       console.error(`[ProgressStore] Load progress failed: ${JSON.stringify(e)}`);
     }
-    return createDefaultProgress();
+    return new UserProgress();
   }
 
   async saveProgress(progress: UserProgress): Promise<void> {
@@ -83,16 +82,16 @@ export class ProgressStore {
   }
 
   async loadSeasonInfo(): Promise<SeasonInfo> {
-    if (!this.prefs) return createDefaultSeasonInfo();
+    if (!this.prefs) return new SeasonInfo();
     try {
       const json = await this.prefs.get(KEY_SEASON_INFO, '');
       if (typeof json === 'string' && json.length > 0) {
-        return JSON.parse(json) as SeasonInfo;
+        return SeasonInfo.fromJson(json);
       }
     } catch (e) {
       console.error(`[ProgressStore] Load season failed: ${JSON.stringify(e)}`);
     }
-    return createDefaultSeasonInfo();
+    return new SeasonInfo();
   }
 
   async saveSeasonInfo(info: SeasonInfo): Promise<void> {
@@ -107,7 +106,7 @@ export class ProgressStore {
 
   async resetProgress(keepStats: boolean): Promise<UserProgress> {
     const old = await this.loadProgress();
-    const fresh = createDefaultProgress();
+    const fresh = new UserProgress();
     if (keepStats) {
       fresh.totalCorrect = old.totalCorrect;
       fresh.totalWrong = old.totalWrong;
@@ -119,28 +118,5 @@ export class ProgressStore {
     }
     await this.saveProgress(fresh);
     return fresh;
-  }
-
-  private mergeDefaults(progress: UserProgress): UserProgress {
-    const def = createDefaultProgress();
-    const result: UserProgress = {
-      currentStage: progress.currentStage ?? def.currentStage,
-      currentQuestionIndex: progress.currentQuestionIndex ?? def.currentQuestionIndex,
-      unlockedStage: progress.unlockedStage ?? def.unlockedStage,
-      totalCorrect: progress.totalCorrect ?? def.totalCorrect,
-      totalWrong: progress.totalWrong ?? def.totalWrong,
-      bestCombo: progress.bestCombo ?? def.bestCombo,
-      reviveCards: progress.reviveCards ?? def.reviveCards,
-      lastReviveDate: progress.lastReviveDate ?? def.lastReviveDate,
-      lastShareDate: progress.lastShareDate ?? def.lastShareDate,
-      selectedCategories: progress.selectedCategories ?? def.selectedCategories,
-      stageCorrectCount: progress.stageCorrectCount ?? def.stageCorrectCount,
-      currentCombo: progress.currentCombo ?? def.currentCombo,
-      stageStartTime: progress.stageStartTime ?? def.stageStartTime,
-      reviveUsedInStage: progress.reviveUsedInStage ?? def.reviveUsedInStage,
-      bestComboInStage: progress.bestComboInStage ?? def.bestComboInStage,
-      clearedStages: progress.clearedStages ?? def.clearedStages
-    };
-    return result;
   }
 }

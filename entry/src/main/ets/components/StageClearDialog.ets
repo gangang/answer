@@ -1,19 +1,21 @@
+import { ColorTheme } from '../utils/ColorTheme';
+
 /**
  * 阶段通关弹窗 + 分享卡片
  */
 import { StageConfig, getStageSlogan, getNextStage } from '../model/Stage';
 import { UserProgress } from '../model/UserProgress';
 
-@Component
+@ComponentV2
 export struct StageClearDialog {
-  @Prop show: boolean;
-  @Prop clearedStage: StageConfig | null;
-  @Prop progress: UserProgress | null;
-  @Prop stageTimeStr: string;
-  onClose: () => void = () => {};
-  onContinue: () => void = () => {};
-  onShare: () => void = () => {};
-  onSave: () => void = () => {};
+  @Param show: boolean = false;
+  @Param clearedStage: StageConfig | null = null;
+  @Param progress: UserProgress | null = null;
+  @Param stageTimeStr: string = '';
+  @Event onClose: () => void = () => {};
+  @Event onContinue: () => void = () => {};
+  @Event onShare: () => void = () => {};
+  @Event onSave: () => void = () => {};
 
   private getNextStageName(): string {
     if (!this.clearedStage) return '';
@@ -39,7 +41,7 @@ export struct StageClearDialog {
         Column()
           .width('100%')
           .height('100%')
-          .backgroundColor('rgba(45,38,84,0.4)')
+          .backgroundColor(ColorTheme.OVERLAY)
           .onClick(() => this.onClose())
 
         // 弹窗
@@ -65,7 +67,7 @@ export struct StageClearDialog {
                 .padding({ top: 36, bottom: 28 })
                 .linearGradient({
                   angle: 155,
-                  colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
+                  colors: [[ColorTheme.PRIMARY, 0], [ColorTheme.PRIMARY_LIGHT, 0.5], [ColorTheme.ACCENT, 1]]
                 })
 
                 Text('✕')
@@ -87,18 +89,18 @@ export struct StageClearDialog {
                     .opacity(0.35)
                   Text(this.clearedStage.name)
                     .fontSize(12)
-                    .fontColor('#b8b3d0')
+                    .fontColor(ColorTheme.TEXT_MUTED)
                 }
                 Text('→')
                   .fontSize(24)
-                  .fontColor('#b8b3d0')
+                  .fontColor(ColorTheme.TEXT_MUTED)
                 Column({ space: 4 }) {
                   Text(this.getNextStageIcon())
                     .fontSize(48)
                   Text(this.getNextStageName())
                     .fontSize(14)
                     .fontWeight(FontWeight.Bold)
-                    .fontColor('#2d2654')
+                    .fontColor(ColorTheme.TEXT)
                 }
               }
               .padding({ top: 24, bottom: 16 })
@@ -174,7 +176,7 @@ export struct StageClearDialog {
               .borderRadius(20)
               .linearGradient({
                 angle: 155,
-                colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
+                colors: [[ColorTheme.PRIMARY, 0], [ColorTheme.PRIMARY_LIGHT, 0.5], [ColorTheme.ACCENT, 1]]
               })
               .margin({ left: 24, right: 24, bottom: 20 })
               .shadow({ radius: 24, color: 'rgba(124,92,240,0.25)', offsetX: 0, offsetY: 8 })
@@ -186,24 +188,24 @@ export struct StageClearDialog {
                   .fontSize(16)
                   .fontWeight(FontWeight.Bold)
                   .fontColor('#ffffff')
-                  .backgroundColor('#00d9a3')
+                  .backgroundColor(ColorTheme.SUCCESS)
                   .borderRadius(16)
                   .width('100%')
                   .onClick(() => this.onShare())
 
                 Text('💡 每日首次分享可额外获得 1 张复活卡')
                   .fontSize(12)
-                  .fontColor('#00d9a3')
+                  .fontColor(ColorTheme.SUCCESS)
 
                 Button('💾 保存到相册')
                   .fontSize(16)
                   .fontWeight(FontWeight.Bold)
-                  .fontColor('#6b6585')
-                  .backgroundColor('#f8f7fc')
+                  .fontColor(ColorTheme.TEXT_LIGHT)
+                  .backgroundColor(ColorTheme.BG_LIGHT)
                   .borderRadius(16)
                   .width('100%')
                   .borderWidth(2)
-                  .borderColor('#eceaf5')
+                  .borderColor(ColorTheme.BORDER)
                   .onClick(() => this.onSave())
 
                 if (getNextStage(this.clearedStage.id)) {
@@ -211,7 +213,7 @@ export struct StageClearDialog {
                     .fontSize(16)
                     .fontWeight(FontWeight.Bold)
                     .fontColor('#ffffff')
-                    .backgroundColor('#7c5cf0')
+                    .backgroundColor(ColorTheme.PRIMARY)
                     .borderRadius(16)
                     .width('100%')
                     .onClick(() => this.onContinue())
@@ -220,12 +222,12 @@ export struct StageClearDialog {
                 Button('休息一下')
                   .fontSize(16)
                   .fontWeight(FontWeight.Bold)
-                  .fontColor('#6b6585')
-                  .backgroundColor('#f8f7fc')
+                  .fontColor(ColorTheme.TEXT_LIGHT)
+                  .backgroundColor(ColorTheme.BG_LIGHT)
                   .borderRadius(16)
                   .width('100%')
                   .borderWidth(2)
-                  .borderColor('#eceaf5')
+                  .borderColor(ColorTheme.BORDER)
                   .onClick(() => this.onClose())
               }
               .width('100%')
@@ -250,12 +252,12 @@ export struct StageClearDialog {
   StatCard(icon: string, value: string, label: string) {
     Column({ space: 4 }) {
       Text(icon).fontSize(20)
-      Text(value).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
-      Text(label).fontSize(11).fontColor('#b8b3d0')
+      Text(value).fontSize(18).fontWeight(FontWeight.Bold).fontColor(ColorTheme.TEXT)
+      Text(label).fontSize(11).fontColor(ColorTheme.TEXT_MUTED)
     }
     .layoutWeight(1)
     .padding({ top: 14, bottom: 14 })
     .borderRadius(14)
-    .backgroundColor('#f8f7fc')
+    .backgroundColor(ColorTheme.BG_LIGHT)
   }
 }

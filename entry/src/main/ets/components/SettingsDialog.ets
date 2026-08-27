@@ -4,11 +4,11 @@
 import { ColorTheme } from '../utils/ColorTheme';
 import { promptAction } from '@kit.ArkUI';
 
-@Component
+@ComponentV2
 export struct SettingsDialog {
-  @Prop show: boolean;
-  onClose: () => void = () => {};
-  onAbout: () => void = () => {};
+  @Param show: boolean = false;
+  @Event onClose: () => void = () => {};
+  @Event onAbout: () => void = () => {};
 
   build() {
     if (this.show) {
@@ -17,7 +17,7 @@ export struct SettingsDialog {
         Column()
           .width('100%')
           .height('100%')
-          .backgroundColor('rgba(45,38,84,0.4)')
+          .backgroundColor(ColorTheme.OVERLAY)
           .onClick(() => this.onClose())
 
         // 弹窗
@@ -26,7 +26,7 @@ export struct SettingsDialog {
           Row() {
             Text('✕')
               .fontSize(15)
-              .fontColor('#6b6585')
+              .fontColor(ColorTheme.TEXT_LIGHT)
               .textAlign(TextAlign.Center)
               .width(32)
               .height(32)
@@ -41,7 +41,7 @@ export struct SettingsDialog {
           Text('设置')
             .fontSize(18)
             .fontWeight(FontWeight.Bold)
-            .fontColor('#2d2654')
+            .fontColor(ColorTheme.TEXT)
             .padding({ top: 8, bottom: 16, left: 24 })
 
           this.SettingsItem('ℹ️', '关于', '了解开窍一刻', '#e8f5e9', () => { this.onAbout() })
@@ -50,21 +50,21 @@ export struct SettingsDialog {
             promptAction.showDialog({
               title: '权限说明',
               message: '存储权限：保存答题进度和用户设置\n网络权限：后续版本获取题库更新\n\n本应用不收集任何个人信息。',
-              buttons: [{ text: '知道了', color: '#7c5cf0' }]
+              buttons: [{ text: '知道了', color: ColorTheme.PRIMARY }]
             });
           })
           this.SettingsItem('📤', '分享设置', '分享得复活卡', '#fce4ec', () => {
             promptAction.showDialog({
               title: '分享设置',
               message: '通关阶段后可分享成就卡片到微信、QQ 等平台。\n每日首次分享可获得 1 张复活卡。',
-              buttons: [{ text: '知道了', color: '#7c5cf0' }]
+              buttons: [{ text: '知道了', color: ColorTheme.PRIMARY }]
             });
           })
           this.SettingsItem('💬', '意见反馈', '帮助我们改进', '#f3e5f5', () => {
             promptAction.showDialog({
               title: '意见反馈',
               message: '反馈邮箱：support@zhimei-chuangguan.com',
-              buttons: [{ text: '知道了', color: '#7c5cf0' }]
+              buttons: [{ text: '知道了', color: ColorTheme.PRIMARY }]
             });
           })
         }
@@ -94,10 +94,10 @@ export struct SettingsDialog {
         Text(label)
           .fontSize(15)
           .fontWeight(FontWeight.Medium)
-          .fontColor('#2d2654')
+          .fontColor(ColorTheme.TEXT)
         Text(sub)
           .fontSize(12)
-          .fontColor('#b8b3d0')
+          .fontColor(ColorTheme.TEXT_MUTED)
           .margin({ top: 2 })
       }
       .alignItems(HorizontalAlign.Start)
@@ -106,11 +106,11 @@ export struct SettingsDialog {
       if (label === '版本号') {
         Text('已是最新')
           .fontSize(12)
-          .fontColor('#b8b3d0')
+          .fontColor(ColorTheme.TEXT_MUTED)
       } else {
         Text('›')
           .fontSize(18)
-          .fontColor('#b8b3d0')
+          .fontColor(ColorTheme.TEXT_MUTED)
       }
     }
     .width('100%')

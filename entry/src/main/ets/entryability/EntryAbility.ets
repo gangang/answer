@@ -1,10 +1,12 @@
 import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
-import { window } from '@kit.ArkUI';
+import { window, AppStorageV2 } from '@kit.ArkUI';
 import { QuestionRepository } from '../data/QuestionRepository';
 import { ProgressStore } from '../data/ProgressStore';
+import { ProgressManager } from '../data/ProgressManager';
 import { SeasonManager } from '../data/SeasonManager';
-import { createDefaultProgress, createDefaultProfile } from '../model/UserProgress';
+import { UserProgress, UserProfile } from '../model/UserProgress';
+import { SeasonInfo } from '../model/SeasonInfo';
 import { StageId } from '../utils/Constants';
 
 const DOMAIN = 0x0000;
@@ -26,17 +28,13 @@ export default class EntryAbility extends UIAbility {
 
     let profile = await progressStore.loadProfile();
     if (!profile.name) {
-      profile = createDefaultProfile();
+      profile = new UserProfile();
       await progressStore.saveProfile(profile);
     }
 
     let progress = await progressStore.loadProgress();
 
-    const today = SeasonManager.getToday();
-    if (progress.lastReviveDate !== today) {
-      progress.reviveCards += 1;
-      progress.lastReviveDate = today;
-    }
+    ProgressManager.getInstance().grantDailyReviveIfNeeded(progress);
 
     let seasonInfo = await progressStore.loadSeasonInfo();
     const currentSeasonId = SeasonManager.getCurrentSeasonId();
@@ -58,9 +56,16 @@ export default class EntryAbility extends UIAbility {
     const questionRepo = QuestionRepository.getInstance(this.context);
     await questionRepo.load();
 
-    AppStorage.setOrCreate('profile', profile);
-    AppStorage.setOrCreate('progress', progress);
-    AppStorage.setOrCreate('seasonInfo', seasonInfo);
+    // 注入 AppStorageV2 共享实例（Page 通过 AppStorageV2.connect 拿同一实例，@Trace 字段变化自动跨页同步）
+    const sharedProfile = AppStorageV2.connect(UserProfile, 'profile', () => new UserProfile())!;
+    sharedProfile.loadFrom(profile);
+
+    const sharedProgress = AppStorageV2.connect(UserProgress, 'progress', () => new UserProgress())!;
+    sharedProgress.loadFrom(progress);
+    sharedProgress.finishLoading();
+
+    const sharedSeason = AppStorageV2.connect(SeasonInfo, 'seasonInfo', () => new SeasonInfo())!;
+    sharedSeason.loadFrom(seasonInfo);
 
     hilog.info(DOMAIN, 'AnswerApp', 'App initialized: %d questions, season S%d', questionRepo.getCount(), currentSeasonId);
   }

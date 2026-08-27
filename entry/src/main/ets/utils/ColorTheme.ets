@@ -16,4 +16,6 @@ export class ColorTheme {
   static readonly TEXT_MUTED: string = '#b8b3d0';
   static readonly BORDER: string = '#eceaf5';
   static readonly BG_LIGHT: string = '#f8f7fc';
+  /** 弹窗遮罩 */
+  static readonly OVERLAY: string = 'rgba(45,38,84,0.4)';
 }

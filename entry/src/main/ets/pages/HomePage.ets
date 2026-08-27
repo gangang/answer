@@ -1,9 +1,11 @@
+import { ColorTheme } from '../utils/ColorTheme';
+
 /**
  * 首页 - 段位地图
  */
 import { STAGES, getStageById, StageConfig } from '../model/Stage';
-import { UserProgress, UserProfile, createDefaultProgress, createDefaultProfile } from '../model/UserProgress';
-import { SeasonInfo, createDefaultSeasonInfo } from '../model/SeasonInfo';
+import { UserProgress, UserProfile } from '../model/UserProgress';
+import { SeasonInfo } from '../model/SeasonInfo';
 import { SettingsDialog } from '../components/SettingsDialog';
 import { EditProfileDialog } from '../components/EditProfileDialog';
 import { AboutDialog } from '../components/AboutDialog';
@@ -11,53 +13,33 @@ import { SeasonStartDialog } from '../components/SeasonStartDialog';
 import { ColorUtil } from '../utils/ColorUtil';
 import { WindowUtil } from '../utils/WindowUtil';
 import { ProgressStore } from '../data/ProgressStore';
-import { router } from '@kit.ArkUI';
+import { router, AppStorageV2 } from '@kit.ArkUI';
 import { common } from '@kit.AbilityKit';
 
 /** hero-bg 大致高度，用于滚动渐变插值阈值 */
 const HERO_HEIGHT = 320;
 
 @Entry
-@Component
+@ComponentV2
 struct HomePage {
-  @State progress: UserProgress = (AppStorage.get("progress") as UserProgress) ?? createDefaultProgress();
-  @State profile: UserProfile = (AppStorage.get("profile") as UserProfile) ?? createDefaultProfile();
-  @State seasonInfo: SeasonInfo = (AppStorage.get('seasonInfo') as SeasonInfo) ?? createDefaultSeasonInfo();
-  @State statusBarHeight: number = (AppStorage.get('statusBarHeight') as number) ?? 0;
-  @State headerProgress: number = 0;
-  @State isHeaderLight: boolean = false;
-  @State showSettings: boolean = false;
-  @State showEdit: boolean = false;
-  @State showAbout: boolean = false;
-  @State showSeasonDialog: boolean = false;
+  @Local progress: UserProgress = AppStorageV2.connect(UserProgress, 'progress', () => new UserProgress())!;
+  @Local profile: UserProfile = AppStorageV2.connect(UserProfile, 'profile', () => new UserProfile())!;
+  @Local seasonInfo: SeasonInfo = AppStorageV2.connect(SeasonInfo, 'seasonInfo', () => new SeasonInfo())!;
+  @Local statusBarHeight: number = AppStorage.get<number>('statusBarHeight') ?? 0;
+  @Local headerProgress: number = 0;
+  @Local isHeaderLight: boolean = false;
+  @Local showSettings: boolean = false;
+  @Local showEdit: boolean = false;
+  @Local showAbout: boolean = false;
+  @Local showSeasonDialog: boolean = false;
 
   aboutToAppear(): void {
-    const p = AppStorage.get('progress') as UserProgress;
-    if (p) this.progress = p;
-    const pr = AppStorage.get('profile') as UserProfile;
-    if (pr) this.profile = pr;
-    const si = AppStorage.get('seasonInfo') as SeasonInfo;
-    if (si) {
-      this.seasonInfo = si;
-      this.showSeasonDialog = si.isNewSeason;
-    }
+    this.showSeasonDialog = this.seasonInfo.isNewSeason;
   }
 
   onPageShow(): void {
-    const dbgP = AppStorage.get('progress') as UserProgress;
-    console.info('[HomePage] onPageShow, AppStorage totalCorrect=' + (dbgP?.totalCorrect ?? -1));
-    // 返回首页时强制刷新引用：UserProgress 是 interface（非 @Observed），
-    // @State 顶层赋值必定触发重绘，确保返回首页时刷新
-    const p = AppStorage.get('progress') as UserProgress;
-    if (p) {
-      this.progress = JSON.parse(JSON.stringify(p)) as UserProgress;
-    }
-    const pr = AppStorage.get('profile') as UserProfile;
-    if (pr) {
-      this.profile = JSON.parse(JSON.stringify(pr)) as UserProfile;
-    }
     WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext,
-      this.headerProgress > 0.5 ? '#2d2654' : '#ffffff');
+      this.headerProgress > 0.5 ? ColorTheme.TEXT : '#ffffff');
   }
 
   private getStageStatus(stage: StageConfig): string {
@@ -88,9 +70,9 @@ struct HomePage {
 
   private getStatusColor(stage: StageConfig): string {
     const status = this.getStageStatus(stage);
-    if (status === 'cleared') return '#00d9a3';
-    if (status === 'current') return '#7c5cf0';
-    return '#b8b3d0';
+    if (status === 'cleared') return ColorTheme.SUCCESS;
+    if (status === 'current') return ColorTheme.PRIMARY;
+    return ColorTheme.TEXT_MUTED;
   }
 
   build() {
@@ -111,10 +93,10 @@ struct HomePage {
               Text(this.profile.name)
                 .fontSize(15)
                 .fontWeight(FontWeight.Bold)
-                .fontColor(ColorUtil.lerpColor('#ffffff', '#2d2654', this.headerProgress))
+                .fontColor(ColorUtil.lerpColor('#ffffff', ColorTheme.TEXT, this.headerProgress))
               Text('点击修改 ›')
                 .fontSize(11)
-                .fontColor(ColorUtil.lerpColor('#d4c5fa', '#b8b3d0', this.headerProgress))
+                .fontColor(ColorUtil.lerpColor('#d4c5fa', ColorTheme.TEXT_MUTED, this.headerProgress))
             }
             .alignItems(HorizontalAlign.Start)
           }
@@ -122,7 +104,7 @@ struct HomePage {
 
           Text('⚙')
             .fontSize(20)
-            .fontColor(ColorUtil.lerpColor('#ffffff', '#7c5cf0', this.headerProgress))
+            .fontColor(ColorUtil.lerpColor('#ffffff', ColorTheme.PRIMARY, this.headerProgress))
             .width(40).height(40)
             .textAlign(TextAlign.Center)
             .borderRadius(20)
@@ -133,7 +115,7 @@ struct HomePage {
         .justifyContent(FlexAlign.SpaceBetween)
         .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP])
         .padding({ left: 20, right: 20, top: this.statusBarHeight + 14, bottom: 14 })
-        .backgroundColor(ColorUtil.lerpColor('#7c5cf0', '#f5f3ff', this.headerProgress))
+        .backgroundColor(ColorUtil.lerpColor(ColorTheme.PRIMARY, ColorTheme.BG, this.headerProgress))
         .shadow(this.headerProgress > 0.5
           ? { radius: 8, color: 'rgba(108,78,224,0.15)', offsetX: 0, offsetY: 2 }
           : { radius: 0, color: 'rgba(0,0,0,0)', offsetX: 0, offsetY: 0 })
@@ -148,10 +130,10 @@ struct HomePage {
                 Text(`S${this.seasonInfo.seasonId} 赛季`)
                   .fontSize(13)
                   .fontWeight(FontWeight.Bold)
-                  .fontColor('#2d2654')
+                  .fontColor(ColorTheme.TEXT)
                   .padding({ left: 10, right: 10, top: 4, bottom: 4 })
                   .borderRadius(8)
-                  .linearGradient({ angle: 135, colors: [['#ffeaa7', 0], ['#ffc857', 1]] })
+                  .linearGradient({ angle: 135, colors: [['#ffeaa7', 0], [ColorTheme.WARNING, 1]] })
 
                 Text('新赛季已开启')
                   .fontSize(13)
@@ -182,17 +164,17 @@ struct HomePage {
                   Text(`${getStageById(this.progress.currentStage).name}段位`)
                     .fontSize(18)
                     .fontWeight(FontWeight.Bold)
-                    .fontColor('#2d2654')
+                    .fontColor(ColorTheme.TEXT)
                     .margin({ bottom: 2 })
 
                   Text(`第 ${this.progress.stageCorrectCount + 1}/${getStageById(this.progress.currentStage).count} 题`)
                     .fontSize(13)
-                    .fontColor('#6b6585')
+                    .fontColor(ColorTheme.TEXT_LIGHT)
                     .margin({ bottom: 6 })
 
                   Progress({ value: this.progress.stageCorrectCount, total: getStageById(this.progress.currentStage).count })
                     .style({ strokeWidth: 8 })
-                    .color('#7c5cf0')
+                    .color(ColorTheme.PRIMARY)
                     .backgroundColor('#f0eef7')
                     .width('100%')
                 }
@@ -224,8 +206,8 @@ struct HomePage {
               Row({ space: 10 }) {
                 Column({ space: 4 }) {
                   Text('✅').fontSize(20)
-                  Text(`${this.progress.totalCorrect}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
-                  Text('累计答对').fontSize(10).fontColor('#b8b3d0')
+                  Text(`${this.progress.totalCorrect}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor(ColorTheme.TEXT)
+                  Text('累计答对').fontSize(10).fontColor(ColorTheme.TEXT_MUTED)
                 }
                 .layoutWeight(1)
                 .padding({ top: 14, bottom: 14 })
@@ -235,8 +217,8 @@ struct HomePage {
 
                 Column({ space: 4 }) {
                   Text('🔥').fontSize(20)
-                  Text(`${this.progress.bestCombo}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
-                  Text('最高连击').fontSize(10).fontColor('#b8b3d0')
+                  Text(`${this.progress.bestCombo}`).fontSize(18).fontWeight(FontWeight.Bold).fontColor(ColorTheme.TEXT)
+                  Text('最高连击').fontSize(10).fontColor(ColorTheme.TEXT_MUTED)
                 }
                 .layoutWeight(1)
                 .padding({ top: 14, bottom: 14 })
@@ -246,8 +228,8 @@ struct HomePage {
 
                 Column({ space: 4 }) {
                   Text('🏆').fontSize(20)
-                  Text(`${this.progress.clearedStages.length}/6`).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
-                  Text('已通关').fontSize(10).fontColor('#b8b3d0')
+                  Text(`${this.progress.clearedStages.length}/6`).fontSize(18).fontWeight(FontWeight.Bold).fontColor(ColorTheme.TEXT)
+                  Text('已通关').fontSize(10).fontColor(ColorTheme.TEXT_MUTED)
                 }
                 .layoutWeight(1)
                 .padding({ top: 14, bottom: 14 })
@@ -262,7 +244,7 @@ struct HomePage {
             .borderRadius({ bottomLeft: 28, bottomRight: 28 })
             .linearGradient({
               angle: 180,
-              colors: [['#7c5cf0', 0], ['#a78bfa', 0.35], ['#ff6b9d', 0.6], ['#f5d5e8', 0.78], ['#f0eef9', 0.9], ['#f5f3ff', 1]]
+              colors: [[ColorTheme.PRIMARY, 0], [ColorTheme.PRIMARY_LIGHT, 0.35], [ColorTheme.ACCENT, 0.6], ['#f5d5e8', 0.78], ['#f0eef9', 0.9], [ColorTheme.BG, 1]]
             })
 
             // ====== 段位地图列表 ======
@@ -270,12 +252,12 @@ struct HomePage {
               Text('🗺️ 题目地图')
                 .fontSize(18)
                 .fontWeight(FontWeight.Bold)
-                .fontColor('#2d2654')
+                .fontColor(ColorTheme.TEXT)
                 .margin({ bottom: 4 })
 
               Text('通关每个阶段，冲击王者段位')
                 .fontSize(13)
-                .fontColor('#b8b3d0')
+                .fontColor(ColorTheme.TEXT_MUTED)
                 .margin({ bottom: 20 })
 
               ForEach(STAGES, (stage: StageConfig) => {
@@ -293,7 +275,7 @@ struct HomePage {
           if (shouldBeLight !== this.isHeaderLight) {
             this.isHeaderLight = shouldBeLight;
             WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext,
-              shouldBeLight ? '#2d2654' : '#ffffff');
+              shouldBeLight ? ColorTheme.TEXT : '#ffffff');
           }
         })
         .scrollBar(BarState.Off)
@@ -314,8 +296,8 @@ struct HomePage {
         currentAvatar: this.profile.avatar,
         onClose: () => { this.showEdit = false; },
         onSave: (name: string, avatar: string) => {
-          this.profile = { name, avatar };
-          AppStorage.setOrCreate('profile', this.profile);
+          this.profile.name = name;
+          this.profile.avatar = avatar;
           ProgressStore.getInstance().saveProfile(this.profile);
           this.showEdit = false;
         }
@@ -330,15 +312,15 @@ struct HomePage {
     }
     .width('100%')
     .height('100%')
-    .backgroundColor('#f5f3ff')
+    .backgroundColor(ColorTheme.BG)
   }
 
   @Builder
   StatMini(icon: string, value: string, label: string) {
     Column({ space: 4 }) {
       Text(icon).fontSize(20)
-      Text(value).fontSize(18).fontWeight(FontWeight.Bold).fontColor('#2d2654')
-      Text(label).fontSize(10).fontColor('#b8b3d0')
+      Text(value).fontSize(18).fontWeight(FontWeight.Bold).fontColor(ColorTheme.TEXT)
+      Text(label).fontSize(10).fontColor(ColorTheme.TEXT_MUTED)
     }
     .layoutWeight(1)
     .padding({ top: 14, bottom: 14 })
@@ -358,7 +340,7 @@ struct HomePage {
         .borderWidth(3)
         .borderColor('#ffffff')
         .linearGradient(this.getStageStatus(stage) === 'locked'
-          ? { angle: 0, colors: [['#eceaf5', 0], ['#eceaf5', 1]] }
+          ? { angle: 0, colors: [[ColorTheme.BORDER, 0], [ColorTheme.BORDER, 1]] }
           : { angle: 135, colors: stage.gradientColors })
 
       Column({ space: 2 }) {
@@ -366,7 +348,7 @@ struct HomePage {
           Text(stage.name)
             .fontSize(16)
             .fontWeight(FontWeight.Bold)
-            .fontColor(this.getStageStatus(stage) === 'locked' ? '#b8b3d0' : '#2d2654')
+            .fontColor(this.getStageStatus(stage) === 'locked' ? ColorTheme.TEXT_MUTED : ColorTheme.TEXT)
 
           if (this.getStageStatus(stage) === 'current') {
             Text('当前')
@@ -375,7 +357,7 @@ struct HomePage {
               .fontColor('#ffffff')
               .padding({ left: 8, right: 8, top: 2, bottom: 2 })
               .borderRadius(6)
-              .linearGradient({ angle: 135, colors: [['#7c5cf0', 0], ['#a78bfa', 1]] })
+              .linearGradient({ angle: 135, colors: [[ColorTheme.PRIMARY, 0], [ColorTheme.PRIMARY_LIGHT, 1]] })
           }
 
           if (this.getStageStatus(stage) === 'cleared') {
@@ -385,13 +367,13 @@ struct HomePage {
               .width(20).height(20)
               .textAlign(TextAlign.Center)
               .borderRadius(10)
-              .backgroundColor('#00d9a3')
+              .backgroundColor(ColorTheme.SUCCESS)
           }
         }
 
         Text(`第 ${stage.start} - ${stage.end} 题`)
           .fontSize(13)
-          .fontColor('#6b6585')
+          .fontColor(ColorTheme.TEXT_LIGHT)
 
         Text(this.getStatusText(stage))
           .fontSize(12)
@@ -405,7 +387,7 @@ struct HomePage {
       if (this.getStageStatus(stage) === 'current') {
         Text('›')
           .fontSize(18)
-          .fontColor('#b8b3d0')
+          .fontColor(ColorTheme.TEXT_MUTED)
       }
     }
     .width('100%')

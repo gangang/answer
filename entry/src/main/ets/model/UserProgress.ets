@@ -1,78 +1,167 @@
 /**
- * 用户进度数据模型
+ * 用户进度数据模型（V2: @ObservedV2 + @Trace）
  */
 import { Category, StageId } from '../utils/Constants';
+import { ProgressStore } from '../data/ProgressStore';
+
+/** JSON 反序列化数据接口（绕过 arkts-no-any-unknown） */
+interface UserProfileData {
+  name?: string;
+  avatar?: string;
+}
 
 /** 用户资料 */
-export interface UserProfile {
+@ObservedV2
+export class UserProfile {
   /** 昵称 */
-  name: string;
+  @Trace name: string = '答题小能手';
   /** 头像 emoji */
-  avatar: string;
+  @Trace avatar: string = '🦊';
+
+  /** 从 JSON 字符串反序列化为 @ObservedV2 实例 */
+  static fromJson(json: string): UserProfile {
+    const p = new UserProfile();
+    if (json) {
+      const obj = JSON.parse(json) as UserProfileData;
+      if (obj) {
+        p.name = obj.name ?? '答题小能手';
+        p.avatar = obj.avatar ?? '🦊';
+      }
+    }
+    return p;
+  }
+
+  /** 从另一个实例拷贝字段（用于 AppStorageV2 共享实例初始化） */
+  loadFrom(other: UserProfile): void {
+    this.name = other.name;
+    this.avatar = other.avatar;
+  }
+}
+
+/** JSON 反序列化数据接口 */
+interface UserProgressData {
+  currentStage?: StageId;
+  currentQuestionIndex?: number;
+  unlockedStage?: StageId;
+  totalCorrect?: number;
+  totalWrong?: number;
+  bestCombo?: number;
+  reviveCards?: number;
+  lastReviveDate?: string;
+  lastShareDate?: string;
+  selectedCategories?: Category[];
+  stageCorrectCount?: number;
+  currentCombo?: number;
+  stageStartTime?: number;
+  reviveUsedInStage?: number;
+  bestComboInStage?: number;
+  clearedStages?: StageId[];
 }
 
 /** 用户进度 */
-export interface UserProgress {
+@ObservedV2
+export class UserProgress {
   /** 当前阶段 */
-  currentStage: StageId;
+  @Trace currentStage: StageId = 'bronze';
   /** 当前阶段内题目索引（从 0 开始） */
-  currentQuestionIndex: number;
+  @Trace currentQuestionIndex: number = 0;
   /** 已解锁的最高阶段 */
-  unlockedStage: StageId;
+  @Trace unlockedStage: StageId = 'bronze';
   /** 累计答对 */
-  totalCorrect: number;
+  @Trace totalCorrect: number = 0;
   /** 累计答错 */
-  totalWrong: number;
+  @Trace totalWrong: number = 0;
   /** 历史最高连击 */
-  bestCombo: number;
+  @Trace bestCombo: number = 0;
   /** 当前复活卡数量 */
-  reviveCards: number;
+  @Trace reviveCards: number = 1;
   /** 上次领取每日复活卡日期 YYYY-MM-DD */
-  lastReviveDate: string;
+  @Trace lastReviveDate: string = '';
   /** 上次分享日期 YYYY-MM-DD */
-  lastShareDate: string;
+  @Trace lastShareDate: string = '';
   /** 选择的分类（空数组=全选） */
-  selectedCategories: Category[];
+  @Trace selectedCategories: Category[] = [];
   /** 当前阶段连续答对数 */
-  stageCorrectCount: number;
+  @Trace stageCorrectCount: number = 0;
   /** 当前连击数 */
-  currentCombo: number;
+  @Trace currentCombo: number = 0;
   /** 当前阶段开始时间戳 */
-  stageStartTime: number;
+  @Trace stageStartTime: number = 0;
   /** 本阶段使用复活卡数 */
-  reviveUsedInStage: number;
+  @Trace reviveUsedInStage: number = 0;
   /** 本阶段最高连击 */
-  bestComboInStage: number;
+  @Trace bestComboInStage: number = 0;
   /** 已通关阶段列表 */
-  clearedStages: StageId[];
-}
+  @Trace clearedStages: StageId[] = [];
 
-/** 创建默认用户资料 */
-export function createDefaultProfile(): UserProfile {
-  return {
-    name: '答题小能手',
-    avatar: '🦊'
-  };
-}
+  /** 加载期间不触发自动落盘（避免 loadFrom 赋值引发写回循环） */
+  private _loading: boolean = true;
+  /** 防抖落盘定时器 */
+  private _flushTimer: number = -1;
 
-/** 创建默认用户进度 */
-export function createDefaultProgress(): UserProgress {
-  return {
-    currentStage: 'bronze',
-    currentQuestionIndex: 0,
-    unlockedStage: 'bronze',
-    totalCorrect: 0,
-    totalWrong: 0,
-    bestCombo: 0,
-    reviveCards: 1,
-    lastReviveDate: '',
-    lastShareDate: '',
-    selectedCategories: [],
-    stageCorrectCount: 0,
-    currentCombo: 0,
-    stageStartTime: 0,
-    reviveUsedInStage: 0,
-    bestComboInStage: 0,
-    clearedStages: []
-  };
+  /** 监听所有 @Trace 字段，变化后防抖落盘到 Preferences（@Monitor 对数组 push 同样生效） */
+  @Monitor('currentStage', 'currentQuestionIndex', 'unlockedStage', 'totalCorrect', 'totalWrong',
+    'bestCombo', 'reviveCards', 'lastReviveDate', 'lastShareDate', 'selectedCategories',
+    'stageCorrectCount', 'currentCombo', 'stageStartTime', 'reviveUsedInStage',
+    'bestComboInStage', 'clearedStages')
+  private onDirty(): void {
+    if (this._loading) return;
+    if (this._flushTimer !== -1) clearTimeout(this._flushTimer);
+    this._flushTimer = setTimeout(() => {
+      ProgressStore.getInstance().saveProgress(this);
+      this._flushTimer = -1;
+    }, 500);
+  }
+
+  /** EntryAbility 加载完磁盘数据后调用，开启自动落盘 */
+  finishLoading(): void {
+    this._loading = false;
+  }
+
+  /** 从 JSON 字符串反序列化为 @ObservedV2 实例（含缺失字段兜底） */
+  static fromJson(json: string): UserProgress {
+    const p = new UserProgress();
+    if (json) {
+      const obj = JSON.parse(json) as UserProgressData;
+      if (obj) {
+        p.currentStage = obj.currentStage ?? 'bronze';
+        p.currentQuestionIndex = obj.currentQuestionIndex ?? 0;
+        p.unlockedStage = obj.unlockedStage ?? 'bronze';
+        p.totalCorrect = obj.totalCorrect ?? 0;
+        p.totalWrong = obj.totalWrong ?? 0;
+        p.bestCombo = obj.bestCombo ?? 0;
+        p.reviveCards = obj.reviveCards ?? 1;
+        p.lastReviveDate = obj.lastReviveDate ?? '';
+        p.lastShareDate = obj.lastShareDate ?? '';
+        p.selectedCategories = obj.selectedCategories ? obj.selectedCategories.slice() : [];
+        p.stageCorrectCount = obj.stageCorrectCount ?? 0;
+        p.currentCombo = obj.currentCombo ?? 0;
+        p.stageStartTime = obj.stageStartTime ?? 0;
+        p.reviveUsedInStage = obj.reviveUsedInStage ?? 0;
+        p.bestComboInStage = obj.bestComboInStage ?? 0;
+        p.clearedStages = obj.clearedStages ? obj.clearedStages.slice() : [];
+      }
+    }
+    return p;
+  }
+
+  /** 从另一个实例拷贝字段（用于 AppStorageV2 共享实例初始化） */
+  loadFrom(other: UserProgress): void {
+    this.currentStage = other.currentStage;
+    this.currentQuestionIndex = other.currentQuestionIndex;
+    this.unlockedStage = other.unlockedStage;
+    this.totalCorrect = other.totalCorrect;
+    this.totalWrong = other.totalWrong;
+    this.bestCombo = other.bestCombo;
+    this.reviveCards = other.reviveCards;
+    this.lastReviveDate = other.lastReviveDate;
+    this.lastShareDate = other.lastShareDate;
+    this.selectedCategories = other.selectedCategories.slice();
+    this.stageCorrectCount = other.stageCorrectCount;
+    this.currentCombo = other.currentCombo;
+    this.stageStartTime = other.stageStartTime;
+    this.reviveUsedInStage = other.reviveUsedInStage;
+    this.bestComboInStage = other.bestComboInStage;
+    this.clearedStages = other.clearedStages.slice();
+  }
 }

@@ -1,14 +1,16 @@
+import { ColorTheme } from '../utils/ColorTheme';
+
 /**
  * 赛季切换弹窗
  */
 import { SeasonInfo } from '../model/SeasonInfo';
 
-@Component
+@ComponentV2
 export struct SeasonStartDialog {
-  @Prop show: boolean;
-  @Prop seasonInfo: SeasonInfo | null;
-  onClose: () => void = () => {};
-  onStart: () => void = () => {};
+  @Param show: boolean = false;
+  @Param seasonInfo: SeasonInfo | null = null;
+  @Event onClose: () => void = () => {};
+  @Event onStart: () => void = () => {};
 
   build() {
     if (this.show && this.seasonInfo) {
@@ -51,18 +53,18 @@ export struct SeasonStartDialog {
           .padding({ top: 8, bottom: 28 })
           .linearGradient({
             angle: 155,
-            colors: [['#7c5cf0', 0], ['#a78bfa', 0.5], ['#ff6b9d', 1]]
+            colors: [[ColorTheme.PRIMARY, 0], [ColorTheme.PRIMARY_LIGHT, 0.5], [ColorTheme.ACCENT, 1]]
           })
 
           Column({ space: 12 }) {
             Row() {
               Text('上赛季成绩')
                 .fontSize(14)
-                .fontColor('#6b6585')
+                .fontColor(ColorTheme.TEXT_LIGHT)
               Text(this.seasonInfo.lastSeasonStage)
                 .fontSize(14)
                 .fontWeight(FontWeight.Bold)
-                .fontColor('#2d2654')
+                .fontColor(ColorTheme.TEXT)
                 .margin({ left: 'auto' })
             }
             .width('100%')
@@ -70,18 +72,18 @@ export struct SeasonStartDialog {
             Row() {
               Text('本赛季奖励')
                 .fontSize(14)
-                .fontColor('#6b6585')
+                .fontColor(ColorTheme.TEXT_LIGHT)
               Text(`+${this.seasonInfo.lastSeasonReward} 复活卡`)
                 .fontSize(14)
                 .fontWeight(FontWeight.Bold)
-                .fontColor('#00d9a3')
+                .fontColor(ColorTheme.SUCCESS)
                 .margin({ left: 'auto' })
             }
             .width('100%')
 
             Text('段位已重置，重新冲刺吧！')
               .fontSize(14)
-              .fontColor('#6b6585')
+              .fontColor(ColorTheme.TEXT_LIGHT)
               .margin({ top: 8 })
           }
           .width('100%')
@@ -91,7 +93,7 @@ export struct SeasonStartDialog {
             .fontSize(16)
             .fontWeight(FontWeight.Bold)
             .fontColor('#ffffff')
-            .backgroundColor('#7c5cf0')
+            .backgroundColor(ColorTheme.PRIMARY)
             .borderRadius(16)
             .width('100%')
             .margin({ left: 24, right: 24, bottom: 24 })

@@ -49,15 +49,15 @@ export class SeasonManager {
     const currentId = SeasonManager.getCurrentSeasonId();
     const isNew = currentId > storedSeasonId;
     const range = SeasonManager.getSeasonDateRange(currentId);
-    return {
-      seasonId: currentId,
-      startDate: range.start,
-      endDate: range.end,
-      daysRemaining: SeasonManager.getDaysRemaining(currentId),
-      lastSeasonStage: lastSeasonStage,
-      lastSeasonReward: isNew ? getReward(lastSeasonStage) : 0,
-      isNewSeason: isNew
-    };
+    const info = new SeasonInfo();
+    info.seasonId = currentId;
+    info.startDate = range.start;
+    info.endDate = range.end;
+    info.daysRemaining = SeasonManager.getDaysRemaining(currentId);
+    info.lastSeasonStage = lastSeasonStage;
+    info.lastSeasonReward = isNew ? getReward(lastSeasonStage) : 0;
+    info.isNewSeason = isNew;
+    return info;
   }
 
   static getSeasonReward(stage: StageId): number {

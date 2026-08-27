@@ -1,16 +1,18 @@
+import { ColorTheme } from '../utils/ColorTheme';
+
 /**
  * 编辑资料弹窗
  */
-@Component
+@ComponentV2
 export struct EditProfileDialog {
-  @Prop show: boolean;
-  @Prop currentName: string;
-  @Prop currentAvatar: string;
-  onClose: () => void = () => {};
-  onSave: (name: string, avatar: string) => void = () => {};
+  @Param show: boolean = false;
+  @Param currentName: string = '';
+  @Param currentAvatar: string = '';
+  @Event onClose: () => void = () => {};
+  @Event onSave: (name: string, avatar: string) => void = () => {};
 
-  @State selectedAvatar: string = '🦊';
-  @State inputName: string = '';
+  @Local selectedAvatar: string = '🦊';
+  @Local inputName: string = '';
   private avatars: string[] = ['🦊', '🐱', '🐼', '🦉', '🐙'];
 
   aboutToAppear() {
@@ -24,14 +26,14 @@ export struct EditProfileDialog {
         Column()
           .width('100%')
           .height('100%')
-          .backgroundColor('rgba(45,38,84,0.4)')
+          .backgroundColor(ColorTheme.OVERLAY)
           .onClick(() => this.onClose())
 
         Column() {
           Row() {
             Text('✕')
               .fontSize(15)
-              .fontColor('#6b6585')
+              .fontColor(ColorTheme.TEXT_LIGHT)
               .textAlign(TextAlign.Center)
               .width(32)
               .height(32)
@@ -46,12 +48,12 @@ export struct EditProfileDialog {
           Text('编辑资料')
             .fontSize(18)
             .fontWeight(FontWeight.Bold)
-            .fontColor('#2d2654')
+            .fontColor(ColorTheme.TEXT)
             .margin({ top: 8, bottom: 24 })
 
           Text('选择头像')
             .fontSize(13)
-            .fontColor('#b8b3d0')
+            .fontColor(ColorTheme.TEXT_MUTED)
             .alignSelf(ItemAlign.Start)
             .padding({ left: 24 })
             .margin({ bottom: 10 })
@@ -65,7 +67,7 @@ export struct EditProfileDialog {
                 .textAlign(TextAlign.Center)
                 .borderRadius(26)
                 .borderWidth(3)
-                .borderColor(this.selectedAvatar === avatar ? '#7c5cf0' : 'transparent')
+                .borderColor(this.selectedAvatar === avatar ? ColorTheme.PRIMARY : 'transparent')
                 .backgroundColor(this.selectedAvatar === avatar ? '#ffffff' : '#f0eef7')
                 .onClick(() => { this.selectedAvatar = avatar; })
             })
@@ -76,7 +78,7 @@ export struct EditProfileDialog {
 
           Text('输入昵称')
             .fontSize(13)
-            .fontColor('#b8b3d0')
+            .fontColor(ColorTheme.TEXT_MUTED)
             .alignSelf(ItemAlign.Start)
             .padding({ left: 24 })
             .margin({ bottom: 10 })
@@ -96,7 +98,7 @@ export struct EditProfileDialog {
             Button('取消')
               .fontSize(15)
               .fontWeight(FontWeight.Bold)
-              .fontColor('#6b6585')
+              .fontColor(ColorTheme.TEXT_LIGHT)
               .backgroundColor('#f0eef7')
               .borderRadius(14)
               .layoutWeight(1)
@@ -106,7 +108,7 @@ export struct EditProfileDialog {
               .fontSize(15)
               .fontWeight(FontWeight.Bold)
               .fontColor('#ffffff')
-              .backgroundColor('#7c5cf0')
+              .backgroundColor(ColorTheme.PRIMARY)
               .borderRadius(14)
               .layoutWeight(1)
               .onClick(() => {

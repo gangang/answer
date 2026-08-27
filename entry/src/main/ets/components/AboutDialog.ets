@@ -1,11 +1,13 @@
+import { ColorTheme } from '../utils/ColorTheme';
+
 /**
  * 关于弹窗（含隐私政策入口）
  */
-@Component
+@ComponentV2
 export struct AboutDialog {
-  @Prop show: boolean;
-  @State showPrivacy: boolean = false;
-  onClose: () => void = () => {};
+  @Param show: boolean = false;
+  @Local showPrivacy: boolean = false;
+  @Event onClose: () => void = () => {};
 
   private readonly privacyText: string =
     '开窍一刻 隐私政策\n\n更新日期：2026年7月5日\n\n' +
@@ -24,14 +26,14 @@ export struct AboutDialog {
         Column()
           .width('100%')
           .height('100%')
-          .backgroundColor('rgba(45,38,84,0.4)')
+          .backgroundColor(ColorTheme.OVERLAY)
           .onClick(() => this.onClose())
 
         Column() {
           Row() {
             Text('✕')
               .fontSize(15)
-              .fontColor('#6b6585')
+              .fontColor(ColorTheme.TEXT_LIGHT)
               .textAlign(TextAlign.Center)
               .width(32).height(32)
               .borderRadius(16)
@@ -46,13 +48,13 @@ export struct AboutDialog {
             Text('隐私政策')
               .fontSize(18)
               .fontWeight(FontWeight.Bold)
-              .fontColor('#2d2654')
+              .fontColor(ColorTheme.TEXT)
               .margin({ top: 8, bottom: 16 })
 
             Scroll() {
               Text(this.privacyText)
                 .fontSize(13)
-                .fontColor('#6b6585')
+                .fontColor(ColorTheme.TEXT_LIGHT)
                 .lineHeight(22)
                 .textAlign(TextAlign.Start)
             }
@@ -64,7 +66,7 @@ export struct AboutDialog {
               .fontSize(15)
               .fontWeight(FontWeight.Bold)
               .fontColor('#ffffff')
-              .backgroundColor('#7c5cf0')
+              .backgroundColor(ColorTheme.PRIMARY)
               .borderRadius(14)
               .width('100%')
               .margin({ bottom: 24 })
@@ -77,17 +79,17 @@ export struct AboutDialog {
             Text('开窍一刻')
               .fontSize(22)
               .fontWeight(FontWeight.Bold)
-              .fontColor('#2d2654')
+              .fontColor(ColorTheme.TEXT)
               .margin({ bottom: 4 })
 
             Text('v1.0.0 · MVP')
               .fontSize(13)
-              .fontColor('#b8b3d0')
+              .fontColor(ColorTheme.TEXT_MUTED)
               .margin({ bottom: 24 })
 
             Text('一款卡通风格的益智答题 App。\n300 道趣味题目，6 大段位挑战。\n每周更新赛季，知识永不停歇！\n\n© 2026 开窍一刻团队')
               .fontSize(14)
-              .fontColor('#6b6585')
+              .fontColor(ColorTheme.TEXT_LIGHT)
               .textAlign(TextAlign.Center)
               .lineHeight(24)
               .margin({ bottom: 20 })
@@ -95,8 +97,8 @@ export struct AboutDialog {
             Button('隐私政策')
               .fontSize(14)
               .fontWeight(FontWeight.Bold)
-              .fontColor('#7c5cf0')
-              .backgroundColor('#f5f3ff')
+              .fontColor(ColorTheme.PRIMARY)
+              .backgroundColor(ColorTheme.BG)
               .borderRadius(14)
               .width('100%')
               .margin({ bottom: 10 })
@@ -106,7 +108,7 @@ export struct AboutDialog {
               .fontSize(15)
               .fontWeight(FontWeight.Bold)
               .fontColor('#ffffff')
-              .backgroundColor('#7c5cf0')
+              .backgroundColor(ColorTheme.PRIMARY)
               .borderRadius(14)
               .width('100%')
               .margin({ bottom: 24 })

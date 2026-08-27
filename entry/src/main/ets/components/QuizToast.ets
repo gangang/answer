@@ -1,11 +1,13 @@
+import { ColorTheme } from '../utils/ColorTheme';
+
 /**
  * 答对 Toast 组件
  */
-@Component
+@ComponentV2
 export struct QuizToast {
-  @Prop show: boolean = false;
-  @Prop emoji: string = '🎉';
-  @Prop text: string = '答对了！';
+  @Param show: boolean = false;
+  @Param emoji: string = '🎉';
+  @Param text: string = '答对了！';
 
   build() {
     if (this.show) {
@@ -16,7 +18,7 @@ export struct QuizToast {
           Text(this.text)
             .fontSize(18)
             .fontWeight(FontWeight.Bold)
-            .fontColor('#00d9a3')
+            .fontColor(ColorTheme.SUCCESS)
         }
         .padding({ left: 40, right: 40, top: 28, bottom: 28 })
         .backgroundColor('#ffffff')
