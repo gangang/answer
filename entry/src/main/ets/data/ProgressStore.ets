@@ -4,8 +4,8 @@
 import { preferences } from '@kit.ArkData';
 import { common } from '@kit.AbilityKit';
 import { UserProgress, UserProfile } from '../model/UserProgress';
-import { SeasonInfo } from '../model/SeasonInfo';
-import { PREFS_NAME, KEY_USER_PROFILE, KEY_USER_PROGRESS, KEY_SEASON_INFO } from '../utils/Constants';
+import { SeasonInfo, SeasonHistory } from '../model/SeasonInfo';
+import { PREFS_NAME, KEY_USER_PROFILE, KEY_USER_PROGRESS, KEY_SEASON_INFO, KEY_SEASON_HISTORIES } from '../utils/Constants';
 
 export class ProgressStore {
   private static instance: ProgressStore | null = null;
@@ -101,6 +101,29 @@ export class ProgressStore {
       await this.prefs.flush();
     } catch (e) {
       console.error(`[ProgressStore] Save season failed: ${JSON.stringify(e)}`);
+    }
+  }
+
+  async loadSeasonHistories(): Promise<SeasonHistory[]> {
+    if (!this.prefs) return [];
+    try {
+      const json = await this.prefs.get(KEY_SEASON_HISTORIES, '');
+      if (typeof json === 'string' && json.length > 0) {
+        return SeasonHistory.fromJsonArray(json);
+      }
+    } catch (e) {
+      console.error(`[ProgressStore] Load season histories failed: ${JSON.stringify(e)}`);
+    }
+    return [];
+  }
+
+  async saveSeasonHistories(histories: SeasonHistory[]): Promise<void> {
+    if (!this.prefs) return;
+    try {
+      await this.prefs.put(KEY_SEASON_HISTORIES, JSON.stringify(histories));
+      await this.prefs.flush();
+    } catch (e) {
+      console.error(`[ProgressStore] Save season histories failed: ${JSON.stringify(e)}`);
     }
   }
 

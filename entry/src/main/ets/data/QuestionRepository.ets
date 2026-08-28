@@ -4,13 +4,15 @@
 import { common } from '@kit.AbilityKit';
 import { util } from '@kit.ArkTS';
 import { Question } from '../model/Question';
-import { StageId, Category, ALL_CATEGORIES, QUESTIONS_FILE } from '../utils/Constants';
+import { StageId, Category, ALL_CATEGORIES, getQuestionsFile, FALLBACK_QUESTIONS_FILE } from '../utils/Constants';
 import { getStageById } from '../model/Stage';
 
 export class QuestionRepository {
   private static instance: QuestionRepository | null = null;
   private questions: Question[] = [];
   private loaded: boolean = false;
+  /** 当前已加载的赛季号（题库按赛季文件切换） */
+  private loadedSeasonId: number = 0;
   private context: common.UIAbilityContext;
 
   private constructor(context: common.UIAbilityContext) {
@@ -24,21 +26,35 @@ export class QuestionRepository {
     return QuestionRepository.instance!;
   }
 
-  async load(): Promise<void> {
-    if (this.loaded) {
+  /**
+   * 加载指定赛季题库（questions_sN.json），加载失败回退 s1
+   * 无参调用：已加载则跳过（AnswerPage 运行期调用），未加载则默认 s1
+   */
+  async load(seasonId?: number): Promise<void> {
+    const targetId = seasonId ?? (this.loaded ? this.loadedSeasonId : 1);
+    if (this.loaded && targetId === this.loadedSeasonId) {
       return;
     }
+    const ok = await this.loadFromFile(getQuestionsFile(targetId));
+    if (!ok && targetId !== 1) {
+      console.warn(`[QuestionRepository] questions_s${targetId}.json missing, fallback to s1`);
+      await this.loadFromFile(FALLBACK_QUESTIONS_FILE);
+    }
+    this.loadedSeasonId = targetId;
+    this.loaded = true;
+  }
+
+  private async loadFromFile(fileName: string): Promise<boolean> {
     try {
-      const rawFile = await this.context.resourceManager.getRawFileContent(QUESTIONS_FILE);
+      const rawFile = await this.context.resourceManager.getRawFileContent(fileName);
       const decoder = util.TextDecoder.create('utf-8');
       const text = decoder.decodeToString(rawFile);
       this.questions = JSON.parse(text) as Question[];
-      this.loaded = true;
-      console.info(`[QuestionRepository] Loaded ${this.questions.length} questions`);
+      console.info(`[QuestionRepository] Loaded ${this.questions.length} questions from ${fileName}`);
+      return true;
     } catch (e) {
-      console.error(`[QuestionRepository] Failed to load questions: ${JSON.stringify(e)}`);
-      this.questions = [];
-      this.loaded = true;
+      console.error(`[QuestionRepository] Failed to load ${fileName}: ${JSON.stringify(e)}`);
+      return false;
     }
   }
 

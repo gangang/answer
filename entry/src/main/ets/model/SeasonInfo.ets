@@ -75,4 +75,31 @@ export class SeasonHistory {
   @Trace bestCombo: number = 0;
   /** 是否通关王者 */
   @Trace completed: boolean = false;
+
+  /** 从 JSON 数组反序列化为 SeasonHistory 实例列表 */
+  static fromJsonArray(json: string): SeasonHistory[] {
+    const arr = JSON.parse(json) as SeasonHistoryData[];
+    const list: SeasonHistory[] = [];
+    if (arr) {
+      for (const item of arr) {
+        const h = new SeasonHistory();
+        h.seasonId = item?.seasonId ?? 0;
+        h.finalStage = item?.finalStage ?? 'bronze';
+        h.totalCorrect = item?.totalCorrect ?? 0;
+        h.bestCombo = item?.bestCombo ?? 0;
+        h.completed = item?.completed ?? false;
+        list.push(h);
+      }
+    }
+    return list;
+  }
+}
+
+/** 赛季历史 JSON 反序列化数据接口 */
+interface SeasonHistoryData {
+  seasonId?: number;
+  finalStage?: StageId;
+  totalCorrect?: number;
+  bestCombo?: number;
+  completed?: boolean;
 }

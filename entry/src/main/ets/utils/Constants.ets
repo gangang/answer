@@ -58,10 +58,18 @@ export const MIN_CATEGORIES = 3;
 export const SEASON_START_DATE = '2026-07-06';
 
 /** 赛季时长（天） */
-export const SEASON_DURATION_DAYS = 7;
+export const SEASON_DURATION_DAYS = 30;
 
-/** 题库文件名 */
-export const QUESTIONS_FILE = 'questions.json';
+/** 本地题库数（= 最大赛季数，赛季封顶于此；发版新增 questions_sN.json 时同步 +1） */
+export const SEASON_COUNT = 8;
+
+/** 赛季题库文件名：questions_s1.json / questions_s2.json ... */
+export function getQuestionsFile(seasonId: number): string {
+  return `questions_s${seasonId}.json`;
+}
+
+/** 题库兜底文件名（按赛季文件加载失败时回退） */
+export const FALLBACK_QUESTIONS_FILE = 'questions_s1.json';
 
 /** Preferences 存储名 */
 export const PREFS_NAME = 'wisdom_quiz_prefs';
@@ -74,3 +82,6 @@ export const KEY_USER_PROGRESS = 'user_progress';
 
 /** 赛季信息 key */
 export const KEY_SEASON_INFO = 'season_info';
+
+/** 赛季历史记录 key */
+export const KEY_SEASON_HISTORIES = 'season_histories';

@@ -56,6 +56,7 @@ interface UserProgressData {
   reviveUsedInStage?: number;
   bestComboInStage?: number;
   clearedStages?: StageId[];
+  seasonStartCorrect?: number;
 }
 
 /** 用户进度 */
@@ -93,6 +94,8 @@ export class UserProgress {
   @Trace bestComboInStage: number = 0;
   /** 已通关阶段列表 */
   @Trace clearedStages: StageId[] = [];
+  /** 当前赛季开始时的累计答对数（计算"本赛季答对"的基准，赛季切换时重置） */
+  seasonStartCorrect: number = 0;
 
   /** 加载期间不触发自动落盘（避免 loadFrom 赋值引发写回循环） */
   private _loading: boolean = true;
@@ -140,6 +143,7 @@ export class UserProgress {
         p.reviveUsedInStage = obj.reviveUsedInStage ?? 0;
         p.bestComboInStage = obj.bestComboInStage ?? 0;
         p.clearedStages = obj.clearedStages ? obj.clearedStages.slice() : [];
+        p.seasonStartCorrect = obj.seasonStartCorrect ?? 0;
       }
     }
     return p;
@@ -163,5 +167,6 @@ export class UserProgress {
     this.reviveUsedInStage = other.reviveUsedInStage;
     this.bestComboInStage = other.bestComboInStage;
     this.clearedStages = other.clearedStages.slice();
+    this.seasonStartCorrect = other.seasonStartCorrect;
   }
 }

@@ -6,7 +6,7 @@ import { ProgressStore } from '../data/ProgressStore';
 import { ProgressManager } from '../data/ProgressManager';
 import { SeasonManager } from '../data/SeasonManager';
 import { UserProgress, UserProfile } from '../model/UserProgress';
-import { SeasonInfo } from '../model/SeasonInfo';
+import { SeasonInfo, SeasonHistory } from '../model/SeasonInfo';
 import { StageId } from '../utils/Constants';
 
 const DOMAIN = 0x0000;
@@ -39,13 +39,27 @@ export default class EntryAbility extends UIAbility {
     let seasonInfo = await progressStore.loadSeasonInfo();
     const currentSeasonId = SeasonManager.getCurrentSeasonId();
 
-    if (seasonInfo.seasonId < currentSeasonId) {
+    // 不等即赛季切换：正常推进（旧 < 新）或历法回拨/存量迁移（旧 > 新，如 7 天历法升级 30 天历法）
+    if (seasonInfo.seasonId !== currentSeasonId) {
       const lastStage = progress.currentStage;
       const reward = SeasonManager.getSeasonReward(lastStage);
+      // 正常推进时记录上赛季成绩到历史；回拨迁移不记，避免把被多次重置的旧数据写成脏历史
+      if (seasonInfo.seasonId < currentSeasonId) {
+        const histories = await progressStore.loadSeasonHistories();
+        const history = new SeasonHistory();
+        history.seasonId = seasonInfo.seasonId;
+        history.finalStage = lastStage;
+        history.totalCorrect = progress.totalCorrect - progress.seasonStartCorrect;
+        history.bestCombo = progress.bestCombo;
+        history.completed = progress.clearedStages.includes('king');
+        histories.push(history);
+        await progressStore.saveSeasonHistories(histories);
+      }
       seasonInfo = SeasonManager.checkSeason(seasonInfo.seasonId, lastStage);
       progress = await progressStore.resetProgress(true);
       progress.reviveCards += reward;
       progress.stageStartTime = Date.now();
+      progress.seasonStartCorrect = progress.totalCorrect; // 重置"本赛季答对"基准
       await progressStore.saveProgress(progress);
       await progressStore.saveSeasonInfo(seasonInfo);
     } else {
@@ -54,7 +68,7 @@ export default class EntryAbility extends UIAbility {
     }
 
     const questionRepo = QuestionRepository.getInstance(this.context);
-    await questionRepo.load();
+    await questionRepo.load(currentSeasonId);
 
     // 注入 AppStorageV2 共享实例（Page 通过 AppStorageV2.connect 拿同一实例，@Trace 字段变化自动跨页同步）
     const sharedProfile = AppStorageV2.connect(UserProfile, 'profile', () => new UserProfile())!;
