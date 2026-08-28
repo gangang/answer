@@ -1,0 +1,6802 @@
+[
+ {
+  "id": "q_s4_bronze_0001",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "太阳是太阳系中最大的恒星。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "太阳是太阳系的中心天体，也是太阳系中唯一的恒星，占太阳系总质量的99.86%。",
+  "tags": [
+   "天文",
+   "太阳"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0002",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "水由氢和氧两种元素组成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "水的化学式为H₂O，由两个氢原子和一个氧原子组成。",
+  "tags": [
+   "化学",
+   "水的组成"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0003",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "地球是太阳系中距离太阳第三近的行星。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "按距离太阳由近到远排列：水星、金星、地球、火星……地球排第三。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0004",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "0是偶数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "0能被2整除（0=2×0），符合偶数定义，因此0是偶数。",
+  "tags": [
+   "数论",
+   "偶数"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0005",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "圆周率π的值在3.14和3.15之间。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "π≈3.14159，确实在3.14和3.15之间；它是无限不循环小数（无理数），3.14只是常用近似值。",
+  "tags": [
+   "数学",
+   "圆周率"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0006",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "电灯的发明者是爱迪生。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "托马斯·爱迪生在1879年成功研制出实用的白炽灯，极大推动了电灯的商业化应用。",
+  "tags": [
+   "科技发明",
+   "爱迪生"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0007",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "世界上第一台电子计算机叫ENIAC。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "ENIAC（电子数值积分计算机）于1946年在美国宾夕法尼亚大学诞生，被认为是第一台通用电子计算机。",
+  "tags": [
+   "计算机史",
+   "ENIAC"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0008",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "太平洋是世界上面积最大的海洋。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "太平洋面积约1.65亿平方千米，占地球表面积的三分之一，是最大的海洋。",
+  "tags": [
+   "海洋地理",
+   "太平洋"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0009",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "海水是咸的主要是因为含有氯化钠。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "海水中溶解了大量盐类，其中氯化钠（食盐）约占溶解盐总量的85%。",
+  "tags": [
+   "海洋",
+   "海水成分"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0010",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "人体正常腋下体温约为36.0-37.0摄氏度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人体正常腋下体温范围约为36.0-37.0℃，超过37.3℃通常被视为发热。",
+  "tags": [
+   "健康",
+   "体温"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0011",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "维生素C能预防坏血病。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "维生素C缺乏会导致坏血病，表现为牙龈出血、关节疼痛等症状，适量摄入可预防。",
+  "tags": [
+   "健康",
+   "维生素"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0012",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "光在真空中的传播速度约为每秒30万千米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "光在真空中的传播速度约为299792458米/秒，约30万千米/秒。",
+  "tags": [
+   "物理",
+   "光速"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0013",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "一个三角形的内角和等于180度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "在欧几里得几何中，任意三角形的三个内角之和等于180度。",
+  "tags": [
+   "几何",
+   "三角形"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0014",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "地球的年龄大约是46亿年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "通过放射性同位素测定，地球形成时间约为46亿年前。",
+  "tags": [
+   "地球科学",
+   "地球年龄"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0015",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "电话的发明者通常被认为是贝尔。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "亚历山大·格拉汉姆·贝尔于1876年获得电话专利，被公认为电话的发明者。",
+  "tags": [
+   "科技发明",
+   "电话"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0016",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "北极地区主要是被冰雪覆盖的海洋。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北极中心是北冰洋，被冰雪覆盖；而南极中心则是陆地（南极洲）。",
+  "tags": [
+   "极地",
+   "北极"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0017",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "人的一生有两副牙齿：乳牙和恒牙。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人类乳牙共20颗，在6-12岁期间逐渐被恒牙替换，恒牙共28-32颗。",
+  "tags": [
+   "健康",
+   "人体"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0018",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪种气体是植物光合作用的原料？",
+  "options": [
+   "氧气",
+   "二氧化碳",
+   "氮气",
+   "氢气"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "植物光合作用吸收二氧化碳和水，在光照下合成有机物并释放氧气。",
+  "tags": [
+   "生物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0019",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "太阳系中自转最快的行星是？",
+  "options": [
+   "地球",
+   "火星",
+   "木星",
+   "海王星"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "木星自转周期仅约10小时，是太阳系自转最快的行星，快速自转使其呈扁球形。",
+  "tags": [
+   "天文",
+   "木星"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0020",
+  "stage": "bronze",
+  "category": "math",
+  "type": "single",
+  "difficulty": 1,
+  "question": "一个正方形的边长是5厘米，它的面积是多少？",
+  "options": [
+   "20平方厘米",
+   "25平方厘米",
+   "10平方厘米",
+   "15平方厘米"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正方形面积=边长×边长=5×5=25平方厘米。",
+  "tags": [
+   "几何",
+   "面积"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0021",
+  "stage": "bronze",
+  "category": "math",
+  "type": "single",
+  "difficulty": 1,
+  "question": "1到10所有整数之和是多少？",
+  "options": [
+   "45",
+   "50",
+   "55",
+   "60"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1+2+3+…+10=(1+10)×10÷2=55。",
+  "tags": [
+   "数学",
+   "求和"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0022",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪个是第一代计算机使用的核心元件？",
+  "options": [
+   "晶体管",
+   "电子管",
+   "集成电路",
+   "芯片"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "第一代计算机（1946-1957）使用电子管作为主要逻辑元件，体积大、耗电多。",
+  "tags": [
+   "计算机史",
+   "电子管"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0023",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "万维网（WWW）的发明者是？",
+  "options": [
+   "比尔·盖茨",
+   "蒂姆·伯纳斯-李",
+   "乔布斯",
+   "冯·诺依曼"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蒂姆·伯纳斯-李于1989年在CERN提出并实现了万维网（World Wide Web）。",
+  "tags": [
+   "计算机史",
+   "万维网"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0024",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "世界上已知最深的海沟是？",
+  "options": [
+   "波多黎各海沟",
+   "马里亚纳海沟",
+   "汤加海沟",
+   "千岛海沟"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马里亚纳海沟的最深处挑战者深渊约10935米，是地球已知最深的地方。",
+  "tags": [
+   "海洋",
+   "海沟"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0025",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "企鹅主要生活在地球的哪个地区？",
+  "options": [
+   "北极",
+   "南极",
+   "赤道",
+   "沙漠"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "企鹅主要分布在南极洲及其周边海域，少数种类生活在南半球温带地区。",
+  "tags": [
+   "极地",
+   "企鹅"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0026",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "成人每天建议饮水量大约是多少？",
+  "options": [
+   "500毫升",
+   "1000毫升",
+   "1500-2000毫升",
+   "5000毫升"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "一般建议成人每天饮水1500-2000毫升（约8杯），以维持正常生理功能。",
+  "tags": [
+   "健康",
+   "饮水"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0027",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪种食物富含蛋白质？",
+  "options": [
+   "米饭",
+   "鸡蛋",
+   "白糖",
+   "植物油"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "鸡蛋含有丰富的优质蛋白质，每个鸡蛋约含6-7克蛋白质。",
+  "tags": [
+   "健康",
+   "营养"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0028",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪种动物属于哺乳动物？",
+  "options": [
+   "鲨鱼",
+   "鳄鱼",
+   "鲸鱼",
+   "海龟"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "鲸鱼虽然生活在水中，但用肺呼吸、胎生哺乳，属于哺乳动物。",
+  "tags": [
+   "生物",
+   "哺乳动物"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0029",
+  "stage": "bronze",
+  "category": "math",
+  "type": "single",
+  "difficulty": 1,
+  "question": "时钟显示3点整时，时针和分针的夹角是多少度？",
+  "options": [
+   "60度",
+   "90度",
+   "120度",
+   "180度"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "3点整时，时针指向3，分针指向12，两者夹角为90度。",
+  "tags": [
+   "数学",
+   "角度"
+  ]
+ },
+ {
+  "id": "q_s4_bronze_0030",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪个公司推出了第一款iPhone？",
+  "options": [
+   "谷歌",
+   "微软",
+   "苹果",
+   "三星"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "苹果公司于2007年推出第一代iPhone，开创了智能手机时代。",
+  "tags": [
+   "科技",
+   "智能手机"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0001",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "DNA的双螺旋结构是由沃森和克里克发现的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1953年，沃森和克里克在《自然》杂志发表论文，揭示了DNA的双螺旋结构。",
+  "tags": [
+   "生物",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0002",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "声音在空气中传播的速度比在水中快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "声音在水中（约1500m/s）的传播速度比在空气中（约340m/s）快，因为水的密度更大。",
+  "tags": [
+   "物理",
+   "声速"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0003",
+  "stage": "silver",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "所有质数都是奇数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2是唯一的偶质数，其余质数确实都是奇数，但'所有质数都是奇数'这一说法不成立。",
+  "tags": [
+   "数论",
+   "质数"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0004",
+  "stage": "silver",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "一个圆有无数条对称轴。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "圆的每一条直径所在的直线都是对称轴，圆有无数条直径，因此有无数条对称轴。",
+  "tags": [
+   "几何",
+   "对称"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0005",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "冯·诺依曼提出的计算机体系结构包含了存储程序的概念。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "冯·诺依曼体系结构的核心思想是存储程序，即程序和数据存储在同一存储器中。",
+  "tags": [
+   "计算机史",
+   "冯·诺依曼"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0006",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "第一台商用PC是由IBM在1981年推出的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1981年IBM推出IBM PC（Model 5150），被视为个人电脑时代的里程碑。",
+  "tags": [
+   "计算机史",
+   "PC"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0007",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "珊瑚礁是由珊瑚虫的骨骼堆积而成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "珊瑚礁是珊瑚虫分泌的碳酸钙骨骼经过漫长岁月堆积形成的生态系统。",
+  "tags": [
+   "海洋",
+   "珊瑚礁"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0008",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "北冰洋是五大洋中面积最小的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北冰洋面积约1400万平方千米，是五大洋中面积最小、最浅的。",
+  "tags": [
+   "海洋",
+   "北冰洋"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0009",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "人体最大的器官是皮肤。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "皮肤是人体最大的器官，成人皮肤总面积约1.5-2平方米，重量约占体重的16%。",
+  "tags": [
+   "健康",
+   "人体"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0010",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "胰岛素是由胰腺分泌的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "胰岛素由胰腺中的胰岛β细胞分泌，主要功能是调节血糖浓度。",
+  "tags": [
+   "健康",
+   "胰岛素"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0011",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "地球的月球始终以同一面朝向地球。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "月球的自转周期与公转周期相同（约27.3天），因此始终以同一面朝向地球，这叫潮汐锁定。",
+  "tags": [
+   "天文",
+   "月球"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0012",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "元素周期表中金的化学符号是Au。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "金的化学符号Au来自拉丁文Aurum，意为光辉的黎明。",
+  "tags": [
+   "化学",
+   "元素"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0013",
+  "stage": "silver",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "黄金分割比约等于0.618。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黄金分割比φ=(√5-1)/2≈0.618，在艺术、建筑和自然界中广泛出现。",
+  "tags": [
+   "数学",
+   "黄金分割"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0014",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "Linux操作系统最初由林纳斯·托瓦兹开发。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1991年，芬兰大学生林纳斯·托瓦兹发布了Linux内核的初版，后来发展为开源操作系统。",
+  "tags": [
+   "计算机史",
+   "Linux"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0015",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个物理定律描述了物体所受合外力与加速度的关系？",
+  "options": [
+   "牛顿第一定律",
+   "牛顿第二定律",
+   "牛顿第三定律",
+   "万有引力定律"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "牛顿第二定律F=ma，描述了合外力等于质量乘以加速度。",
+  "tags": [
+   "物理",
+   "牛顿定律"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0016",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "元素周期表中第1号元素是？",
+  "options": [
+   "氦",
+   "氢",
+   "锂",
+   "碳"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "氢（H）是元素周期表中的第1号元素，也是宇宙中含量最多的元素。",
+  "tags": [
+   "化学",
+   "元素周期表"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0017",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种动物不属于昆虫？",
+  "options": [
+   "蝴蝶",
+   "蜜蜂",
+   "蜘蛛",
+   "蚂蚁"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "蜘蛛有8条腿，属于蛛形纲，而昆虫有6条腿，属于昆虫纲。",
+  "tags": [
+   "生物",
+   "分类"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0018",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "地球大气中含量最多的气体是？",
+  "options": [
+   "氧气",
+   "二氧化碳",
+   "氮气",
+   "氩气"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "氮气约占大气体积的78%，氧气约占21%，其余气体含量很少。",
+  "tags": [
+   "地球科学",
+   "大气"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0019",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种现象属于光的折射？",
+  "options": [
+   "镜中成像",
+   "海市蜃楼",
+   "日食",
+   "影子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "海市蜃楼是光线在不同密度的大气层中发生折射，使远处景物影像出现在近处的现象。",
+  "tags": [
+   "物理",
+   "光的折射"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0020",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "一个数的25%是12，这个数是多少？",
+  "options": [
+   "36",
+   "48",
+   "60",
+   "24"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "设该数为x，则x×25%=12，x=12÷0.25=48。",
+  "tags": [
+   "数学",
+   "百分数"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0021",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "一个正六边形有多少条对角线？",
+  "options": [
+   "6",
+   "9",
+   "12",
+   "3"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "n边形对角线数=n(n-3)/2，正六边形为6×3/2=9条对角线。",
+  "tags": [
+   "几何",
+   "对角线"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0022",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "掷一枚均匀骰子，出现偶数的概率是多少？",
+  "options": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "骰子6个面中偶数有2、4、6共3个，概率=3/6=1/2。",
+  "tags": [
+   "概率",
+   "骰子"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0023",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "数列2,4,8,16,32的第6项是？",
+  "options": [
+   "48",
+   "64",
+   "96",
+   "128"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "该数列为等比数列，公比为2，第6项=32×2=64。",
+  "tags": [
+   "数学",
+   "数列"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0024",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "一个圆的半径变为原来的2倍，面积变为原来的几倍？",
+  "options": [
+   "2倍",
+   "4倍",
+   "6倍",
+   "8倍"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "圆面积S=πr²，半径变为2倍则面积变为π(2r)²=4πr²，即4倍。",
+  "tags": [
+   "几何",
+   "圆面积"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0025",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "二进制中1011等于十进制的哪个数？",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "13"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1011=1×8+0×4+1×2+1×1=8+0+2+1=11。",
+  "tags": [
+   "计算机",
+   "二进制"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0026",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种存储设备的数据读写速度最快？",
+  "options": [
+   "机械硬盘(HDD)",
+   "固态硬盘(SSD)",
+   "光盘",
+   "磁带"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "SSD使用闪存芯片，没有机械运动部件，读写速度远超机械硬盘和光盘。",
+  "tags": [
+   "科技",
+   "存储"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0027",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "第一架成功飞行的飞机是由谁制造的？",
+  "options": [
+   "爱迪生",
+   "莱特兄弟",
+   "达芬奇",
+   "蒙哥尔费"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1903年，莱特兄弟制造的飞行者一号成功完成人类首次有动力载人飞行。",
+  "tags": [
+   "科技发明",
+   "飞机"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0028",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种洋流是暖流？",
+  "options": [
+   "拉布拉多寒流",
+   "秘鲁寒流",
+   "墨西哥湾暖流",
+   "加利福尼亚寒流"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "墨西哥湾暖流是北大西洋著名的暖流，对欧洲气候有显著的增温作用。",
+  "tags": [
+   "海洋",
+   "洋流"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0029",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "潮汐现象主要受哪种天体的引力影响？",
+  "options": [
+   "太阳",
+   "月球",
+   "金星",
+   "火星"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "月球引力是引起地球潮汐现象的主要因素，太阳引力也有一定影响但较小。",
+  "tags": [
+   "海洋",
+   "潮汐"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0030",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个不是海洋生态系统中的生物？",
+  "options": [
+   "海带",
+   "珊瑚",
+   "企鹅",
+   "仙人掌"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "仙人掌是陆生沙漠植物，不属于海洋生态系统。",
+  "tags": [
+   "海洋",
+   "生态"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0031",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "南极洲的冰层占地球淡水总量的约多少？",
+  "options": [
+   "30%",
+   "50%",
+   "70%",
+   "90%"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "南极洲冰盖储存了地球约70%的淡水，如果全部融化可使全球海平面上升约60米。",
+  "tags": [
+   "极地",
+   "南极"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0032",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "晒太阳能帮助人体合成哪种维生素？",
+  "options": [
+   "维生素A",
+   "维生素B",
+   "维生素C",
+   "维生素D"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "皮肤中的7-脱氢胆固醇经紫外线照射转化为维生素D，所以适度晒太阳能促进钙吸收、预防佝偻病。",
+  "tags": [
+   "营养",
+   "维生素"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0033",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "正常成人安静时的心率范围大约是每分钟多少次？",
+  "options": [
+   "40-60次",
+   "60-100次",
+   "100-120次",
+   "120-150次"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "成人正常静息心率一般为60-100次/分钟，运动员可低于60次/分钟。",
+  "tags": [
+   "健康",
+   "心率"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0034",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种行为不利于视力保护？",
+  "options": [
+   "定期远眺",
+   "充足睡眠",
+   "长时间看手机",
+   "户外活动"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "长时间近距离看手机屏幕会导致眼疲劳，增加近视风险。",
+  "tags": [
+   "健康",
+   "视力"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0035",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "人体血液中负责运输氧气的是哪种细胞？",
+  "options": [
+   "白细胞",
+   "红细胞",
+   "血小板",
+   "血浆"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "红细胞中的血红蛋白能与氧气结合，将氧气从肺部运输到全身组织。",
+  "tags": [
+   "健康",
+   "血液"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0036",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个不是可再生能源？",
+  "options": [
+   "太阳能",
+   "风能",
+   "石油",
+   "水能"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "石油是化石燃料，形成需要数百万年，属于不可再生能源。",
+  "tags": [
+   "科学",
+   "能源"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0037",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "声音遇到下列哪种情况会传得最快？",
+  "options": [
+   "在空气中",
+   "在水中",
+   "在钢铁中",
+   "在真空中"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "声音靠介质振动传播，固体分子最紧密传声最快：钢铁中约5200米/秒 > 水中约1500米/秒 > 空气中约340米/秒；真空中无法传播。",
+  "tags": [
+   "物理",
+   "声学"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0038",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "一个袋子里有3个红球和2个白球，随机取一个，取到红球的概率是？",
+  "options": [
+   "2/5",
+   "3/5",
+   "1/2",
+   "3/2"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "红球3个，总球数5个，概率=3/5。",
+  "tags": [
+   "概率",
+   "古典概型"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0039",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个不是编程语言？",
+  "options": [
+   "Python",
+   "Java",
+   "HTTP",
+   "C++"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "HTTP是超文本传输协议，属于网络通信协议，不是编程语言。",
+  "tags": [
+   "计算机",
+   "编程语言"
+  ]
+ },
+ {
+  "id": "q_s4_silver_0040",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种元素是地壳中含量最多的？",
+  "options": [
+   "铁",
+   "硅",
+   "铝",
+   "氧"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "氧占地壳质量的约46.6%，是地壳中含量最多的元素。",
+  "tags": [
+   "化学",
+   "地壳"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0001",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "黑洞的引力大到连光都无法逃脱。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黑洞是时空中引力极强的区域，其逃逸速度超过光速，因此光也无法逃脱。",
+  "tags": [
+   "天文",
+   "黑洞"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0002",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "进化论的提出者是达尔文。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "查尔斯·达尔文在1859年出版《物种起源》，提出了以自然选择为核心的生物进化论。",
+  "tags": [
+   "生物",
+   "进化论"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0003",
+  "stage": "gold",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "1既不是质数也不是合数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1只有一个因数（自身），不符合质数（恰好两个因数）的定义，也不是合数。",
+  "tags": [
+   "数论",
+   "质数"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0004",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "阿兰·图灵被誉为计算机科学之父。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "图灵提出了图灵机模型和图灵测试，被公认为计算机科学和人工智能的奠基人。",
+  "tags": [
+   "计算机史",
+   "图灵"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0005",
+  "stage": "gold",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "厄尔尼诺现象是指赤道太平洋东部海水异常升温的现象。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "厄尔尼诺是赤道中东太平洋海温异常升高的气候现象，可影响全球气候。",
+  "tags": [
+   "海洋",
+   "厄尔尼诺"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0006",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "抗生素可以有效治疗病毒感染。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "抗生素只对细菌有效，对病毒无效。病毒感染需要抗病毒药物或依靠自身免疫力。",
+  "tags": [
+   "健康",
+   "抗生素"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0007",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "相对论是由爱因斯坦提出的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "爱因斯坦于1905年提出狭义相对论，1915年提出广义相对论，彻底改变了时空观念。",
+  "tags": [
+   "物理",
+   "相对论"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0008",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是太阳系的行星？（多选）",
+  "options": [
+   "水星",
+   "冥王星",
+   "土星",
+   "天狼星",
+   "金星"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "水星、土星和金星都是太阳系行星；冥王星于2006年被降为矮行星，天狼星是恒星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0009",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于化学反应？（多选）",
+  "options": [
+   "铁生锈",
+   "冰融化",
+   "木材燃烧",
+   "纸张撕裂",
+   "蜡烛燃烧"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "铁生锈和燃烧都产生了新物质，是化学反应；冰融化和纸张撕裂只是物理变化。",
+  "tags": [
+   "化学",
+   "化学反应"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0010",
+  "stage": "gold",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些数是无理数？（多选）",
+  "options": [
+   "π",
+   "√2",
+   "1/3",
+   "0.5",
+   "√3"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "π、√2、√3都是无限不循环小数，属于无理数；1/3和0.5是有理数。",
+  "tags": [
+   "数学",
+   "无理数"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0011",
+  "stage": "gold",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是素数？（多选）",
+  "options": [
+   "2",
+   "9",
+   "13",
+   "15",
+   "17"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "2、13、17都只有1和自身两个因数，是素数；9=3×3，15=3×5，不是素数。",
+  "tags": [
+   "数论",
+   "素数"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0012",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是计算机输入设备？（多选）",
+  "options": [
+   "键盘",
+   "显示器",
+   "鼠标",
+   "打印机",
+   "扫描仪"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "键盘、鼠标和扫描仪是输入设备；显示器和打印机是输出设备。",
+  "tags": [
+   "计算机",
+   "输入设备"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0013",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是互联网协议？（多选）",
+  "options": [
+   "TCP",
+   "HTTP",
+   "DNA",
+   "FTP",
+   "RNA"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "TCP、HTTP和FTP都是互联网协议；DNA和RNA是生物分子，不是协议。",
+  "tags": [
+   "计算机",
+   "网络协议"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0014",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些海洋生物属于哺乳动物？（多选）",
+  "options": [
+   "海豚",
+   "鲨鱼",
+   "蓝鲸",
+   "海龟",
+   "海豹"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "海豚、蓝鲸和海豹都是海洋哺乳动物；鲨鱼是鱼类，海龟是爬行动物。",
+  "tags": [
+   "海洋",
+   "哺乳动物"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0015",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是地球上的大洋？（多选）",
+  "options": [
+   "太平洋",
+   "地中海",
+   "印度洋",
+   "北冰洋",
+   "南海"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "太平洋、印度洋和北冰洋都是世界大洋；地中海和南海是边缘海，不属于独立大洋。",
+  "tags": [
+   "海洋",
+   "大洋"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0016",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是人体必需的氨基酸？（多选）",
+  "options": [
+   "赖氨酸",
+   "甘油",
+   "亮氨酸",
+   "葡萄糖",
+   "色氨酸"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "赖氨酸、亮氨酸和色氨酸是人体不能自身合成的必需氨基酸；甘油和葡萄糖不是氨基酸。",
+  "tags": [
+   "健康",
+   "氨基酸"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0017",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于人体免疫系统的一部分？（多选）",
+  "options": [
+   "淋巴结",
+   "脾脏",
+   "肝脏",
+   "扁桃体",
+   "红细胞"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "淋巴结、脾脏和扁桃体都是免疫器官；肝脏是消化代谢器官，红细胞负责运输氧气。",
+  "tags": [
+   "健康",
+   "免疫系统"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0018",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于物理变化？（多选）",
+  "options": [
+   "水结冰",
+   "铁生锈",
+   "酒精挥发",
+   "木材燃烧",
+   "冰升华"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "水结冰、酒精挥发和冰升华都没有产生新物质，是物理变化；铁生锈和木材燃烧是化学变化。",
+  "tags": [
+   "物理",
+   "物态变化"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0019",
+  "stage": "gold",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些多边形可以单独铺满平面（密铺）？（多选）",
+  "options": [
+   "正三角形",
+   "正五边形",
+   "正方形",
+   "正六边形",
+   "正八边形"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "正三角形（60°）、正方形（90°）和正六边形（120°）的内角都能整除360°，可密铺平面。",
+  "tags": [
+   "几何",
+   "密铺"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0020",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些技术属于人工智能领域？（多选）",
+  "options": [
+   "机器学习",
+   "数据库查询",
+   "自然语言处理",
+   "图像识别",
+   "文件压缩"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "机器学习、自然语言处理和图像识别都是AI的核心技术；数据库查询和文件压缩不属于AI领域。",
+  "tags": [
+   "科技",
+   "人工智能"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0021",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种粒子不带电？",
+  "options": [
+   "质子",
+   "电子",
+   "中子",
+   "正电子"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "中子不带电荷，质子带正电，电子和正电子分别带负电和正电。",
+  "tags": [
+   "物理",
+   "粒子"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0022",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "DNA的碱基对中，腺嘌呤(A)与下列哪个碱基配对？",
+  "options": [
+   "鸟嘌呤(G)",
+   "胞嘧啶(C)",
+   "胸腺嘧啶(T)",
+   "尿嘧啶(U)"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "DNA中A与T配对，G与C配对，遵循碱基互补配对原则。",
+  "tags": [
+   "生物",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0023",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个定律描述了能量守恒？",
+  "options": [
+   "牛顿第一定律",
+   "热力学第一定律",
+   "胡克定律",
+   "帕斯卡定律"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "热力学第一定律即能量守恒定律，指出能量可以转换但总量不变。",
+  "tags": [
+   "物理",
+   "热力学"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0024",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "地球内部结构从外到内依次是？",
+  "options": [
+   "地壳-地幔-地核",
+   "地核-地幔-地壳",
+   "地幔-地壳-地核",
+   "地壳-地核-地幔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "地球由外到内分为地壳、地幔和地核三层。",
+  "tags": [
+   "地球科学",
+   "地球结构"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0025",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种元素是放射性元素？",
+  "options": [
+   "碳",
+   "氧",
+   "铀",
+   "铁"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "铀(U)是天然放射性元素，其同位素铀-235可用于核裂变发电和核武器。",
+  "tags": [
+   "化学",
+   "放射性"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0026",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "哈勃定律描述的是？",
+  "options": [
+   "行星运动规律",
+   "星系退行速度与距离的关系",
+   "恒星亮度变化",
+   "黑洞形成条件"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "哈勃定律指出星系的退行速度与其距地球的距离成正比，是宇宙膨胀的证据。",
+  "tags": [
+   "天文",
+   "哈勃定律"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0027",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种生物属于原生生物？",
+  "options": [
+   "细菌",
+   "草履虫",
+   "蘑菇",
+   "松树"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "草履虫是单细胞真核生物，属于原生生物界；细菌是原核生物，蘑菇是真菌，松树是植物。",
+  "tags": [
+   "生物",
+   "分类"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0028",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "光的波粒二象性最早由谁提出？",
+  "options": [
+   "牛顿",
+   "爱因斯坦",
+   "玻尔",
+   "普朗克"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "爱因斯坦在1905年用光量子假说解释光电效应，提出了光的波粒二象性。",
+  "tags": [
+   "物理",
+   "波粒二象性"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0029",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个三角形三边分别为3,4,5，这个三角形是？",
+  "options": [
+   "锐角三角形",
+   "直角三角形",
+   "钝角三角形",
+   "等腰三角形"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "3²+4²=5²，满足勾股定理，因此是直角三角形。",
+  "tags": [
+   "几何",
+   "勾股定理"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0030",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "log₂(8)等于多少？",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2³=8，所以log₂(8)=3。",
+  "tags": [
+   "数学",
+   "对数"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0031",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个正方体的表面积是54平方厘米，它的体积是多少？",
+  "options": [
+   "9立方厘米",
+   "27立方厘米",
+   "81立方厘米",
+   "216立方厘米"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正方体有6个面，每个面面积=54/6=9，边长=3，体积=3³=27。",
+  "tags": [
+   "几何",
+   "体积"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0032",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "从5个球中任取2个，有多少种取法？",
+  "options": [
+   "10",
+   "15",
+   "20",
+   "25"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "C(5,2)=5!/(2!×3!)=(5×4)/(2×1)=10。",
+  "tags": [
+   "数学",
+   "组合"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0033",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "等差数列1,4,7,10,...的第10项是？",
+  "options": [
+   "28",
+   "31",
+   "34",
+   "37"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "首项a₁=1，公差d=3，第10项=a₁+9d=1+27=28。",
+  "tags": [
+   "数学",
+   "等差数列"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0034",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个扇形的半径为6，圆心角为60°，其弧长是多少？（π取3.14）",
+  "options": [
+   "3.14",
+   "6.28",
+   "9.42",
+   "12.56"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "弧长=(n/360)×2πr=(60/360)×2×3.14×6=(1/6)×37.68≈6.28。",
+  "tags": [
+   "几何",
+   "弧长"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0035",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "函数y=2x+3在x=5时的值是多少？",
+  "options": [
+   "10",
+   "13",
+   "15",
+   "8"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "y=2×5+3=10+3=13。",
+  "tags": [
+   "数学",
+   "函数"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0036",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个袋中有4红球3白球，从中不放回地取两次，两次都取到红球的概率是？",
+  "options": [
+   "1/7",
+   "2/7",
+   "4/21",
+   "12/49"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "第一次取红球概率4/7，第二次取红球概率3/6=1/2，总概率=4/7×1/2=2/7。",
+  "tags": [
+   "概率",
+   "条件概率"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0037",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "sin30°的值是多少？",
+  "options": [
+   "1/2",
+   "√2/2",
+   "√3/2",
+   "1"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "sin30°=1/2，这是常见三角函数值。",
+  "tags": [
+   "数学",
+   "三角函数"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0038",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪组数能组成等比数列？",
+  "options": [
+   "1,2,3,4",
+   "1,2,4,8",
+   "2,4,6,8",
+   "1,3,5,7"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1,2,4,8的比值均为2，是等比数列。",
+  "tags": [
+   "数学",
+   "等比数列"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0039",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "若|a|=3，|b|=4，且a⊥b，则|a+b|等于？",
+  "options": [
+   "5",
+   "7",
+   "1",
+   "12"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "|a+b|²=|a|²+|b|²=9+16=25（因a⊥b），所以|a+b|=5。",
+  "tags": [
+   "数学",
+   "向量"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0040",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个圆锥的底面半径为3，高为4，其体积是多少？",
+  "options": [
+   "12π",
+   "36π",
+   "24π",
+   "9π"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "V=(1/3)πr²h=(1/3)×π×9×4=12π。",
+  "tags": [
+   "几何",
+   "圆锥体积"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0041",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个是CPU的中文全称？",
+  "options": [
+   "中央处理器",
+   "图形处理器",
+   "存储器",
+   "运算器"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "CPU全称Central Processing Unit，即中央处理器，是计算机的运算和控制核心。",
+  "tags": [
+   "计算机",
+   "CPU"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0042",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个是1946年提出的基本计算机架构名称？",
+  "options": [
+   "哈佛架构",
+   "冯·诺依曼架构",
+   "RISC架构",
+   "量子架构"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "冯·诺依曼架构提出存储程序概念，是现代计算机的基础架构。",
+  "tags": [
+   "计算机史",
+   "冯·诺依曼"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0043",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个不是操作系统？",
+  "options": [
+   "Windows",
+   "Linux",
+   "Photoshop",
+   "macOS"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Photoshop是图像处理软件，不是操作系统；Windows、Linux和macOS都是操作系统。",
+  "tags": [
+   "计算机",
+   "操作系统"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0044",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "第一块集成电路是由谁发明的？",
+  "options": [
+   "杰克·基尔比",
+   "爱迪生",
+   "特斯拉",
+   "肖克利"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "杰克·基尔比于1958年在德州仪器公司发明了第一块集成电路，后获诺贝尔物理学奖。",
+  "tags": [
+   "科技发明",
+   "集成电路"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0045",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个是1969年建立的计算机网络，是Internet的前身？",
+  "options": [
+   "WWW",
+   "ARPANET",
+   "LAN",
+   "WAN"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "ARPANET于1969年由美国国防部建立，是互联网的前身。",
+  "tags": [
+   "计算机史",
+   "ARPANET"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0046",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "晶体管是由哪个机构发明的？",
+  "options": [
+   "英特尔",
+   "贝尔实验室",
+   "IBM",
+   "微软"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1947年，贝尔实验室的肖克利、巴丁和布拉顿发明了晶体管，开创了半导体时代。",
+  "tags": [
+   "科技发明",
+   "晶体管"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0047",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "二维码最多可存储大约多少个字符？",
+  "options": [
+   "100",
+   "1000",
+   "7000",
+   "100000"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "QR码最多可存储约7000个数字字符或约4000个字母字符。",
+  "tags": [
+   "科技",
+   "二维码"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0048",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个不是CPU的性能指标？",
+  "options": [
+   "主频",
+   "核心数",
+   "分辨率",
+   "缓存"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "分辨率是显示器的指标，与CPU性能无关。主频、核心数和缓存都是CPU的重要指标。",
+  "tags": [
+   "计算机",
+   "CPU性能"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0049",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个海峡连接了太平洋和印度洋？",
+  "options": [
+   "马六甲海峡",
+   "白令海峡",
+   "直布罗陀海峡",
+   "英吉利海峡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马六甲海峡位于马来半岛和苏门答腊岛之间，是连接太平洋与印度洋的重要航道。",
+  "tags": [
+   "海洋",
+   "海峡"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0050",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种海洋生物能产生生物发光现象？",
+  "options": [
+   "海豚",
+   "蓝鲸",
+   "发光水母",
+   "鲨鱼"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "许多水母体内含有发光蛋白，可通过化学反应产生生物发光，用于防御或捕食。",
+  "tags": [
+   "海洋",
+   "生物发光"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0051",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上最大的珊瑚礁系统是？",
+  "options": [
+   "大堡礁",
+   "红海珊瑚礁",
+   "马尔代夫珊瑚礁",
+   "加勒比珊瑚礁"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "澳大利亚大堡礁全长约2300公里，是世界上最大的珊瑚礁系统，可从太空中看到。",
+  "tags": [
+   "海洋",
+   "珊瑚礁"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0052",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国的中山站位于哪个极地？",
+  "options": [
+   "北极",
+   "南极",
+   "赤道",
+   "青藏高原"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "中山站是中国在南极洲建立的科考站，位于南极圈内。",
+  "tags": [
+   "极地",
+   "科考站"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0053",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "海洋中的食物链基础（初级生产者）主要是？",
+  "options": [
+   "鱼类",
+   "浮游植物",
+   "珊瑚",
+   "鲸类"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "浮游植物通过光合作用产生有机物，是海洋食物链的基础。",
+  "tags": [
+   "海洋",
+   "食物链"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0054",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个不是海啸的常见成因？",
+  "options": [
+   "海底地震",
+   "火山爆发",
+   "海底滑坡",
+   "月球引力"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "海啸通常由海底地震、火山爆发或海底滑坡引起；月球引力主要引起潮汐，不会引发海啸。",
+  "tags": [
+   "海洋",
+   "海啸"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0055",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种疾病是由病毒引起的？",
+  "options": [
+   "肺结核",
+   "流感",
+   "细菌性痢疾",
+   "破伤风"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "流感由流感病毒引起；肺结核、细菌性痢疾和破伤风都由细菌引起。",
+  "tags": [
+   "健康",
+   "病毒"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0056",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种物质是人体的主要能量来源？",
+  "options": [
+   "蛋白质",
+   "脂肪",
+   "碳水化合物",
+   "维生素"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "碳水化合物是人体最主要的能量来源，每克提供约4千卡热量。",
+  "tags": [
+   "健康",
+   "营养"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0057",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "人体的\"血糖调节中枢\"主要位于？",
+  "options": [
+   "大脑皮层",
+   "下丘脑",
+   "小脑",
+   "脊髓"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "下丘脑是内分泌和血糖调节中枢，通过神经-体液调节胰岛素、胰高血糖素分泌来稳定血糖。",
+  "tags": [
+   "生物",
+   "调节"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0058",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个血压值属于正常范围？",
+  "options": [
+   "150/95mmHg",
+   "120/80mmHg",
+   "170/105mmHg",
+   "90/50mmHg"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正常血压一般低于120/80mmHg，120/80属于正常范围。",
+  "tags": [
+   "健康",
+   "血压"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0059",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种行为有助于预防近视？",
+  "options": [
+   "在暗处看书",
+   "每天户外活动2小时",
+   "长时间使用手机",
+   "躺着看书"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "研究表明每天2小时以上的户外活动可以有效预防儿童青少年近视的发生和发展。",
+  "tags": [
+   "健康",
+   "近视"
+  ]
+ },
+ {
+  "id": "q_s4_gold_0060",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个不是温室气体？",
+  "options": [
+   "二氧化碳",
+   "甲烷",
+   "氧气",
+   "水蒸气"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "氧气不是温室气体。二氧化碳、甲烷和水蒸气都是温室气体，能吸收红外辐射。",
+  "tags": [
+   "环保",
+   "温室气体"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0001",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是自然界中的基本力？（多选）",
+  "options": [
+   "万有引力",
+   "电磁力",
+   "摩擦力",
+   "强力",
+   "弱力"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "自然界有四种基本力：万有引力、电磁力、强力和弱力。摩擦力不是基本力。",
+  "tags": [
+   "物理",
+   "基本力"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0002",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些元素属于过渡金属？（多选）",
+  "options": [
+   "铁",
+   "钠",
+   "铜",
+   "钾",
+   "锌"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "铁、铜和锌位于元素周期表的d区，属于过渡金属；钠和钾是碱金属。",
+  "tags": [
+   "化学",
+   "过渡金属"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0003",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是遗传学的基本概念？（多选）",
+  "options": [
+   "基因",
+   "染色体",
+   "光合作用",
+   "等位基因",
+   "碱基对"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "基因、染色体、等位基因和碱基对都是遗传学核心概念；光合作用与遗传无关。",
+  "tags": [
+   "生物",
+   "遗传学"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0004",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于生态系统的组成部分？（多选）",
+  "options": [
+   "生产者",
+   "消费者",
+   "分解者",
+   "无机环境",
+   "商品经济"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "生态系统包括生产者、消费者、分解者和非生物环境；商品经济不属于生态系统。",
+  "tags": [
+   "生物",
+   "生态"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0005",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些现象可以证明地球是球形的？（多选）",
+  "options": [
+   "海船远去时桅杆最后消失",
+   "月食时地球的影子是圆的",
+   "不同纬度看到的星空不同",
+   "太阳东升西落",
+   "北极星的高度角随纬度变化"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "这些都能证明地球是球形；太阳东升西落证明地球自转，不能直接证明球形。",
+  "tags": [
+   "科学",
+   "地球"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0006",
+  "stage": "platinum",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是勾股数？（多选）",
+  "options": [
+   "3,4,5",
+   "5,12,13",
+   "6,8,10",
+   "1,2,3",
+   "8,15,17"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "3²+4²=5², 5²+12²=13², 6²+8²=10², 8²+15²=17²，都是勾股数；1²+2²≠3²。",
+  "tags": [
+   "数学",
+   "勾股数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0007",
+  "stage": "platinum",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些函数是偶函数？（多选）",
+  "options": [
+   "y=x²",
+   "y=x³",
+   "y=|x|",
+   "y=cos(x)",
+   "y=sin(x)"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "f(-x)=f(x)时为偶函数。x²、|x|和cos(x)满足此条件；x³和sin(x)是奇函数。",
+  "tags": [
+   "数学",
+   "函数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0008",
+  "stage": "platinum",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些多面体属于正多面体（柏拉图立体）？（多选）",
+  "options": [
+   "正四面体",
+   "正六面体(立方体)",
+   "正八面体",
+   "正十二面体",
+   "正二十面体"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "正多面体只有5种：正四、六、八、十二、二十面体，统称柏拉图立体。",
+  "tags": [
+   "几何",
+   "正多面体"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0009",
+  "stage": "platinum",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是数学中的著名猜想或定理？（多选）",
+  "options": [
+   "费马大定理",
+   "哥德巴赫猜想",
+   "相对论",
+   "黎曼猜想",
+   "测不准原理"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "费马大定理（已证明）、哥德巴赫猜想和黎曼猜想都是数学著名猜想；相对论和测不准原理属于物理学。",
+  "tags": [
+   "数学",
+   "猜想"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0010",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于摩尔定律描述的内容或相关概念？（多选）",
+  "options": [
+   "集成电路上晶体管数量约每两年翻一番",
+   "处理器性能不断提升",
+   "网络速度每十年提高十倍",
+   "晶体管尺寸不断缩小",
+   "芯片制造成本不断降低"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "摩尔定律指晶体管密度约每18-24个月翻番；网络速度十倍提升不是摩尔定律的内容。",
+  "tags": [
+   "计算机",
+   "摩尔定律"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0011",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是图灵奖得主？（多选）",
+  "options": [
+   "阿兰·图灵",
+   "艾伦·凯",
+   "约翰·麦卡锡",
+   "蒂姆·伯纳斯-李",
+   "比尔·盖茨"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "艾伦·凯、约翰·麦卡锡和蒂姆·伯纳斯-李都获得过图灵奖；图灵本人已故于奖项设立前，比尔·盖茨未获此奖。",
+  "tags": [
+   "计算机史",
+   "图灵奖"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0012",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是开源操作系统？（多选）",
+  "options": [
+   "Windows",
+   "Linux",
+   "Android",
+   "iOS",
+   "FreeBSD"
+  ],
+  "answer": [
+   1,
+   2,
+   4
+  ],
+  "explanation": "Linux、Android和FreeBSD都是开源操作系统；Windows和iOS是闭源的。",
+  "tags": [
+   "计算机",
+   "开源"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0013",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些因素会影响海洋洋流的流向？（多选）",
+  "options": [
+   "地球自转(科里奥利力)",
+   "盛行风",
+   "大陆轮廓",
+   "月球引力",
+   "海水密度差异"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "科里奥利力、风带、大陆轮廓和密度差异都影响洋流；月球引力主要影响潮汐。",
+  "tags": [
+   "海洋",
+   "洋流"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0014",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是南极洲的特有或典型动物？（多选）",
+  "options": [
+   "帝企鹅",
+   "北极熊",
+   "海豹",
+   "磷虾",
+   "驯鹿"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "帝企鹅、海豹和磷虾生活在南极；北极熊和驯鹿生活在北极。",
+  "tags": [
+   "极地",
+   "南极动物"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0015",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是海洋污染的主要来源？（多选）",
+  "options": [
+   "石油泄漏",
+   "塑料垃圾",
+   "工业废水",
+   "核废料",
+   "农业径流"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "石油、塑料、工业废水和农业径流都是主要海洋污染源；核废料海洋排放争议大但量较少。",
+  "tags": [
+   "海洋",
+   "污染"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0016",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是高血压的危险因素？（多选）",
+  "options": [
+   "高盐饮食",
+   "肥胖",
+   "规律运动",
+   "吸烟",
+   "长期精神紧张"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "高盐、肥胖、吸烟和精神紧张都是高血压危险因素；规律运动有助于降低血压。",
+  "tags": [
+   "健康",
+   "高血压"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0017",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于人体必需的微量元素？（多选）",
+  "options": [
+   "铁",
+   "锌",
+   "铅",
+   "碘",
+   "硒"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "铁、锌、碘和硒都是人体必需微量元素；铅是有毒重金属，不是必需元素。",
+  "tags": [
+   "健康",
+   "微量元素"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0018",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是2型糖尿病的危险因素？（多选）",
+  "options": [
+   "肥胖",
+   "缺乏运动",
+   "年龄增长",
+   "高纤维饮食",
+   "家族史"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "肥胖、缺乏运动、年龄和家族史都是2型糖尿病危险因素；高纤维饮食有预防作用。",
+  "tags": [
+   "健康",
+   "糖尿病"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0019",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于生物多样性的三个层次？（多选）",
+  "options": [
+   "基因多样性",
+   "物种多样性",
+   "文化多样性",
+   "生态系统多样性",
+   "语言多样性"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "生物多样性包括基因、物种和生态系统三个层次；文化和语言多样性不属于生物多样性。",
+  "tags": [
+   "生物",
+   "多样性"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0020",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是元素周期表中主族元素的族名？（多选）",
+  "options": [
+   "碱金属",
+   "过渡金属",
+   "卤素",
+   "稀有气体",
+   "碱土金属"
+  ],
+  "answer": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "explanation": "碱金属、卤素、稀有气体和碱土金属都是主族元素族名；过渡金属属于副族。",
+  "tags": [
+   "化学",
+   "元素周期表"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0021",
+  "stage": "platinum",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是统计学中的集中趋势度量？（多选）",
+  "options": [
+   "平均数",
+   "方差",
+   "中位数",
+   "众数",
+   "极差"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "平均数、中位数和众数是集中趋势度量；方差和极差是离散程度度量。",
+  "tags": [
+   "统计",
+   "集中趋势"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0022",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种粒子的发现证实了希格斯机制？",
+  "options": [
+   "电子",
+   "希格斯玻色子",
+   "中微子",
+   "介子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2012年CERN发现希格斯玻色子，证实了赋予粒子质量的希格斯机制。",
+  "tags": [
+   "物理",
+   "粒子物理"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0023",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个常数描述了宇宙膨胀的速率？",
+  "options": [
+   "哈勃常数",
+   "普朗克常数",
+   "玻尔兹曼常数",
+   "万有引力常数"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "哈勃常数H₀描述了宇宙膨胀速率，单位为km/s/Mpc。",
+  "tags": [
+   "天文",
+   "宇宙学"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0024",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在元素周期表中，同一周期的元素具有相同的？",
+  "options": [
+   "核外电子层数",
+   "最外层电子数",
+   "化学性质",
+   "原子序数"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "同一周期元素的核外电子层数相同，从左到右最外层电子数递增。",
+  "tags": [
+   "化学",
+   "元素周期表"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0025",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个过程是放热反应？",
+  "options": [
+   "冰融化",
+   "水蒸发",
+   "天然气燃烧",
+   "干冰升华"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "天然气燃烧放出大量热量，是放热反应；冰融化、蒸发和升华都是吸热过程。",
+  "tags": [
+   "化学",
+   "放热反应"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0026",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "地球磁场的主要成因被认为是？",
+  "options": [
+   "地球自转",
+   "地核中的电流",
+   "太阳风",
+   "大气层电离"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "地球磁场主要来源于地核中外核液态铁镍的对流运动产生的电流（发电机理论）。",
+  "tags": [
+   "地球科学",
+   "地磁场"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0027",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是熵增定律的表述？",
+  "options": [
+   "孤立系统的熵不会减少",
+   "热量不能自发地从低温传到高温",
+   "自然界过程总朝熵增方向进行",
+   "能量可以被创造"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "能量不能被创造也不能被消灭，只能转化。这是热力学第一定律而非熵增定律。",
+  "tags": [
+   "物理",
+   "热力学"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0028",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种生物的代谢方式属于化能合成？",
+  "options": [
+   "绿色植物",
+   "蓝细菌",
+   "硫细菌",
+   "大肠杆菌"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "硫细菌利用氧化硫化氢释放的能量合成有机物，属于化能合成作用。",
+  "tags": [
+   "生物",
+   "代谢"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0029",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是基因工程中常用的工具酶？",
+  "options": [
+   "限制性内切酶",
+   "DNA连接酶",
+   "DNA聚合酶",
+   "淀粉酶"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "淀粉酶是消化酶，用于分解淀粉；限制性内切酶、DNA连接酶和DNA聚合酶是基因工程工具酶。",
+  "tags": [
+   "生物",
+   "基因工程"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0030",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种现象支持了光的波动说？",
+  "options": [
+   "光电效应",
+   "黑体辐射",
+   "杨氏双缝干涉",
+   "康普顿散射"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "杨氏双缝实验显示了光的干涉现象，是光的波动性的有力证据。",
+  "tags": [
+   "物理",
+   "光学"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0031",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是太阳活动现象？",
+  "options": [
+   "太阳黑子",
+   "太阳耀斑",
+   "太阳风",
+   "月食"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "月食是地球遮挡太阳光对月球的照射，与太阳活动无关。",
+  "tags": [
+   "天文",
+   "太阳活动"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0032",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "定积分∫₀¹ x² dx 的值是多少？",
+  "options": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "2/3"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "∫₀¹ x² dx = [x³/3]₀¹ = 1/3。",
+  "tags": [
+   "数学",
+   "微积分"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0033",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "矩阵[[1,2],[3,4]]的行列式值是？",
+  "options": [
+   "-2",
+   "2",
+   "-1",
+   "1"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "行列式=1×4-2×3=4-6=-2。",
+  "tags": [
+   "数学",
+   "线性代数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0034",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "若f(x)=x³-3x+1，则f'(x)等于？",
+  "options": [
+   "3x²-3",
+   "x²-3",
+   "3x²-3x",
+   "x³-3"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "f'(x)=3x²-3，对x³求导得3x²，对-3x求导得-3，常数求导为0。",
+  "tags": [
+   "数学",
+   "导数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0035",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "欧拉公式e^(iπ)+1=0中包含了几个基本数学常数？",
+  "options": [
+   "3个",
+   "4个",
+   "5个",
+   "6个"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "欧拉公式包含5个基本常数：e、i、π、1和0。",
+  "tags": [
+   "数学",
+   "欧拉公式"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0036",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在概率论中，贝叶斯定理描述的是？",
+  "options": [
+   "独立事件概率",
+   "条件概率的修正",
+   "大数定律",
+   "正态分布"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "贝叶斯定理描述了在获得新证据后如何修正先验概率，得到后验概率。",
+  "tags": [
+   "概率",
+   "贝叶斯"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0037",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是费马小定理的正确表述（p为质数）？",
+  "options": [
+   "a^p≡a(mod p)",
+   "a^p≡1(mod p)",
+   "a^(p-1)≡p(mod a)",
+   "a²≡a(mod p)"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "费马小定理：若p为质数，a为整数，则a^p≡a(mod p)。",
+  "tags": [
+   "数学",
+   "数论"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0038",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "一个正十二面体有多少个顶点？",
+  "options": [
+   "12",
+   "16",
+   "20",
+   "24"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正十二面体有12个面、30条棱和20个顶点。",
+  "tags": [
+   "几何",
+   "正多面体"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0039",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个级数收敛？",
+  "options": [
+   "调和级数Σ(1/n)",
+   "Σ(1/n²)",
+   "常数级数Σ1",
+   "Σn"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Σ(1/n²)收敛于π²/6（巴塞尔问题）；调和级数和Σn都发散。",
+  "tags": [
+   "数学",
+   "级数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0040",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在组合数学中，C(n,k)的计算公式是？",
+  "options": [
+   "n!/k!",
+   "n!/(k!(n-k)!)",
+   "n!/(n-k)!",
+   "k!/n!"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "组合数C(n,k)=n!/(k!(n-k)!)，表示从n个中选k个的方案数。",
+  "tags": [
+   "数学",
+   "组合"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0041",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是标准差的计算公式（x̄为平均值）？",
+  "options": [
+   "Σ(x-x̄)/n",
+   "√(Σ(x-x̄)²/n)",
+   "Σ|x-x̄|/n",
+   "Σ(x-x̄)²"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "标准差=√(Σ(x-x̄)²/n)，是方差的平方根。",
+  "tags": [
+   "统计",
+   "标准差"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0042",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在图论中，一个完全图Kₙ有n个顶点，则边数为？",
+  "options": [
+   "n",
+   "n(n-1)/2",
+   "n²",
+   "n!"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "完全图Kₙ中每两个顶点之间有一条边，共n(n-1)/2条边。",
+  "tags": [
+   "数学",
+   "图论"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0043",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是斐波那契数列的第10项？（F₁=1, F₂=1）",
+  "options": [
+   "34",
+   "55",
+   "89",
+   "144"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "斐波那契数列：1,1,2,3,5,8,13,21,34,55，第10项为55。",
+  "tags": [
+   "数学",
+   "斐波那契"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0044",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "复数(2+3i)(1-i)等于？",
+  "options": [
+   "5+i",
+   "5-i",
+   "-1+5i",
+   "-1-i"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "(2+3i)(1-i)=2-2i+3i-3i²=2+i+3=5+i。",
+  "tags": [
+   "数学",
+   "复数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0045",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是自然对数的底e的近似值？",
+  "options": [
+   "2.718",
+   "3.141",
+   "1.618",
+   "1.414"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "e≈2.71828，是自然对数的底，在微积分和概率论中广泛出现。",
+  "tags": [
+   "数学",
+   "自然常数"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0046",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在集合论中，|A∪B|等于？（容斥原理）",
+  "options": [
+   "|A|+|B|",
+   "|A|+|B|-|A∩B|",
+   "|A|×|B|",
+   "|A|-|B|"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "容斥原理：|A∪B|=|A|+|B|-|A∩B|，避免重复计算交集部分。",
+  "tags": [
+   "数学",
+   "集合论"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0047",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "一个骰子掷两次，两次之和为7的概率是？",
+  "options": [
+   "1/6",
+   "1/5",
+   "1/7",
+   "1/4"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "两次之和为7有6种组合(1,6)(2,5)(3,4)(4,3)(5,2)(6,1)，总36种，概率=6/36=1/6。",
+  "tags": [
+   "概率",
+   "骰子"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0048",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "方程x²-5x+6=0的两个根是？",
+  "options": [
+   "1和6",
+   "2和3",
+   "-2和-3",
+   "1和5"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "因式分解：(x-2)(x-3)=0，x=2或x=3。",
+  "tags": [
+   "数学",
+   "方程"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0049",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "极限lim(x→0) sin(x)/x等于？",
+  "options": [
+   "0",
+   "1",
+   "∞",
+   "不存在"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "这是一个经典极限，lim(x→0) sin(x)/x=1，可通过洛必达法则或夹逼定理证明。",
+  "tags": [
+   "数学",
+   "极限"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0050",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是三角形的内心？",
+  "options": [
+   "三条中线的交点",
+   "三条角平分线的交点",
+   "三条高的交点",
+   "三条垂直平分线的交点"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "内心是三条角平分线的交点，也是内切圆的圆心。",
+  "tags": [
+   "几何",
+   "三角形"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0051",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是第一个商用微处理器？",
+  "options": [
+   "Intel 4004",
+   "Intel 8086",
+   "Motorola 68000",
+   "AMD K5"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Intel 4004于1971年发布，是第一款商用微处理器，主频740kHz，4位架构。",
+  "tags": [
+   "计算机史",
+   "微处理器"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0052",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个协议工作在OSI模型的传输层？",
+  "options": [
+   "HTTP",
+   "TCP",
+   "IP",
+   "以太网"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "TCP工作在传输层，IP在网络层，HTTP在应用层，以太网在数据链路层。",
+  "tags": [
+   "计算机",
+   "网络协议"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0053",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "SQL语言中，下列哪个语句用于查询数据？",
+  "options": [
+   "INSERT",
+   "SELECT",
+   "UPDATE",
+   "DELETE"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "SELECT语句用于查询数据，INSERT用于插入，UPDATE用于更新，DELETE用于删除。",
+  "tags": [
+   "计算机",
+   "SQL"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0054",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个数据结构遵循后进先出(LIFO)原则？",
+  "options": [
+   "队列",
+   "栈",
+   "链表",
+   "树"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "栈遵循后进先出(LIFO)原则，最后入栈的元素最先出栈。",
+  "tags": [
+   "计算机",
+   "数据结构"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0055",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个算法的平均时间复杂度为O(n log n)？",
+  "options": [
+   "冒泡排序",
+   "快速排序",
+   "选择排序",
+   "线性查找"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "快速排序的平均时间复杂度为O(n log n)；冒泡排序和选择排序为O(n²)，线性查找为O(n)。",
+  "tags": [
+   "计算机",
+   "算法"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0056",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是JavaScript中声明变量的关键字？",
+  "options": [
+   "var",
+   "int",
+   "dim",
+   "string"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "JavaScript中var是变量声明关键字（ES6还增加了let和const），int和dim不是JS关键字。",
+  "tags": [
+   "计算机",
+   "编程"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0057",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是云计算的三大服务模型之一？",
+  "options": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "DaaS"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "云计算三大服务模型是IaaS(基础设施即服务)、PaaS(平台即服务)和SaaS(软件即服务)。",
+  "tags": [
+   "计算机",
+   "云计算"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0058",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个加密算法是对称加密？",
+  "options": [
+   "RSA",
+   "AES",
+   "ECC",
+   "DSA"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "AES是对称加密算法，加密和解密使用同一密钥；RSA、ECC和DSA是非对称加密。",
+  "tags": [
+   "计算机",
+   "加密"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0059",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是AI的三大学派之一？",
+  "options": [
+   "符号主义",
+   "连接主义",
+   "行为主义",
+   "经验主义"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "AI三大学派是符号主义、连接主义和行为主义；经验主义不是AI学派分类。",
+  "tags": [
+   "计算机",
+   "人工智能"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0060",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是HTTP的默认端口号？",
+  "options": [
+   "21",
+   "22",
+   "80",
+   "443"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "HTTP默认端口80，HTTPS默认端口443，FTP默认端口21，SSH默认端口22。",
+  "tags": [
+   "计算机",
+   "网络"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0061",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是关系型数据库？",
+  "options": [
+   "MongoDB",
+   "MySQL",
+   "Redis",
+   "Elasticsearch"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "MySQL是关系型数据库；MongoDB是文档型NoSQL，Redis是键值型NoSQL，Elasticsearch是搜索引擎。",
+  "tags": [
+   "计算机",
+   "数据库"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0062",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是Git中撤销暂存的操作？",
+  "options": [
+   "git push",
+   "git reset",
+   "git clone",
+   "git pull"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "git reset可以将暂存区的文件撤销到工作区，git push/pull用于远程操作，git clone用于克隆仓库。",
+  "tags": [
+   "计算机",
+   "Git"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0063",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个海域以渔业资源丰富著称？",
+  "options": [
+   "黑海",
+   "波罗的海",
+   "秘鲁海域",
+   "地中海"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "秘鲁沿岸受秘鲁寒流上升流影响，营养物质丰富，是世界著名渔场。",
+  "tags": [
+   "海洋",
+   "渔业"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0064",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种海洋生物属于软体动物？",
+  "options": [
+   "海星",
+   "章鱼",
+   "海胆",
+   "海参"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "章鱼属于软体动物门头足纲；海星是棘皮动物，海胆和海参也是棘皮动物。",
+  "tags": [
+   "海洋",
+   "软体动物"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0065",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "海洋中的温跃层是指？",
+  "options": [
+   "海水温度急剧变化的区域",
+   "海水盐度变化的区域",
+   "海水压力变化的区域",
+   "海水密度变化的区域"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "温跃层是海洋中水温随深度急剧下降的薄层，通常位于数百米深处。",
+  "tags": [
+   "海洋",
+   "温跃层"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0066",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个极地探险家首次到达南极点？",
+  "options": [
+   "罗伯特·斯科特",
+   "罗尔德·阿蒙森",
+   "欧内斯特·沙克尔顿",
+   "詹姆斯·库克"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1911年12月14日，挪威探险家罗尔德·阿蒙森率先到达南极点，比斯科特早一个月。",
+  "tags": [
+   "极地",
+   "探险史"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0067",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是中国南极科考站中海拔最高的？",
+  "options": [
+   "长城站",
+   "中山站",
+   "昆仑站",
+   "泰山站"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "昆仑站位于南极冰盖最高点附近，海拔约4087米，是中国南极科考站中海拔最高的。",
+  "tags": [
+   "极地",
+   "科考站"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0068",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是A型血的人的红细胞表面抗原？",
+  "options": [
+   "A抗原",
+   "B抗原",
+   "A和B抗原",
+   "无抗原"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A型血红细胞表面有A抗原，血浆中有抗B抗体；B型有B抗原，AB型有A和B抗原，O型无抗原。",
+  "tags": [
+   "健康",
+   "血型"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0069",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个器官负责解毒功能？",
+  "options": [
+   "心脏",
+   "肝脏",
+   "肾脏",
+   "脾脏"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "肝脏是人体主要的解毒器官，能将有毒物质转化为无毒或低毒物质排出体外。",
+  "tags": [
+   "健康",
+   "肝脏"
+  ]
+ },
+ {
+  "id": "q_s4_platinum_0070",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是BMI（体质指数）的正常范围？",
+  "options": [
+   "10-15",
+   "18.5-24",
+   "25-30",
+   "30-35"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "BMI=体重(kg)/身高(m)²，正常范围18.5-24，低于18.5偏瘦，24-28超重，28以上肥胖。",
+  "tags": [
+   "健康",
+   "BMI"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0001",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是量子力学的基本原理？（多选）",
+  "options": [
+   "测不准原理",
+   "波粒二象性",
+   "能量量子化",
+   "相对性原理",
+   "波函数坍缩"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "测不准原理、波粒二象性、能量量子化和波函数坍缩都是量子力学基本原理；相对性原理属于相对论。",
+  "tags": [
+   "物理",
+   "量子力学"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0002",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是标准模型中的基本粒子？（多选）",
+  "options": [
+   "夸克",
+   "电子",
+   "光子",
+   "中微子",
+   "介子"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "夸克、电子、光子和中微子都是标准模型的基本粒子；介子由夸克组成，不是基本粒子。",
+  "tags": [
+   "物理",
+   "粒子物理"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0003",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是DNA和RNA共有的碱基？（多选）",
+  "options": [
+   "腺嘌呤(A)",
+   "尿嘧啶(U)",
+   "鸟嘌呤(G)",
+   "胞嘧啶(C)",
+   "胸腺嘧啶(T)"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "DNA和RNA都有A、G、C；DNA特有T，RNA特有U。",
+  "tags": [
+   "生物",
+   "核酸"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0004",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是地球历史上的大灭绝事件？（多选）",
+  "options": [
+   "二叠纪末期灭绝",
+   "白垩纪末期灭绝",
+   "奥陶纪末期灭绝",
+   "侏罗纪末期灭绝",
+   "泥盆纪末期灭绝"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "五大灭绝事件分别发生在奥陶纪、泥盆纪、二叠纪、三叠纪和白垩纪末期；侏罗纪末期无大规模灭绝。",
+  "tags": [
+   "生物",
+   "大灭绝"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0005",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是恒星演化的可能终态？（多选）",
+  "options": [
+   "白矮星",
+   "中子星",
+   "黑洞",
+   "行星",
+   "红巨星"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "恒星演化终态为白矮星、中子星或黑洞，取决于初始质量；红巨星是演化中间阶段，行星不是恒星终态。",
+  "tags": [
+   "天文",
+   "恒星演化"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0006",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是数学中的著名未解猜想？（多选）",
+  "options": [
+   "黎曼猜想",
+   "P=NP问题",
+   "哥德巴赫猜想",
+   "费马大定理",
+   "四色定理"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "黎曼猜想、P=NP和哥德巴赫猜想尚未完全解决；费马大定理（1995年证明）和四色定理（1976年证明）已解决。",
+  "tags": [
+   "数学",
+   "未解猜想"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0007",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于无穷大基数？（多选）",
+  "options": [
+   "ℵ₀(可数无穷)",
+   "ℵ₁",
+   "2^ℵ₀(连续统)",
+   "有限数",
+   "ℶ₀"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "ℵ₀、ℵ₁、2^ℵ₀和ℶ₀都是无穷大基数；有限数不属于无穷大序列。",
+  "tags": [
+   "数学",
+   "集合论"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0008",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是非欧几里得几何？（多选）",
+  "options": [
+   "双曲几何",
+   "球面几何",
+   "欧氏平面几何",
+   "射影几何",
+   "黎曼几何"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "双曲几何、球面几何和黎曼几何都是非欧几何；欧氏平面几何是欧几里得几何。",
+  "tags": [
+   "几何",
+   "非欧几何"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0009",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是连续型概率分布？（多选）",
+  "options": [
+   "正态分布",
+   "二项分布",
+   "均匀分布(连续)",
+   "泊松分布",
+   "指数分布"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "正态分布、连续均匀分布和指数分布是连续型；二项分布和泊松分布是离散型。",
+  "tags": [
+   "概率",
+   "分布"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0010",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是NP完全问题？（多选）",
+  "options": [
+   "旅行商问题(TSP)",
+   "排序问题",
+   "3-SAT问题",
+   "图着色问题",
+   "线性规划"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "TSP、3-SAT和图着色都是NP完全问题；排序问题可在O(n log n)内解决，线性规划也有多项式算法。",
+  "tags": [
+   "数学",
+   "计算复杂度"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0011",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是分布式系统CAP定理中的三个特性？（多选）",
+  "options": [
+   "一致性(Consistency)",
+   "可用性(Availability)",
+   "性能(Performance)",
+   "分区容错性(Partition Tolerance)",
+   "安全性(Security)"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "CAP定理指分布式系统最多同时满足一致性、可用性和分区容错性中的两个。",
+  "tags": [
+   "计算机",
+   "分布式系统"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0012",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是机器学习的主要类型？（多选）",
+  "options": [
+   "监督学习",
+   "无监督学习",
+   "强化学习",
+   "量子学习",
+   "半监督学习"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "监督学习、无监督学习、半监督学习和强化学习是ML主要类型；量子学习不是主流ML分类。",
+  "tags": [
+   "计算机",
+   "机器学习"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0013",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是区块链技术的核心特征？（多选）",
+  "options": [
+   "去中心化",
+   "不可篡改",
+   "透明性",
+   "中心化管理",
+   "智能合约"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "去中心化、不可篡改、透明性和智能合约是区块链核心特征；中心化管理与区块链理念相反。",
+  "tags": [
+   "计算机",
+   "区块链"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0014",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是编译器的组成部分？（多选）",
+  "options": [
+   "词法分析器",
+   "语法分析器",
+   "语义分析器",
+   "代码优化器",
+   "操作系统内核"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "编译器包括词法分析、语法分析、语义分析和代码优化等阶段；操作系统内核不是编译器组成部分。",
+  "tags": [
+   "计算机",
+   "编译原理"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0015",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是面向对象编程的基本特性？（多选）",
+  "options": [
+   "封装",
+   "继承",
+   "多态",
+   "并行",
+   "抽象"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "封装、继承、多态和抽象是OOP四大基本特性；并行不是OOP特有特性。",
+  "tags": [
+   "计算机",
+   "面向对象"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0016",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是深海热液喷口生态系统中的生物？（多选）",
+  "options": [
+   "管蠕虫",
+   "深海虾",
+   "热液细菌",
+   "珊瑚",
+   "盲鳗"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "管蠕虫、深海虾和化能合成细菌是热液喷口生态系统的典型生物；珊瑚和盲鳗不是热液口特有生物。",
+  "tags": [
+   "海洋",
+   "深海生态"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0017",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是南极条约体系的主要内容？（多选）",
+  "options": [
+   "南极仅用于和平目的",
+   "禁止军事活动",
+   "南极领土主权冻结",
+   "允许商业采矿",
+   "促进科学合作"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "南极条约规定和平利用、禁止军事活动、冻结领土主权和促进科学合作；商业采矿在2048年前被禁止。",
+  "tags": [
+   "极地",
+   "南极条约"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0018",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是海洋对全球气候的调节作用？（多选）",
+  "options": [
+   "吸收二氧化碳",
+   "调节全球温度",
+   "影响降水分布",
+   "产生地磁场",
+   "储存热量"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "海洋通过吸收CO₂、热储存、温度调节和影响降水来调节气候；地磁场与海洋无关。",
+  "tags": [
+   "海洋",
+   "气候"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0019",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是致癌因素？（多选）",
+  "options": [
+   "电离辐射",
+   "紫外线",
+   "某些化学物质(如黄曲霉素)",
+   "HPV病毒感染",
+   "适量运动"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "电离辐射、紫外线、化学致癌物和HPV感染都是致癌因素；适量运动有助于防癌。",
+  "tags": [
+   "健康",
+   "致癌因素"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0020",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是自身免疫性疾病？（多选）",
+  "options": [
+   "类风湿性关节炎",
+   "1型糖尿病",
+   "系统性红斑狼疮",
+   "普通感冒",
+   "多发性硬化症"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "类风湿关节炎、1型糖尿病、红斑狼疮和多发性硬化都是自身免疫病；感冒是病毒感染。",
+  "tags": [
+   "健康",
+   "免疫"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0021",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于脑神经？（多选）",
+  "options": [
+   "嗅神经",
+   "视神经",
+   "坐骨神经",
+   "三叉神经",
+   "迷走神经"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "嗅神经、视神经、三叉神经和迷走神经都是12对脑神经之一；坐骨神经是脊神经。",
+  "tags": [
+   "健康",
+   "神经"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0022",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是大陆漂移假说的证据？（多选）",
+  "options": [
+   "南美和非洲海岸线吻合",
+   "各大陆发现相同古生物化石",
+   "古地磁数据",
+   "不同大陆的地层吻合",
+   "月球环形山分布"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "海岸线吻合、化石分布、古地磁和地层吻合都是大陆漂移的证据；月球环形山与大陆漂移无关。",
+  "tags": [
+   "地球科学",
+   "大陆漂移"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0023",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是蛋白质的结构层次？（多选）",
+  "options": [
+   "一级结构(氨基酸序列)",
+   "二级结构(α螺旋/β折叠)",
+   "三级结构(空间折叠)",
+   "四级结构(亚基聚合)",
+   "五级结构(细胞定位)"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "蛋白质有四个结构层次：一、二、三、四级结构；不存在五级结构。",
+  "tags": [
+   "生物",
+   "蛋白质"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0024",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是拓扑学中的概念？（多选）",
+  "options": [
+   "同胚",
+   "欧拉示性数",
+   "莫比乌斯带",
+   "克莱因瓶",
+   "斐波那契数列"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "同胚、欧拉示性数、莫比乌斯带和克莱因瓶都是拓扑学概念；斐波那契数列是数论概念。",
+  "tags": [
+   "数学",
+   "拓扑学"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0025",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是量子计算中的基本概念？（多选）",
+  "options": [
+   "量子比特",
+   "叠加态",
+   "量子纠缠",
+   "量子门",
+   "冯·诺依曼瓶颈"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "量子比特、叠加态、量子纠缠和量子门是量子计算核心概念；冯·诺依曼瓶颈是经典计算概念。",
+  "tags": [
+   "计算机",
+   "量子计算"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0026",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "薛定谔方程描述的是？",
+  "options": [
+   "粒子的轨道运动",
+   "量子态随时间的演化",
+   "黑洞蒸发",
+   "宇宙膨胀"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "薛定谔方程是量子力学基本方程，描述粒子波函数随时间的演化规律。",
+  "tags": [
+   "物理",
+   "量子力学"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0027",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是宇宙大爆炸理论的主要证据？",
+  "options": [
+   "宇宙微波背景辐射",
+   "行星轨道",
+   "地球磁场",
+   "月球潮汐"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "宇宙微波背景辐射(CMB)是大爆炸的余晖，于1965年被发现，是支持大爆炸理论的关键证据。",
+  "tags": [
+   "天文",
+   "宇宙学"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0028",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个概念描述了引力使光线弯曲的现象？",
+  "options": [
+   "光电效应",
+   "引力透镜",
+   "波粒二象性",
+   "隧道效应"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "引力透镜效应是大质量天体的引力使背景光线弯曲，形成类似透镜的成像效果。",
+  "tags": [
+   "天文",
+   "广义相对论"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0029",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "ATP是细胞中的什么物质？",
+  "options": [
+   "遗传物质",
+   "能量货币",
+   "结构蛋白",
+   "信号分子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "ATP（三磷酸腺苷）是细胞中的主要能量载体，被称为细胞的能量货币。",
+  "tags": [
+   "生物",
+   "ATP"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0030",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个不是板块构造理论中的板块边界类型？",
+  "options": [
+   "发散型边界",
+   "汇聚型边界",
+   "转换型边界",
+   "固定型边界"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "板块边界有三种：发散（分离）、汇聚（碰撞）和转换（滑动）型，不存在固定型边界。",
+  "tags": [
+   "地球科学",
+   "板块构造"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0031",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个反应是核聚变？",
+  "options": [
+   "铀-235裂变",
+   "氢的同位素聚合",
+   "碳燃烧",
+   "铁氧化"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "核聚变是轻核聚合为重核并释放能量的反应，如氢同位素氘和氚聚变为氦。",
+  "tags": [
+   "物理",
+   "核聚变"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0032",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是暗物质的推测特性？",
+  "options": [
+   "不与电磁波相互作用",
+   "发光",
+   "带电荷",
+   "参与强相互作用"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "暗物质不与电磁波（光）相互作用，因此不可见，但通过引力效应可推测其存在。",
+  "tags": [
+   "天文",
+   "暗物质"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0033",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个酶参与DNA复制时解开双链？",
+  "options": [
+   "DNA聚合酶",
+   "解旋酶",
+   "限制酶",
+   "逆转录酶"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "解旋酶(Helicase)在DNA复制时解开双螺旋，使两条链成为复制模板。",
+  "tags": [
+   "生物",
+   "DNA复制"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0034",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是光合作用光反应的产物？",
+  "options": [
+   "葡萄糖",
+   "ATP和NADPH",
+   "二氧化碳",
+   "水"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "光反应产生ATP和NADPH，为暗反应（卡尔文循环）合成葡萄糖提供能量和还原力。",
+  "tags": [
+   "生物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0035",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "热力学第二定律在信息论中的对应概念是？",
+  "options": [
+   "香农熵",
+   "牛顿定律",
+   "测不准原理",
+   "泡利不相容"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "香农熵是信息论中度量不确定性的概念，与热力学熵有数学形式上的相似性。",
+  "tags": [
+   "信息论",
+   "熵"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0036",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "黎曼ζ函数ζ(2)=Σ(1/n²)等于？",
+  "options": [
+   "π/4",
+   "π²/6",
+   "π²/12",
+   "1"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴塞尔问题：ζ(2)=1+1/4+1/9+…=π²/6，由欧拉于1735年证明。",
+  "tags": [
+   "数学",
+   "黎曼ζ函数"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0037",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "哥德尔不完备定理的核心结论是？",
+  "options": [
+   "任何公理系统都完备",
+   "存在无法证明的真命题",
+   "数学可以完全形式化",
+   "所有命题都可判定"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "哥德尔不完备定理指出，任何足够强的形式系统中都存在既不能证明也不能否证的命题。",
+  "tags": [
+   "数学",
+   "数理逻辑"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0038",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "在群论中，一个群必须满足的公理不包括？",
+  "options": [
+   "封闭性",
+   "结合律",
+   "交换律",
+   "有单位元"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "群需要满足封闭性、结合律、有单位元和逆元；交换律不是群的必要条件（非阿贝尔群不满足交换律）。",
+  "tags": [
+   "数学",
+   "抽象代数"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0039",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个积分的结果发散？",
+  "options": [
+   "∫₁^∞ (1/x²)dx",
+   "∫₁^∞ (1/x)dx",
+   "∫₀^∞ e^(-x)dx",
+   "∫₀¹ 1/√x dx"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "∫₁^∞ (1/x)dx = ln(x)|₁^∞ → ∞，发散；其他三个积分都收敛。",
+  "tags": [
+   "数学",
+   "反常积分"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0040",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "四色定理说明：任何平面地图最少用几种颜色可使相邻区域不同色？",
+  "options": [
+   "3种",
+   "4种",
+   "5种",
+   "6种"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "四色定理于1976年由Appel和Haken用计算机辅助证明，平面图着色最多需4色。",
+  "tags": [
+   "数学",
+   "图论"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0041",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "傅里叶变换的物理意义是？",
+  "options": [
+   "将信号从时域转换到频域",
+   "将信号放大",
+   "将信号编码",
+   "将信号压缩"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "傅里叶变换将时域信号分解为不同频率的正弦波分量，实现时域到频域的转换。",
+  "tags": [
+   "数学",
+   "傅里叶分析"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0042",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "费马大定理断言x^n+y^n=z^n在n大于几时无正整数解？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "费马大定理：当n>2时，x^n+y^n=z^n没有正整数解。n=2时即勾股定理，有解。",
+  "tags": [
+   "数学",
+   "费马大定理"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0043",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "欧拉示性数公式V-E+F对于凸多面体的值是？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "欧拉公式：V-E+F=2，其中V是顶点数，E是棱数，F是面数，适用于所有凸多面体。",
+  "tags": [
+   "数学",
+   "欧拉公式"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0044",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "贝叶斯推断中的先验概率是指？",
+  "options": [
+   "在观测数据之前对参数的估计",
+   "观测后的修正概率",
+   "数据的似然函数",
+   "边缘概率"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "先验概率是在观测数据之前对参数的主观或经验估计，通过贝叶斯定理结合数据得到后验概率。",
+  "tags": [
+   "概率",
+   "贝叶斯"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0045",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "计算机科学中停机问题的结论是？",
+  "options": [
+   "所有程序都能判断是否停机",
+   "存在无法判断是否停机的程序",
+   "所有程序都会停机",
+   "不存在无限循环程序"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "图灵证明了停机问题不可判定：不存在通用算法能判断任意程序在给定输入下是否终止。",
+  "tags": [
+   "计算机",
+   "可计算性"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0046",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "冯·诺依曼瓶颈的根本原因是？",
+  "options": [
+   "CPU速度太慢",
+   "CPU和存储器之间的数据传输瓶颈",
+   "内存容量不足",
+   "总线带宽不够"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "冯·诺依曼瓶颈指CPU与存储器分离架构中，数据传输速度远低于CPU运算速度，造成性能浪费。",
+  "tags": [
+   "计算机",
+   "体系结构"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0047",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "Shor算法的应用场景是？",
+  "options": [
+   "排序数组",
+   "分解大整数(破解RSA)",
+   "图像压缩",
+   "数据库查询"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Shor算法是量子算法，能在多项式时间内分解大整数，对RSA加密构成理论威胁。",
+  "tags": [
+   "计算机",
+   "量子算法"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0048",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个设计模式属于创建型模式？",
+  "options": [
+   "观察者模式",
+   "工厂方法模式",
+   "适配器模式",
+   "策略模式"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "工厂方法是创建型模式；观察者和策略是行为型模式，适配器是结构型模式。",
+  "tags": [
+   "计算机",
+   "设计模式"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0049",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "TCP三次握手中第二次握手发送的标志位是？",
+  "options": [
+   "SYN",
+   "SYN+ACK",
+   "ACK",
+   "FIN"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "TCP三次握手：客户端发SYN，服务器回SYN+ACK，客户端再发ACK，连接建立。",
+  "tags": [
+   "计算机",
+   "网络协议"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0050",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "Big-O表示法中时间复杂度最低（最优）的是？",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n²)",
+   "O(2^n)"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "O(1)是常数时间，不随输入规模增大而增加，是最低复杂度。",
+  "tags": [
+   "计算机",
+   "算法复杂度"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0051",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "温盐环流（大洋传送带）的驱动力是？",
+  "options": [
+   "风力",
+   "海水温度和盐度差异",
+   "月球引力",
+   "地球自转"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "温盐环流由海水温度和盐度差异驱动密度变化而形成全球循环。",
+  "tags": [
+   "海洋",
+   "温盐环流"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0052",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "海洋酸化的主要原因是？",
+  "options": [
+   "海洋吸收过量二氧化碳",
+   "海洋排放硫化物",
+   "海底火山活动",
+   "海洋生物代谢"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "海洋吸收大气中过量CO₂后形成碳酸，导致海水pH值下降，即海洋酸化。",
+  "tags": [
+   "海洋",
+   "酸化"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0053",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "连接亚欧的最短北极航线是？",
+  "options": [
+   "苏伊士航线",
+   "东北航道(北方海航道)",
+   "好望角航线",
+   "巴拿马航线"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "东北航道沿俄罗斯北部海岸航行，是连接亚洲和欧洲的最短海运航线。",
+  "tags": [
+   "极地",
+   "北极航道"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0054",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "深海热液喷口俗称？",
+  "options": [
+   "黑烟囱",
+   "蓝洞",
+   "海底峡谷",
+   "海山"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "深海热液喷口喷出含硫化物的黑色热液，形似烟囱，被称为黑烟囱。",
+  "tags": [
+   "海洋",
+   "深海热液"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0055",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "CRISPR-Cas9技术主要用于？",
+  "options": [
+   "基因编辑",
+   "蛋白质纯化",
+   "细胞培养",
+   "药物合成"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "CRISPR-Cas9是一种精准的基因编辑工具，可以定点修改DNA序列，2020年获诺贝尔化学奖。",
+  "tags": [
+   "健康",
+   "基因编辑"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0056",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "mRNA疫苗的作用原理是？",
+  "options": [
+   "将灭活病毒注入体内",
+   "将mRNA导入细胞合成抗原蛋白",
+   "注射抗体",
+   "注射减毒病毒"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "mRNA疫苗将编码抗原的mRNA导入人体细胞，细胞翻译产生抗原蛋白，激发免疫反应。",
+  "tags": [
+   "健康",
+   "疫苗"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0057",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "阿尔茨海默病的标志性病理特征是？",
+  "options": [
+   "淀粉样蛋白斑块",
+   "红细胞减少",
+   "肝纤维化",
+   "肾结石"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "阿尔茨海默病患者脑内出现β淀粉样蛋白斑块沉积和Tau蛋白缠结，是标志性病理特征。",
+  "tags": [
+   "健康",
+   "神经退行性疾病"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0058",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "端粒酶的主要功能是？",
+  "options": [
+   "修复DNA损伤",
+   "延长端粒维持染色体稳定",
+   "合成RNA",
+   "分解蛋白质"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "端粒酶能延长染色体末端的端粒序列，延缓细胞衰老，在干细胞和癌细胞中活性较高。",
+  "tags": [
+   "健康",
+   "分子生物学"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0059",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "海森堡测不准原理的表述是？",
+  "options": [
+   "位置和动量不能同时精确测量",
+   "能量和质量等价",
+   "时间和空间相关",
+   "电荷守恒"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "海森堡测不准原理：粒子的位置和动量不能同时被精确测量，Δx·Δp≥ℏ/2。",
+  "tags": [
+   "物理",
+   "量子力学"
+  ]
+ },
+ {
+  "id": "q_s4_diamond_0060",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个不是宇宙暴胀理论预言的结果？",
+  "options": [
+   "宇宙平坦性",
+   "宇宙均匀性",
+   "宇宙永恒不变",
+   "原初引力波"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "暴胀理论解释了宇宙的平坦性和均匀性，并预言原初引力波；宇宙并非永恒不变而是在膨胀。",
+  "tags": [
+   "天文",
+   "宇宙学"
+  ]
+ },
+ {
+  "id": "q_s4_king_0001",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是广义相对论已实验验证的预言？（多选）",
+  "options": [
+   "引力时间膨胀",
+   "光线弯曲",
+   "引力波",
+   "黑洞照片",
+   "量子隧穿"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "引力时间膨胀、光线弯曲、引力波(2015年LIGO探测)和黑洞照片(2019年EHT)均已验证；量子隧穿属于量子力学。",
+  "tags": [
+   "物理",
+   "广义相对论"
+  ]
+ },
+ {
+  "id": "q_s4_king_0002",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是诺贝尔物理学奖涉及的领域？（多选）",
+  "options": [
+   "粒子物理",
+   "宇宙学",
+   "半导体物理",
+   "激光技术",
+   "经济学"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "粒子物理、宇宙学、半导体和激光都属诺贝尔物理学奖范畴；经济学有单独的诺贝尔经济学奖。",
+  "tags": [
+   "科学",
+   "诺贝尔奖"
+  ]
+ },
+ {
+  "id": "q_s4_king_0003",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是CRISPR-Cas系统的组成部分？（多选）",
+  "options": [
+   "向导RNA(gRNA)",
+   "Cas核酸酶",
+   "PAM序列",
+   "DNA聚合酶",
+   "启动子"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "CRISPR-Cas系统包括向导RNA、Cas核酸酶和PAM序列；DNA聚合酶和启动子不是CRISPR系统的组成部分。",
+  "tags": [
+   "生物",
+   "基因编辑"
+  ]
+ },
+ {
+  "id": "q_s4_king_0004",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是宇宙中暗物质存在的观测证据？（多选）",
+  "options": [
+   "星系旋转曲线异常",
+   "引力透镜效应",
+   "子弹星系团",
+   "宇宙微波背景辐射各向异性",
+   "恒星光谱红移"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "星系旋转曲线、引力透镜、子弹星系团和CMB各向异性都暗示暗物质存在；恒星红移是宇宙膨胀的证据。",
+  "tags": [
+   "天文",
+   "暗物质"
+  ]
+ },
+ {
+  "id": "q_s4_king_0005",
+  "stage": "king",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于连续统假设，下列哪些说法是正确的？（多选）",
+  "options": [
+   "2^ℵ₀=ℵ₁",
+   "该假设不可在ZFC中证明或否证",
+   "由哥德尔和科恩证明其独立性",
+   "所有无穷集合都可数",
+   "实数集是可数的"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "连续统假设(2^ℵ₀=ℵ₁)被哥德尔和科恩证明在ZFC中既不可证明也不可否证；无穷集合不一定可数，实数集不可数。",
+  "tags": [
+   "数学",
+   "集合论"
+  ]
+ },
+ {
+  "id": "q_s4_king_0006",
+  "stage": "king",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是微分方程稳定性的判别方法？（多选）",
+  "options": [
+   "李雅普诺夫函数法",
+   "特征值法",
+   "劳斯-赫尔维茨判据",
+   "蒙特卡洛方法",
+   "有限元法"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "李雅普诺夫法、特征值法和劳斯-赫尔维茨判据都是稳定性分析方法；蒙特卡洛是随机模拟方法，有限元是数值解法。",
+  "tags": [
+   "数学",
+   "微分方程"
+  ]
+ },
+ {
+  "id": "q_s4_king_0007",
+  "stage": "king",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些与素数分布有关？（多选）",
+  "options": [
+   "素数定理",
+   "黎曼猜想",
+   "孪生素数猜想",
+   "费马大定理",
+   "四色定理"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "素数定理、黎曼猜想和孪生素数猜想都与素数分布相关；费马大定理和四色定理与素数分布无关。",
+  "tags": [
+   "数学",
+   "素数分布"
+  ]
+ },
+ {
+  "id": "q_s4_king_0008",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于P=NP问题，下列哪些说法是正确的？（多选）",
+  "options": [
+   "如果P=NP则密码学基础受到冲击",
+   "目前普遍认为P≠NP",
+   "该问题是千禧年七大难题之一",
+   "P=NP已被证明",
+   "NP完全问题是P=NP的关键"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "P=NP是千禧年难题之一，普遍认为P≠NP；若P=NP则RSA等密码体系不安全；NP完全问题是判定的关键。P=NP尚未被证明。",
+  "tags": [
+   "计算机",
+   "计算复杂度"
+  ]
+ },
+ {
+  "id": "q_s4_king_0009",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是深度学习中防止过拟合的方法？（多选）",
+  "options": [
+   "Dropout",
+   "L2正则化",
+   "数据增强",
+   "增加训练轮数",
+   "提前停止"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "Dropout、正则化、数据增强和提前停止都是防过拟合方法；增加训练轮数反而可能加重过拟合。",
+  "tags": [
+   "计算机",
+   "深度学习"
+  ]
+ },
+ {
+  "id": "q_s4_king_0010",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是计算机安全中的基本原则？（多选）",
+  "options": [
+   "最小权限原则",
+   "纵深防御",
+   "安全默认",
+   "开放设计",
+   "模糊安全"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "最小权限、纵深防御、安全默认和开放设计是安全原则；模糊安全(靠隐藏)不可靠，不属于原则。",
+  "tags": [
+   "计算机",
+   "安全"
+  ]
+ },
+ {
+  "id": "q_s4_king_0011",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是海洋碳汇的机制？（多选）",
+  "options": [
+   "溶解泵",
+   "生物泵",
+   "物理泵",
+   "碳酸盐泵",
+   "火山泵"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "海洋碳汇包括溶解泵、生物泵、物理泵和碳酸盐泵；火山释放CO₂是碳源不是碳汇。",
+  "tags": [
+   "海洋",
+   "碳汇"
+  ]
+ },
+ {
+  "id": "q_s4_king_0012",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "极地冰芯分析能提供哪些信息？（多选）",
+  "options": [
+   "古代大气成分",
+   "历史温度变化",
+   "火山喷发记录",
+   "太阳活动周期",
+   "古代文明文字"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "冰芯可分析古代大气、温度、火山喷发和太阳活动；冰芯中不存在古代文明文字记录。",
+  "tags": [
+   "极地",
+   "冰芯"
+  ]
+ },
+ {
+  "id": "q_s4_king_0013",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是深海采矿的目标资源？（多选）",
+  "options": [
+   "多金属结核",
+   "富钴结壳",
+   "海底块状硫化物",
+   "深海石油",
+   "稀土元素结核"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "多金属结核、富钴结壳、海底硫化物和稀土结核是深海采矿目标；深海石油属于传统油气开采。",
+  "tags": [
+   "海洋",
+   "深海采矿"
+  ]
+ },
+ {
+  "id": "q_s4_king_0014",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是精准医学的核心理念？（多选）",
+  "options": [
+   "个体化治疗",
+   "基因组学指导用药",
+   "大规模人群普查",
+   "分子分型",
+   "千人一方"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "精准医学强调个体化、基因组学和分子分型；大规模普查和千人一方是传统医学模式。",
+  "tags": [
+   "健康",
+   "精准医学"
+  ]
+ },
+ {
+  "id": "q_s4_king_0015",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是表观遗传学的机制？（多选）",
+  "options": [
+   "DNA甲基化",
+   "组蛋白修饰",
+   "非编码RNA调控",
+   "DNA序列改变",
+   "染色质重塑"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "DNA甲基化、组蛋白修饰、非编码RNA和染色质重塑是表观遗传机制；它们不改变DNA序列。DNA序列改变是基因突变不是表观遗传。",
+  "tags": [
+   "健康",
+   "表观遗传"
+  ]
+ },
+ {
+  "id": "q_s4_king_0016",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是人工智能在医学领域的应用？（多选）",
+  "options": [
+   "医学影像诊断",
+   "药物研发",
+   "基因序列分析",
+   "手术机器人",
+   "传统号脉诊断"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "AI已广泛应用于医学影像、药物研发、基因分析和手术机器人；传统号脉不属于AI应用。",
+  "tags": [
+   "健康",
+   "人工智能医学"
+  ]
+ },
+ {
+  "id": "q_s4_king_0017",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是光合作用的两个阶段？（多选）",
+  "options": [
+   "光反应",
+   "暗反应(卡尔文循环)",
+   "呼吸作用",
+   "蒸腾作用",
+   "转录过程"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "光合作用分为光反应（在类囊体膜上进行）和暗反应/卡尔文循环（在基质中进行）。",
+  "tags": [
+   "生物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s4_king_0018",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是气候变化的主要影响？（多选）",
+  "options": [
+   "全球气温升高",
+   "海平面上升",
+   "极端天气增多",
+   "地壳板块加速运动",
+   "生态系统破坏"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "气温升高、海平面上升、极端天气和生态破坏是气候变化的主要影响；地壳运动与气候变化无关。",
+  "tags": [
+   "环保",
+   "气候变化"
+  ]
+ },
+ {
+  "id": "q_s4_king_0019",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是量子计算机相比经典计算机的优势领域？（多选）",
+  "options": [
+   "大整数分解",
+   "随机数生成",
+   "大数据库查询",
+   "量子模拟",
+   "日常文字处理"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "量子计算机在大数分解(Shor算法)、随机数生成和量子模拟方面有优势；数据库查询和文字处理经典计算机更优。",
+  "tags": [
+   "计算机",
+   "量子计算"
+  ]
+ },
+ {
+  "id": "q_s4_king_0020",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "弦理论认为基本粒子实际上是？",
+  "options": [
+   "点粒子",
+   "一维弦",
+   "二维膜",
+   "三维球"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "弦理论认为基本粒子不是零维的点，而是微小的一维弦的不同振动模式。",
+  "tags": [
+   "物理",
+   "弦理论"
+  ]
+ },
+ {
+  "id": "q_s4_king_0021",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "宇宙的暗能量被认为是导致什么的原因？",
+  "options": [
+   "宇宙收缩",
+   "宇宙加速膨胀",
+   "星系旋转",
+   "恒星形成"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "暗能量是一种推动宇宙加速膨胀的未知能量，约占宇宙总能量的68%。",
+  "tags": [
+   "天文",
+   "暗能量"
+  ]
+ },
+ {
+  "id": "q_s4_king_0022",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是熵的统计力学解释（玻尔兹曼公式）？",
+  "options": [
+   "S=k·ln(W)",
+   "S=mc²",
+   "S=∫F·dx",
+   "S=Q/T²"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "玻尔兹曼熵公式S=k·ln(W)，其中k是玻尔兹曼常数，W是微观状态数。",
+  "tags": [
+   "物理",
+   "统计力学"
+  ]
+ },
+ {
+  "id": "q_s4_king_0023",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个不是夸克的味(flavor)？",
+  "options": [
+   "上夸克",
+   "下夸克",
+   "中间夸克",
+   "奇夸克"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "夸克有六种味：上、下、粲、奇、顶、底。不存在中间夸克。",
+  "tags": [
+   "物理",
+   "夸克"
+  ]
+ },
+ {
+  "id": "q_s4_king_0024",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是希格斯机制的核心作用？",
+  "options": [
+   "赋予费米子质量",
+   "产生电磁力",
+   "造成宇宙膨胀",
+   "形成强核力"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "希格斯机制通过希格斯场与粒子的相互作用赋予基本粒子（如电子、夸克）质量。",
+  "tags": [
+   "物理",
+   "粒子物理"
+  ]
+ },
+ {
+  "id": "q_s4_king_0025",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "黎曼猜想的表述涉及哪个函数的非平凡零点？",
+  "options": [
+   "黎曼ζ函数",
+   "伽马函数",
+   "贝塞尔函数",
+   "误差函数"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黎曼猜想：黎曼ζ函数的所有非平凡零点的实部都等于1/2。",
+  "tags": [
+   "数学",
+   "黎曼猜想"
+  ]
+ },
+ {
+  "id": "q_s4_king_0026",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "在范畴论中，一个态射(morphism)必须满足什么条件？",
+  "options": [
+   "保持结构（可复合且有恒等态射）",
+   "必须是函数",
+   "必须是双射",
+   "必须是线性映射"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "范畴论中态射只需满足可复合性和存在恒等态射，不一定是函数或映射。",
+  "tags": [
+   "数学",
+   "范畴论"
+  ]
+ },
+ {
+  "id": "q_s4_king_0027",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是千禧年七大数学难题之一？",
+  "options": [
+   "黎曼猜想",
+   "费马大定理",
+   "四色定理",
+   "勾股定理"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黎曼猜想是克雷数学研究所的千禧年七大难题之一，奖金100万美元；费马大定理和四色定理已解决。",
+  "tags": [
+   "数学",
+   "千禧年难题"
+  ]
+ },
+ {
+  "id": "q_s4_king_0028",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "在信息论中，1比特(bit)的信息量等于减少多少倍的不确定性？",
+  "options": [
+   "2倍",
+   "10倍",
+   "e倍",
+   "100倍"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1比特信息量对应于将不确定性减半（2倍），即从2个等概率事件中确定一个。",
+  "tags": [
+   "信息论",
+   "信息量"
+  ]
+ },
+ {
+  "id": "q_s4_king_0029",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是混沌理论中的核心概念？",
+  "options": [
+   "蝴蝶效应",
+   "光合作用",
+   "基因突变",
+   "板块运动"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蝴蝶效应是混沌理论的核心概念，指初始条件的微小差异可导致系统行为的巨大差异。",
+  "tags": [
+   "数学",
+   "混沌理论"
+  ]
+ },
+ {
+  "id": "q_s4_king_0030",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是图灵完备的含义？",
+  "options": [
+   "能模拟任意图灵机（即通用计算能力）",
+   "能运行所有操作系统",
+   "能处理图形",
+   "能通过图灵测试"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "图灵完备指一个系统具有模拟通用图灵机的能力，理论上可以执行任何可计算函数。",
+  "tags": [
+   "计算机",
+   "可计算性"
+  ]
+ },
+ {
+  "id": "q_s4_king_0031",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是拜占庭将军问题需要解决的容错类型？",
+  "options": [
+   "拜占庭故障（恶意节点）",
+   "崩溃故障",
+   "网络延迟",
+   "数据丢失"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "拜占庭将军问题研究在存在恶意节点（发送错误信息）的情况下如何达成共识。",
+  "tags": [
+   "计算机",
+   "分布式系统"
+  ]
+ },
+ {
+  "id": "q_s4_king_0032",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是零知识证明的核心特性？",
+  "options": [
+   "证明者不泄露任何额外信息即可证明命题为真",
+   "证明者和验证者共享密钥",
+   "需要可信第三方",
+   "证明过程公开透明"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "零知识证明允许证明者在不泄露任何额外信息的情况下，使验证者确信某个命题为真。",
+  "tags": [
+   "计算机",
+   "密码学"
+  ]
+ },
+ {
+  "id": "q_s4_king_0033",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是同态加密的优势？",
+  "options": [
+   "可以在密文上直接进行计算",
+   "加密速度极快",
+   "不需要密钥",
+   "只能加密数字"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "同态加密允许在密文上直接进行计算，解密后结果等同于对明文进行相同计算。",
+  "tags": [
+   "计算机",
+   "密码学"
+  ]
+ },
+ {
+  "id": "q_s4_king_0034",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "海洋中的溶解氧最高含量通常出现在？",
+  "options": [
+   "表层海水",
+   "深海海沟",
+   "温跃层下方",
+   "海底沉积物中"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "表层海水与大气接触并受光合作用影响，溶解氧含量最高；深层海水含氧量较低。",
+  "tags": [
+   "海洋",
+   "溶解氧"
+  ]
+ },
+ {
+  "id": "q_s4_king_0035",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是南极臭氧洞形成的主要化学原因？",
+  "options": [
+   "氟利昂(CFCs)分解产生的氯原子",
+   "二氧化碳增加",
+   "甲烷排放",
+   "硫化物"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "氟利昂在平流层紫外辐射下分解释放氯原子，催化破坏臭氧分子，导致南极臭氧洞。",
+  "tags": [
+   "极地",
+   "臭氧层"
+  ]
+ },
+ {
+  "id": "q_s4_king_0036",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个不是深海生物的典型适应特征？",
+  "options": [
+   "耐高压",
+   "耐低温",
+   "依赖光合作用",
+   "能量来源多样化"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "深海无光照，生物不能依赖光合作用，主要依赖化能合成或海雪（有机碎屑）沉降。",
+  "tags": [
+   "海洋",
+   "深海生物"
+  ]
+ },
+ {
+  "id": "q_s4_king_0037",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是基因治疗的递送载体？",
+  "options": [
+   "腺相关病毒(AAV)",
+   "抗生素",
+   "维生素",
+   "胰岛素"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "腺相关病毒(AAV)是基因治疗中常用的递送载体，能将治疗基因安全导入人体细胞。",
+  "tags": [
+   "健康",
+   "基因治疗"
+  ]
+ },
+ {
+  "id": "q_s4_king_0038",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是CAR-T细胞疗法的主要应用？",
+  "options": [
+   "治疗某些血液肿瘤",
+   "治疗感冒",
+   "降血压",
+   "减肥"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "CAR-T细胞疗法通过基因改造患者T细胞来攻击癌细胞，主要用于治疗B细胞淋巴瘤和白血病。",
+  "tags": [
+   "健康",
+   "免疫治疗"
+  ]
+ },
+ {
+  "id": "q_s4_king_0039",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是类器官(organoid)的定义？",
+  "options": [
+   "体外培养的微型三维器官模型",
+   "人工移植的机械器官",
+   "植物来源的器官",
+   "虚拟器官模型"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "类器官是利用干细胞在体外培养形成的微型三维器官结构，可用于疾病建模和药物筛选。",
+  "tags": [
+   "健康",
+   "类器官"
+  ]
+ },
+ {
+  "id": "q_s4_king_0040",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是系外行星探测的主要方法？",
+  "options": [
+   "凌星法(Transit)",
+   "显微镜观察",
+   "雷达探测",
+   "化学滴定"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "凌星法通过观测行星经过恒星前方时恒星亮度的微小下降来探测系外行星，是最成功的方法之一。",
+  "tags": [
+   "天文",
+   "系外行星"
+  ]
+ }
+]

@@ -1,0 +1,6681 @@
+[
+ {
+  "id": "q_s3_bronze_0001",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "金字塔是哪个古代文明的标志性建筑？",
+  "options": [
+   "古巴比伦",
+   "古埃及",
+   "古印度",
+   "古希腊"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "金字塔是古埃及法老的陵墓，其中胡夫金字塔高约146.5米。",
+  "tags": [
+   "古埃及",
+   "建筑"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0002",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "奥林匹克运动会起源于哪个古代文明？",
+  "options": [
+   "古罗马",
+   "古希腊",
+   "古埃及",
+   "古巴比伦"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "古代奥林匹克运动会于公元前776年在希腊奥林匹亚举行。",
+  "tags": [
+   "古希腊",
+   "体育"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0003",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪条河是世界上最长的河流？",
+  "options": [
+   "长江",
+   "亚马逊河",
+   "尼罗河",
+   "密西西比河"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "尼罗河全长约6650公里，是世界上最长的河流。",
+  "tags": [
+   "世界地理",
+   "河流"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0004",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "莎士比亚是哪个国家的文学巨匠？",
+  "options": [
+   "法国",
+   "德国",
+   "英国",
+   "意大利"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "威廉·莎士比亚（1564-1616）是英国文艺复兴时期的剧作家和诗人。",
+  "tags": [
+   "莎士比亚",
+   "英国"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0005",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "地球上面积最大的洋是？",
+  "options": [
+   "大西洋",
+   "太平洋",
+   "印度洋",
+   "北冰洋"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "太平洋面积约1.65亿平方公里，是地球上最大的海洋。",
+  "tags": [
+   "海洋",
+   "太平洋"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0006",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "法国的首都是哪座城市？",
+  "options": [
+   "里昂",
+   "马赛",
+   "巴黎",
+   "尼斯"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "巴黎是法国的首都和最大城市，位于塞纳河畔。",
+  "tags": [
+   "首都",
+   "法国"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0007",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "DNA的双螺旋结构是由谁发现的？",
+  "options": [
+   "爱因斯坦",
+   "达尔文",
+   "沃森和克里克",
+   "牛顿"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1953年，沃森和克里克在《自然》杂志发表了DNA双螺旋结构模型。",
+  "tags": [
+   "遗传学",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0008",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "第一次世界大战爆发于哪一年？",
+  "options": [
+   "1905",
+   "1914",
+   "1939",
+   "1929"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "第一次世界大战于1914年7月28日爆发，1918年11月11日结束。",
+  "tags": [
+   "一战",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0009",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "美国的首都是哪座城市？",
+  "options": [
+   "纽约",
+   "洛杉矶",
+   "华盛顿",
+   "芝加哥"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "华盛顿哥伦比亚特区是美国的首都。",
+  "tags": [
+   "首都",
+   "美国"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0010",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "《老人与海》的作者是哪位作家？",
+  "options": [
+   "海明威",
+   "马克·吐温",
+   "杰克·伦敦",
+   "菲茨杰拉德"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《老人与海》是美国作家海明威的作品，1952年出版，1954年获诺贝尔文学奖。",
+  "tags": [
+   "海明威",
+   "美国文学"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0011",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "太阳系中被称为\"红色星球\"的是哪颗行星？",
+  "options": [
+   "金星",
+   "火星",
+   "木星",
+   "水星"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "火星表面覆盖氧化铁（铁锈）呈红色，自古被称为\"荧惑\"，现代昵称\"红色星球\"。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0012",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "连接太平洋和大西洋的人工运河是？",
+  "options": [
+   "苏伊士运河",
+   "巴拿马运河",
+   "基尔运河",
+   "莫斯科运河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴拿马运河连接太平洋和大西洋，全长约82公里。",
+  "tags": [
+   "运河",
+   "巴拿马"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0013",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "联合国的总部设在哪个城市？",
+  "options": [
+   "日内瓦",
+   "纽约",
+   "巴黎",
+   "维也纳"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "联合国总部位于美国纽约市。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0014",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "尼罗河是世界上最长的河流。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "尼罗河全长约6650公里，被广泛认为是世界上最长的河流。",
+  "tags": [
+   "世界地理",
+   "河流"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0015",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "莎士比亚是法国人。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "莎士比亚是英国人，出生于英格兰斯特拉福镇。",
+  "tags": [
+   "莎士比亚",
+   "英国"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0016",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "巴拿马运河连接的是太平洋和大西洋。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巴拿马运河于1914年通航，连接太平洋与大西洋。",
+  "tags": [
+   "运河",
+   "巴拿马"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0017",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "古希腊是西方文明的发源地之一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "古希腊文明对西方哲学、政治、科学和艺术产生了深远影响。",
+  "tags": [
+   "古希腊",
+   "文明"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0018",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "太平洋是地球上最大的海洋。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "太平洋面积约1.65亿平方公里，占地球表面积约三分之一。",
+  "tags": [
+   "海洋",
+   "太平洋"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0019",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "DNA的双螺旋结构是爱因斯坦发现的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "DNA双螺旋结构由沃森和克里克于1953年发现。",
+  "tags": [
+   "遗传学",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0020",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "第一次世界大战开始于1914年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "第一次世界大战于1914年7月28日爆发。",
+  "tags": [
+   "一战",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0021",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "撒哈拉沙漠是世界上面积最大的热带沙漠。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "撒哈拉沙漠面积约900万平方公里，是世界最大的热带沙漠。",
+  "tags": [
+   "沙漠",
+   "非洲"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0022",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "《哈姆雷特》是莎士比亚的悲剧作品。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《哈姆雷特》是莎士比亚四大悲剧之一。",
+  "tags": [
+   "莎士比亚",
+   "悲剧"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0023",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "华盛顿是美国的首都。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "华盛顿哥伦比亚特区是美国的首都。",
+  "tags": [
+   "首都",
+   "美国"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0024",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "木星是太阳系中最大的行星。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "木星的质量是太阳系中其他行星质量总和的2.5倍。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0025",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "联合国成立于1945年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "联合国于1945年10月24日正式成立，总部设在纽约。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0026",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "巴黎是法国的首都。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巴黎是法国的首都，也是法国政治、文化中心。",
+  "tags": [
+   "首都",
+   "法国"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0027",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "海明威是英国作家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "海明威是美国作家，1954年获诺贝尔文学奖。",
+  "tags": [
+   "海明威",
+   "美国文学"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0028",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "地中海是世界上最大的海洋。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "太平洋才是世界上最大的海洋，地中海是最大的陆间海。",
+  "tags": [
+   "海洋",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0029",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "古罗马帝国的官方语言是拉丁语。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "古罗马帝国以拉丁语为官方语言，拉丁语后来演变为罗曼语族。",
+  "tags": [
+   "古罗马",
+   "语言"
+  ]
+ },
+ {
+  "id": "q_s3_bronze_0030",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "人类第一次登月是在1969年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1969年7月20日，阿波罗11号宇航员阿姆斯特朗成为第一个踏上月球的人。",
+  "tags": [
+   "航天",
+   "登月"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0001",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "古罗马斗兽场的正式名称是什么？",
+  "options": [
+   "圆形竞技场",
+   "弗拉维竞技场",
+   "马克西穆斯竞技场",
+   "万神殿"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "弗拉维竞技场（Colosseum）建于公元70-80年，是古罗马最大的圆形竞技场。",
+  "tags": [
+   "古罗马",
+   "建筑"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0002",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "《战争与和平》的作者是谁？",
+  "options": [
+   "陀思妥耶夫斯基",
+   "托尔斯泰",
+   "屠格涅夫",
+   "契诃夫"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《战争与和平》是列夫·托尔斯泰的代表作，以1812年俄法战争为背景。",
+  "tags": [
+   "托尔斯泰",
+   "俄国文学"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0003",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界国土面积第二大的国家是？",
+  "options": [
+   "中国",
+   "加拿大",
+   "美国",
+   "巴西"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "加拿大面积约998万平方公里居世界第二，俄罗斯约1709万平方公里居第一；中国第三或第四。",
+  "tags": [
+   "国家",
+   "面积"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0004",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "诺贝尔奖是以谁的姓氏命名的？",
+  "options": [
+   "阿尔弗雷德·诺贝尔",
+   "牛顿·诺贝尔",
+   "约翰·诺贝尔",
+   "卡尔·诺贝尔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "阿尔弗雷德·诺贝尔是瑞典化学家，发明了炸药，设立了诺贝尔奖。",
+  "tags": [
+   "诺贝尔文学奖",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0005",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "化学元素周期表是谁提出的？",
+  "options": [
+   "门捷列夫",
+   "居里夫人",
+   "卢瑟福",
+   "玻尔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "门捷列夫于1869年提出了化学元素周期表。",
+  "tags": [
+   "化学元素",
+   "周期表"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0006",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "连接亚洲和非洲的地峡是？",
+  "options": [
+   "苏伊士地峡",
+   "巴拿马地峡",
+   "科林斯地峡",
+   "克拉地峡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "苏伊士地峡连接亚洲和非洲，苏伊士运河即开凿于此。",
+  "tags": [
+   "运河",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0007",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "《百年孤独》的作者是谁？",
+  "options": [
+   "博尔赫斯",
+   "马尔克斯",
+   "聂鲁达",
+   "科塔萨尔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《百年孤独》是哥伦比亚作家加西亚·马尔克斯的代表作，1982年获诺贝尔文学奖。",
+  "tags": [
+   "马尔克斯",
+   "拉美文学"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0008",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "文艺复兴运动最早起源于哪个国家？",
+  "options": [
+   "法国",
+   "英国",
+   "意大利",
+   "德国"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "文艺复兴运动14世纪起源于意大利佛罗伦萨。",
+  "tags": [
+   "文艺复兴",
+   "意大利"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0009",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上最高的山峰是？",
+  "options": [
+   "乔戈里峰",
+   "珠穆朗玛峰",
+   "干城章嘉峰",
+   "洛子峰"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "珠穆朗玛峰海拔8848.86米，是世界最高峰。",
+  "tags": [
+   "山脉",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0010",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "第二次世界大战在欧洲爆发于哪一年？",
+  "options": [
+   "1937",
+   "1939",
+   "1941",
+   "1945"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1939年9月1日德国入侵波兰，第二次世界大战在欧洲爆发。",
+  "tags": [
+   "二战",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0011",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "国际货币基金组织（IMF）总部设在哪个城市？",
+  "options": [
+   "纽约",
+   "日内瓦",
+   "华盛顿",
+   "巴黎"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "IMF总部位于美国华盛顿特区。",
+  "tags": [
+   "国际常识",
+   "经济组织"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0012",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "莎士比亚的四大悲剧不包括以下哪部？",
+  "options": [
+   "哈姆雷特",
+   "李尔王",
+   "威尼斯商人",
+   "麦克白"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《威尼斯商人》是莎士比亚的喜剧，不属于四大悲剧。",
+  "tags": [
+   "莎士比亚",
+   "悲剧"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0013",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上流经国家最多的河流是？",
+  "options": [
+   "亚马逊河",
+   "多瑙河",
+   "尼罗河",
+   "莱茵河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "多瑙河流经10个国家，是世界上流经国家最多的河流。",
+  "tags": [
+   "河流",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0014",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "量子力学中的不确定性原理是谁提出的？",
+  "options": [
+   "爱因斯坦",
+   "玻尔",
+   "海森堡",
+   "薛定谔"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "海森堡于1927年提出不确定性原理，是量子力学的核心概念之一。",
+  "tags": [
+   "量子物理",
+   "海森堡"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0015",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "地球上最深的海沟是？",
+  "options": [
+   "波多黎各海沟",
+   "马里亚纳海沟",
+   "日本海沟",
+   "汤加海沟"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马里亚纳海沟最深处约11000米，是地球已知最深的海沟。",
+  "tags": [
+   "海洋",
+   "海沟"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0016",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "《汉谟拉比法典》诞生于距今约多少年前？",
+  "options": [
+   "约1800年",
+   "约3800年",
+   "约500年",
+   "约800年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《汉谟拉比法典》约公元前1776年颁布，距今约3800年，是现存最早且较完整的成文法典之一。",
+  "tags": [
+   "古巴比伦",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0017",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "英国的首都是哪座城市？",
+  "options": [
+   "曼彻斯特",
+   "伯明翰",
+   "伦敦",
+   "爱丁堡"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "伦敦是英国的首都和最大城市。",
+  "tags": [
+   "首都",
+   "英国"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0018",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "哥伦布发现新大陆是在哪一年？",
+  "options": [
+   "1488",
+   "1492",
+   "1500",
+   "1519"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1492年，哥伦布到达美洲，发现了新大陆。",
+  "tags": [
+   "世界历史",
+   "地理大发现"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0019",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "光合作用主要发生在植物细胞的哪个结构中？",
+  "options": [
+   "线粒体",
+   "叶绿体",
+   "细胞核",
+   "细胞膜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "光合作用在叶绿体中进行，将光能转化为化学能。",
+  "tags": [
+   "生物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0020",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "澳大利亚的首都是哪座城市？",
+  "options": [
+   "悉尼",
+   "墨尔本",
+   "堪培拉",
+   "布里斯班"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "堪培拉是澳大利亚的首都，而非悉尼或墨尔本。",
+  "tags": [
+   "首都",
+   "澳大利亚"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0021",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "《哈姆雷特》中经典台词'To be or not to be'的意思是？",
+  "options": [
+   "生存还是毁灭",
+   "是或不是",
+   "去或留",
+   "爱或恨"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "'To be or not to be'意为'生存还是毁灭'，是哈姆雷特的著名独白。",
+  "tags": [
+   "莎士比亚",
+   "哈姆雷特"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0022",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "国际日期变更线大致与哪条经线一致？",
+  "options": [
+   "0度经线",
+   "90度经线",
+   "180度经线",
+   "45度经线"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "国际日期变更线大致沿180度经线，穿过太平洋。",
+  "tags": [
+   "世界地理",
+   "经线"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0023",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "德国的首都是哪座城市？",
+  "options": [
+   "慕尼黑",
+   "汉堡",
+   "柏林",
+   "法兰克福"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "柏林是德国的首都，也是德国最大的城市。",
+  "tags": [
+   "首都",
+   "德国"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0024",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "水的化学分子式是？",
+  "options": [
+   "H2O",
+   "CO2",
+   "O2",
+   "NaCl"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "水分子由两个氢原子和一个氧原子组成，化学式为H2O。",
+  "tags": [
+   "化学",
+   "分子"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0025",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "美国独立宣言发表于哪一年？",
+  "options": [
+   "1620",
+   "1776",
+   "1789",
+   "1812"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1776年7月4日，美国《独立宣言》在费城发表。",
+  "tags": [
+   "世界历史",
+   "美国独立"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0026",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界贸易组织（WTO）的前身是什么？",
+  "options": [
+   "GATT",
+   "OECD",
+   "NATO",
+   "OPEC"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "世界贸易组织的前身是关税与贸易总协定（GATT），1995年WTO正式成立。",
+  "tags": [
+   "国际常识",
+   "贸易"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0027",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "文艺复兴运动起源于14世纪的意大利。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文艺复兴运动最早兴起于意大利佛罗伦萨，后扩展至全欧洲。",
+  "tags": [
+   "文艺复兴",
+   "意大利"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0028",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "多瑙河是欧洲第二长的河流。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "多瑙河全长约2850公里，是欧洲第二长河，仅次于伏尔加河。",
+  "tags": [
+   "河流",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0029",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "门捷列夫提出了化学元素周期表。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "门捷列夫于1869年提出元素周期表，预言了多种当时未发现的元素。",
+  "tags": [
+   "化学元素",
+   "周期表"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0030",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "《百年孤独》的作者是马尔克斯。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "加西亚·马尔克斯是哥伦比亚作家，《百年孤独》是其代表作。",
+  "tags": [
+   "马尔克斯",
+   "拉美文学"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0031",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "马里亚纳海沟是地球上最深的海沟。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马里亚纳海沟最深处挑战者深渊约10935米。",
+  "tags": [
+   "海洋",
+   "海沟"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0032",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "哥伦布1492年到达美洲。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1492年哥伦布率船队到达美洲巴哈马群岛。",
+  "tags": [
+   "世界历史",
+   "地理大发现"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0033",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "量子不确定性原理是爱因斯坦提出的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "不确定性原理由海森堡于1927年提出，爱因斯坦对此原理持批判态度。",
+  "tags": [
+   "量子物理",
+   "海森堡"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0034",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "堪培拉是澳大利亚的首都。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "堪培拉是澳大利亚首都，悉尼和墨尔本曾竞争首都地位。",
+  "tags": [
+   "首都",
+   "澳大利亚"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0035",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "托尔斯泰是俄国作家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "列夫·托尔斯泰是俄国伟大的现实主义作家。",
+  "tags": [
+   "托尔斯泰",
+   "俄国文学"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0036",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "柏林是德国的首都。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "柏林是德国首都，1990年德国统一后成为首都。",
+  "tags": [
+   "首都",
+   "德国"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0037",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "水的化学式是CO2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "水的化学式是H2O，CO2是二氧化碳。",
+  "tags": [
+   "化学",
+   "分子"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0038",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "美国《独立宣言》发表于1776年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1776年7月4日，美国《独立宣言》正式发表。",
+  "tags": [
+   "世界历史",
+   "美国独立"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0039",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "世界贸易组织成立于1995年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "WTO于1995年1月1日正式成立，取代了GATT。",
+  "tags": [
+   "国际常识",
+   "贸易"
+  ]
+ },
+ {
+  "id": "q_s3_silver_0040",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "汉谟拉比法典使用的是象形文字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《汉谟拉比法典》使用的是楔形文字。",
+  "tags": [
+   "古罗马",
+   "法典"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0001",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "古罗马帝国的第一位皇帝是谁？",
+  "options": [
+   "凯撒",
+   "屋大维",
+   "尼禄",
+   "图拉真"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "屋大维（奥古斯都）是古罗马帝国第一位皇帝，公元前27年称帝。",
+  "tags": [
+   "古罗马",
+   "帝国"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0002",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "伯罗奔尼撒战争是哪两个城邦之间的战争？",
+  "options": [
+   "雅典与斯巴达",
+   "雅典与底比斯",
+   "斯巴达与科林斯",
+   "雅典与马其顿"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "伯罗奔尼撒战争（公元前431-404年）是雅典与斯巴达之间的战争。",
+  "tags": [
+   "古希腊",
+   "战争"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0003",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《战争与和平》以哪场战争为背景？",
+  "options": [
+   "克里米亚战争",
+   "1812年俄法战争",
+   "日俄战争",
+   "一战"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《战争与和平》以1812年拿破仑入侵俄国为背景。",
+  "tags": [
+   "托尔斯泰",
+   "俄国文学"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0004",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪项不属于\"四大文明古国\"发源的大河流域？",
+  "options": [
+   "尼罗河流域",
+   "两河流域",
+   "恒河流域",
+   "莱茵河流域"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "四大文明古国都发源于大河流域：古埃及-尼罗河、古巴比伦-两河、古印度-恒河、中国-黄河长江；莱茵河在欧洲，不是文明古国发源地。",
+  "tags": [
+   "文明史",
+   "河流"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0005",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "莎士比亚的故乡是英国哪个小镇？",
+  "options": [
+   "斯特拉福",
+   "牛津",
+   "剑桥",
+   "巴斯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "莎士比亚出生于英格兰沃里克郡的斯特拉福镇。",
+  "tags": [
+   "莎士比亚",
+   "英国"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0006",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪条海峡连接地中海和大西洋？",
+  "options": [
+   "达达尼尔海峡",
+   "直布罗陀海峡",
+   "博斯普鲁斯海峡",
+   "墨西拿海峡"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "直布罗陀海峡连接地中海与大西洋。",
+  "tags": [
+   "海峡",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0007",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "热力学第二定律描述的是什么？",
+  "options": [
+   "能量守恒",
+   "熵增原理",
+   "绝对零度不可达",
+   "气体状态方程"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "热力学第二定律的表述之一是孤立系统的熵不会减少。",
+  "tags": [
+   "物理",
+   "热力学"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0008",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "欧元于哪一年正式作为现金流通？",
+  "options": [
+   "1999",
+   "2002",
+   "2005",
+   "1995"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "欧元于2002年1月1日正式作为现金在欧元区流通。",
+  "tags": [
+   "国际常识",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0009",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《百年孤独》中的虚构小镇叫什么名字？",
+  "options": [
+   "马孔多",
+   "科马拉",
+   "圣丽塔",
+   "孔德镇"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《百年孤独》中的虚构小镇马孔多（Macondo）是马尔克斯文学世界的核心。",
+  "tags": [
+   "马尔克斯",
+   "拉美文学"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0010",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "欧洲最长河流是？",
+  "options": [
+   "多瑙河",
+   "伏尔加河",
+   "莱茵河",
+   "顿河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "伏尔加河全长约3690公里，是欧洲最长的河流。",
+  "tags": [
+   "河流",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0011",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "查士丁尼一世是哪个帝国的皇帝？",
+  "options": [
+   "西罗马帝国",
+   "东罗马帝国",
+   "神圣罗马帝国",
+   "奥斯曼帝国"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "查士丁尼一世是东罗马帝国（拜占庭帝国）皇帝，编纂了《查士丁尼法典》。",
+  "tags": [
+   "欧洲中世纪",
+   "拜占庭"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0012",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "DNA的四种碱基中，腺嘌呤(A)与哪种碱基配对？",
+  "options": [
+   "鸟嘌呤(G)",
+   "胞嘧啶(C)",
+   "胸腺嘧啶(T)",
+   "尿嘧啶(U)"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "在DNA中，腺嘌呤(A)与胸腺嘧啶(T)配对。",
+  "tags": [
+   "遗传学",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0013",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "人类首次进入太空的宇航员是？",
+  "options": [
+   "尼尔·阿姆斯特朗",
+   "尤里·加加林",
+   "约翰·格伦",
+   "阿兰·谢泼德"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1961年4月12日，苏联宇航员尤里·加加林成为第一个进入太空的人。",
+  "tags": [
+   "航天",
+   "宇航员"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0014",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《悲惨世界》的作者是？",
+  "options": [
+   "雨果",
+   "巴尔扎克",
+   "大仲马",
+   "福楼拜"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《悲惨世界》是法国作家维克多·雨果的代表作，1862年出版。",
+  "tags": [
+   "外国文学",
+   "雨果"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0015",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个国家不属于北欧？",
+  "options": [
+   "挪威",
+   "瑞典",
+   "荷兰",
+   "芬兰"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "荷兰属于西欧，不属于北欧国家。",
+  "tags": [
+   "国家",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0016",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "巴拿马运河正式通航于哪一年？",
+  "options": [
+   "1905",
+   "1914",
+   "1920",
+   "1939"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴拿马运河于1914年8月15日正式通航。",
+  "tags": [
+   "运河",
+   "巴拿马"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0017",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "元素周期表中原子序数为79的元素是？",
+  "options": [
+   "银",
+   "金",
+   "铜",
+   "铂"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "金的原子序数为79，化学符号为Au。",
+  "tags": [
+   "化学元素",
+   "金"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0018",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "大英博物馆位于哪座城市？",
+  "options": [
+   "曼彻斯特",
+   "伦敦",
+   "爱丁堡",
+   "利物浦"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "大英博物馆位于伦敦，是世界上最大的博物馆之一。",
+  "tags": [
+   "首都",
+   "英国"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0019",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "古埃及法老图坦卡蒙的陵墓发现于哪一年？",
+  "options": [
+   "1905",
+   "1922",
+   "1939",
+   "1898"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1922年，英国考古学家卡特在帝王谷发现了图坦卡蒙陵墓。",
+  "tags": [
+   "古埃及",
+   "考古"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0020",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《物种起源》的作者是？",
+  "options": [
+   "拉马克",
+   "达尔文",
+   "孟德尔",
+   "华莱士"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "达尔文于1859年出版《物种起源》，提出自然选择学说。",
+  "tags": [
+   "生物",
+   "进化论"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0021",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个国际组织的官方语言不包括英语？",
+  "options": [
+   "联合国",
+   "欧盟",
+   "东盟",
+   "非盟"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "欧盟的官方语言有24种，但主要工作语言为英语、法语和德语，非盟的官方语言包括英语。此题答案为欧盟因其工作语言不以英语为唯一语言。",
+  "tags": [
+   "欧盟",
+   "语言"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0022",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "牛顿的《自然哲学的数学原理》发表于哪一年？",
+  "options": [
+   "1642",
+   "1687",
+   "1705",
+   "1727"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "牛顿于1687年发表《自然哲学的数学原理》，奠定了经典力学基础。",
+  "tags": [
+   "科技革命",
+   "物理"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0023",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪条经线穿过英国伦敦格林尼治天文台？",
+  "options": [
+   "0度经线",
+   "90度经线",
+   "180度经线",
+   "45度经线"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "本初子午线（0度经线）穿过伦敦格林尼治天文台。",
+  "tags": [
+   "世界地理",
+   "经线"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0024",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "美国在第二次世界大战中对日投下原子弹的城市不包括？",
+  "options": [
+   "广岛",
+   "长崎",
+   "东京",
+   "小仓"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "美国对日本投下原子弹的城市是广岛（8月6日）和长崎（8月9日），东京未被原子弹轰炸。",
+  "tags": [
+   "二战",
+   "原子弹"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0025",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪位不是文艺复兴时期的'美术三杰'之一？",
+  "options": [
+   "达·芬奇",
+   "米开朗基罗",
+   "拉斐尔",
+   "卡拉瓦乔"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "文艺复兴美术三杰是达·芬奇、米开朗基罗和拉斐尔。",
+  "tags": [
+   "文艺复兴",
+   "艺术"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0026",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "赤道经过下列哪个大洲？",
+  "options": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "南极洲"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "赤道经过非洲、南美洲和亚洲（东南亚），但不经过欧洲和南极洲。",
+  "tags": [
+   "大洲",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0027",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《堂吉诃德》的作者是哪国人？",
+  "options": [
+   "意大利人",
+   "西班牙人",
+   "葡萄牙人",
+   "法国人"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《堂吉诃德》作者塞万提斯是西班牙人，该书被视为现代小说的开山之作。",
+  "tags": [
+   "外国文学",
+   "塞万提斯"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0028",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种气候类型的特点是全年高温多雨？",
+  "options": [
+   "地中海气候",
+   "热带雨林气候",
+   "温带海洋性气候",
+   "热带草原气候"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "热带雨林气候全年高温多雨，年降水量通常超过2000毫米。",
+  "tags": [
+   "气候带",
+   "热带"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0029",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "GPS全球定位系统由哪个国家研发？",
+  "options": [
+   "俄罗斯",
+   "美国",
+   "中国",
+   "欧洲"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "GPS由美国国防部研发，1995年全面运行。",
+  "tags": [
+   "科技革命",
+   "卫星"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0030",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "莎士比亚大约创作了多少部戏剧？",
+  "options": [
+   "约20部",
+   "约38部",
+   "约50部",
+   "约60部"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "莎士比亚一生创作了约38部戏剧和154首十四行诗。",
+  "tags": [
+   "莎士比亚",
+   "戏剧"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0031",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个国家不是联合国安理会常任理事国？",
+  "options": [
+   "中国",
+   "法国",
+   "德国",
+   "俄罗斯"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "联合国安理会五大常任理事国为中美英法俄。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0032",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "元素周期表中第一个元素是？",
+  "options": [
+   "氦",
+   "氢",
+   "锂",
+   "碳"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "氢的原子序数为1，是元素周期表中第一个元素。",
+  "tags": [
+   "化学元素",
+   "氢"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0033",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "古罗马被分为东西两部分是在哪一年？",
+  "options": [
+   "公元285年",
+   "公元395年",
+   "公元476年",
+   "公元330年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "公元395年，罗马帝国正式分裂为东罗马帝国和西罗马帝国。",
+  "tags": [
+   "古罗马",
+   "帝国"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0034",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个海峡连接黑海和地中海？",
+  "options": [
+   "直布罗陀海峡",
+   "土耳其海峡",
+   "达达尼尔海峡",
+   "博斯普鲁斯海峡"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "土耳其海峡（包括博斯普鲁斯海峡和达达尼尔海峡）连接黑海和地中海。",
+  "tags": [
+   "海峡",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0035",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《傲慢与偏见》的作者是？",
+  "options": [
+   "夏洛蒂·勃朗特",
+   "简·奥斯汀",
+   "艾米莉·勃朗特",
+   "乔治·艾略特"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《傲慢与偏见》是英国作家简·奥斯汀的代表作，1813年出版。",
+  "tags": [
+   "外国文学",
+   "奥斯汀"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0036",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "诺贝尔物理学奖和化学奖由哪个机构评选？",
+  "options": [
+   "瑞典文学院",
+   "瑞典皇家科学院",
+   "挪威诺贝尔委员会",
+   "卡罗琳斯卡医学院"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "诺贝尔物理学奖和化学奖由瑞典皇家科学院评选。",
+  "tags": [
+   "诺贝尔文学奖",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0037",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上面积最大的热带雨林位于哪个流域？",
+  "options": [
+   "刚果河流域",
+   "亚马逊河流域",
+   "尼罗河流域",
+   "密西西比河流域"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "亚马逊雨林面积约550万平方公里，是世界上最大的热带雨林。",
+  "tags": [
+   "世界地理",
+   "雨林"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0038",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "国际象棋的起源与哪个国家有关？",
+  "options": [
+   "中国",
+   "印度",
+   "波斯",
+   "阿拉伯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "国际象棋的前身'恰图兰加'起源于公元6世纪的印度。",
+  "tags": [
+   "世界历史",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0039",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《神曲》的作者是？",
+  "options": [
+   "薄伽丘",
+   "但丁",
+   "彼特拉克",
+   "塔索"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《神曲》是意大利诗人但丁的代表作，是文艺复兴的先驱作品。",
+  "tags": [
+   "文艺复兴",
+   "但丁"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0040",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个国际组织总部设在日内瓦？",
+  "options": [
+   "世界银行",
+   "世界卫生组织",
+   "国际货币基金组织",
+   "世界贸易组织"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "世界卫生组织（WHO）总部位于瑞士日内瓦。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0041",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是莎士比亚的悲剧作品？",
+  "options": [
+   "《哈姆雷特》",
+   "《李尔王》",
+   "《仲夏夜之梦》",
+   "《麦克白》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《哈姆雷特》《李尔王》《麦克白》是莎士比亚悲剧，《仲夏夜之梦》是喜剧。",
+  "tags": [
+   "莎士比亚",
+   "悲剧"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0042",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些河流流经欧洲？",
+  "options": [
+   "多瑙河",
+   "莱茵河",
+   "亚马逊河",
+   "伏尔加河"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "多瑙河、莱茵河、伏尔加河均流经欧洲，亚马逊河位于南美洲。",
+  "tags": [
+   "河流",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0043",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是文艺复兴时期的代表人物？",
+  "options": [
+   "达·芬奇",
+   "米开朗基罗",
+   "毕加索",
+   "但丁"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "达·芬奇、米开朗基罗和但丁是文艺复兴时期代表人物，毕加索是20世纪画家。",
+  "tags": [
+   "文艺复兴",
+   "人物"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0044",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些国家是联合国安理会常任理事国？",
+  "options": [
+   "中国",
+   "日本",
+   "法国",
+   "英国"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "联合国安理会五大常任理事国为中美英法俄。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0045",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "DNA的碱基包括下列哪些？",
+  "options": [
+   "腺嘌呤(A)",
+   "鸟嘌呤(G)",
+   "尿嘧啶(U)",
+   "胸腺嘧啶(T)"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "DNA含腺嘌呤、鸟嘌呤、胞嘧啶和胸腺嘧啶，尿嘧啶(U)存在于RNA中。",
+  "tags": [
+   "遗传学",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0046",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些国家是欧盟成员国？",
+  "options": [
+   "德国",
+   "法国",
+   "瑞士",
+   "意大利"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "德国、法国和意大利是欧盟成员国，瑞士不是欧盟成员。",
+  "tags": [
+   "欧盟",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0047",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是古埃及的成就？",
+  "options": [
+   "金字塔",
+   "象形文字",
+   "楔形文字",
+   "太阳历"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "金字塔、象形文字和太阳历是古埃及的成就，楔形文字属于苏美尔/古巴比伦。",
+  "tags": [
+   "古埃及",
+   "文明"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0048",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些海洋面积大于印度洋？",
+  "options": [
+   "太平洋",
+   "大西洋",
+   "北冰洋",
+   "南冰洋"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "太平洋和大西洋面积均大于印度洋。",
+  "tags": [
+   "海洋",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0049",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些作家获得过诺贝尔文学奖？",
+  "options": [
+   "海明威",
+   "马尔克斯",
+   "托尔斯泰",
+   "加缪"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "海明威(1954)、马尔克斯(1982)、加缪(1957)获诺贝尔文学奖，托尔斯泰从未获奖。",
+  "tags": [
+   "诺贝尔文学奖",
+   "作家"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0050",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是化学元素？",
+  "options": [
+   "金",
+   "水",
+   "银",
+   "碳"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "金、银、碳是化学元素，水是化合物（H2O）。",
+  "tags": [
+   "化学元素",
+   "元素"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0051",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是第二次世界大战的参战国？",
+  "options": [
+   "德国",
+   "瑞士",
+   "日本",
+   "意大利"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "德国、日本、意大利是轴心国，瑞士在二战中保持中立。",
+  "tags": [
+   "二战",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0052",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些海峡位于欧洲？",
+  "options": [
+   "直布罗陀海峡",
+   "白令海峡",
+   "英吉利海峡",
+   "丹麦海峡"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "直布罗陀海峡、英吉利海峡、丹麦海峡均位于欧洲附近，白令海峡在亚洲与北美洲之间。",
+  "tags": [
+   "海峡",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0053",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于太阳系类地行星？",
+  "options": [
+   "水星",
+   "木星",
+   "金星",
+   "火星"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "水星、金星、地球和火星是类地行星，木星是气态巨行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0054",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "伯罗奔尼撒战争是雅典与斯巴达之间的战争。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "伯罗奔尼撒战争（公元前431-404年）以斯巴达胜利告终。",
+  "tags": [
+   "古希腊",
+   "战争"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0055",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "查士丁尼一世是东罗马帝国皇帝。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "查士丁尼一世统治东罗马帝国（527-565年），编纂了《查士丁尼法典》。",
+  "tags": [
+   "欧洲中世纪",
+   "拜占庭"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0056",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "但丁的《神曲》是文艺复兴的先驱作品。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "但丁的《神曲》被视为中世纪向文艺复兴过渡的标志性作品。",
+  "tags": [
+   "文艺复兴",
+   "但丁"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0057",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "欧元于1999年正式作为现金流通。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "欧元于1999年作为电子货币启用，2002年1月1日才正式以现金形式流通。",
+  "tags": [
+   "国际常识",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0058",
+  "stage": "gold",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "伏尔加河是欧洲最长的河流。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "伏尔加河全长约3690公里，是欧洲最长的河流。",
+  "tags": [
+   "河流",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0059",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "简·奥斯汀是《傲慢与偏见》的作者。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《傲慢与偏见》是简·奥斯汀的代表作，1813年出版。",
+  "tags": [
+   "外国文学",
+   "奥斯汀"
+  ]
+ },
+ {
+  "id": "q_s3_gold_0060",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "诺贝尔物理学奖由瑞典文学院评选。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "诺贝尔物理学奖由瑞典皇家科学院评选，文学奖才由瑞典文学院评选。",
+  "tags": [
+   "诺贝尔文学奖",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0001",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "君士坦丁大帝在哪一年颁布米兰敕令，使基督教合法化？",
+  "options": [
+   "公元313年",
+   "公元325年",
+   "公元380年",
+   "公元392年"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "公元313年，君士坦丁大帝与李锡尼共同颁布米兰敕令，承认基督教合法地位。",
+  "tags": [
+   "古罗马",
+   "基督教"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0002",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "马可·波罗来自哪个意大利城市？",
+  "options": [
+   "罗马",
+   "威尼斯",
+   "佛罗伦萨",
+   "热那亚"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马可·波罗（1254-1324）是威尼斯商人、旅行家。",
+  "tags": [
+   "欧洲中世纪",
+   "旅行"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0003",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《安娜·卡列尼娜》的开篇名言是？",
+  "options": [
+   "幸福的家庭都是相似的……",
+   "所有幸福的家庭……",
+   "这是最好的时代……",
+   "那是最美好的时代……"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《安娜·卡列尼娜》开篇：'幸福的家庭都是相似的，不幸的家庭各有各的不幸。'",
+  "tags": [
+   "托尔斯泰",
+   "俄国文学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0004",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪条洋流是寒流？",
+  "options": [
+   "墨西哥湾暖流",
+   "黑潮",
+   "秘鲁寒流",
+   "北大西洋暖流"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "秘鲁寒流是南太平洋东岸的寒流，由南向北流动。",
+  "tags": [
+   "海洋",
+   "洋流"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0005",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "量子纠缠现象被爱因斯坦称为？",
+  "options": [
+   "上帝的微笑",
+   "幽灵般的超距作用",
+   "宇宙的密码",
+   "量子的秘密"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "爱因斯坦称量子纠缠为'spooky action at a distance'（幽灵般的超距作用）。",
+  "tags": [
+   "量子物理",
+   "纠缠"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0006",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "布雷顿森林体系建立于哪一年？",
+  "options": [
+   "1929",
+   "1944",
+   "1971",
+   "1995"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1944年布雷顿森林会议确立了以美元为中心的国际货币体系。",
+  "tags": [
+   "国际常识",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0007",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《百年孤独》中布恩迪亚家族延续了几代人？",
+  "options": [
+   "五代",
+   "六代",
+   "七代",
+   "八代"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《百年孤独》描写了布恩迪亚家族七代人的命运。",
+  "tags": [
+   "马尔克斯",
+   "拉美文学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0008",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "拜占庭帝国（东罗马帝国）于哪一年灭亡？",
+  "options": [
+   "公元1054",
+   "公元1204",
+   "公元1453",
+   "公元1492"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1453年，奥斯曼帝国攻陷君士坦丁堡，拜占庭帝国灭亡。",
+  "tags": [
+   "欧洲中世纪",
+   "拜占庭"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0009",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个海峡连接波斯湾和阿曼湾？",
+  "options": [
+   "霍尔木兹海峡",
+   "曼德海峡",
+   "莫桑比克海峡",
+   "马六甲海峡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "霍尔木兹海峡连接波斯湾与阿曼湾，是重要的石油运输通道。",
+  "tags": [
+   "海峡",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0010",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "CRISPR-Cas9技术主要用于什么领域？",
+  "options": [
+   "核物理",
+   "基因编辑",
+   "航天推进",
+   "量子计算"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "CRISPR-Cas9是一种基因编辑技术，2020年获诺贝尔化学奖。",
+  "tags": [
+   "遗传学",
+   "基因编辑"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0011",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪位是印象派绘画的代表人物？",
+  "options": [
+   "梵高",
+   "莫奈",
+   "毕加索",
+   "达利"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "莫奈是印象派代表人物，其代表作《日出·印象》给该流派命名。",
+  "tags": [
+   "文艺复兴",
+   "艺术"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0012",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "莎士比亚的《威尼斯商人》中，吝啬鬼的名字是？",
+  "options": [
+   "夏洛克",
+   "哈姆雷特",
+   "奥赛罗",
+   "李尔王"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "夏洛克（Shylock）是《威尼斯商人》中的犹太放贷人。",
+  "tags": [
+   "莎士比亚",
+   "威尼斯商人"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0013",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个国家的面积最大？",
+  "options": [
+   "印度",
+   "澳大利亚",
+   "巴西",
+   "阿根廷"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "澳大利亚面积约769万平方公里，大于印度、巴西和阿根廷。",
+  "tags": [
+   "国家",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0014",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "元素周期表中零族元素又称为什么？",
+  "options": [
+   "碱金属",
+   "卤素",
+   "惰性气体",
+   "过渡金属"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "零族元素即惰性气体（稀有气体），包括氦、氖、氩等。",
+  "tags": [
+   "化学元素",
+   "惰性气体"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0015",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "十字军东征的主要目标是收复哪个城市？",
+  "options": [
+   "罗马",
+   "君士坦丁堡",
+   "耶路撒冷",
+   "亚历山大"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "十字军东征（1096-1291年）以收复圣地耶路撒冷为主要目标。",
+  "tags": [
+   "欧洲中世纪",
+   "十字军"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0016",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪部作品是陀思妥耶夫斯基的代表作？",
+  "options": [
+   "《战争与和平》",
+   "《罪与罚》",
+   "《死魂灵》",
+   "《父与子》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《罪与罚》（1866）是陀思妥耶夫斯基的代表作。",
+  "tags": [
+   "外国文学",
+   "陀思妥耶夫斯基"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0017",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种气候带夏季炎热干燥，冬季温和多雨？",
+  "options": [
+   "热带雨林气候",
+   "地中海气候",
+   "温带季风气候",
+   "寒带气候"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "地中海气候的特征是夏季炎热干燥、冬季温和多雨。",
+  "tags": [
+   "气候带",
+   "地中海"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0018",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "人类基因组计划于哪一年完成？",
+  "options": [
+   "1999",
+   "2003",
+   "2008",
+   "2010"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "人类基因组计划于2003年完成，测定了人类基因组的全部序列。",
+  "tags": [
+   "遗传学",
+   "基因组"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0019",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪条不是联合国六大主要机构？",
+  "options": [
+   "联合国大会",
+   "安全理事会",
+   "国际法院",
+   "世界银行"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "联合国六大机构为大会、安理会、经社理事会、托管理事会、国际法院和秘书处，世界银行不是联合国主要机构。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0020",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "太阳系中自转周期最长（即一天最长）的行星是？",
+  "options": [
+   "水星",
+   "金星",
+   "火星",
+   "木星"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "金星自转一周需约243天，是太阳系中自转最慢的行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0021",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《茶花女》的作者是？",
+  "options": [
+   "雨果",
+   "小仲马",
+   "大仲马",
+   "福楼拜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《茶花女》是法国作家小仲马的代表作，1848年出版。",
+  "tags": [
+   "外国文学",
+   "小仲马"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0022",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "G7（七国集团）不包括下列哪个国家？",
+  "options": [
+   "加拿大",
+   "意大利",
+   "俄罗斯",
+   "日本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "G7成员国为美、英、法、德、意、日、加，俄罗斯曾为G8成员但2014年被暂停。",
+  "tags": [
+   "国际常识",
+   "经济组织"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0023",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "伽利略首次用望远镜观测天体是在哪一年？",
+  "options": [
+   "1589",
+   "1609",
+   "1619",
+   "1632"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1609年，伽利略自制望远镜并首次用于天文观测。",
+  "tags": [
+   "科技革命",
+   "天文学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0024",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪条河流注入里海？",
+  "options": [
+   "伏尔加河",
+   "多瑙河",
+   "莱茵河",
+   "顿河"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "伏尔加河是欧洲最长的河流，最终注入里海。",
+  "tags": [
+   "河流",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0025",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "卡夫卡的《变形记》中，主人公变成了什么？",
+  "options": [
+   "老鼠",
+   "甲虫",
+   "蝴蝶",
+   "蚂蚁"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "卡夫卡《变形记》中，格里高尔·萨姆沙变成了一只巨大的甲虫。",
+  "tags": [
+   "外国文学",
+   "卡夫卡"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0026",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "OPEC（石油输出国组织）的总部设在哪个城市？",
+  "options": [
+   "利雅得",
+   "维也纳",
+   "德黑兰",
+   "加拉加斯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "OPEC总部设在奥地利维也纳。",
+  "tags": [
+   "国际常识",
+   "经济组织"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0027",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个元素是放射性元素？",
+  "options": [
+   "金",
+   "铀",
+   "银",
+   "铜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "铀（U）是放射性元素，原子序数92，是核燃料的主要成分。",
+  "tags": [
+   "化学元素",
+   "放射性"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0028",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪位航海家首次完成环球航行？",
+  "options": [
+   "哥伦布",
+   "麦哲伦",
+   "达·伽马",
+   "库克"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "麦哲伦的船队于1519-1522年完成人类首次环球航行。",
+  "tags": [
+   "世界历史",
+   "地理大发现"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0029",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个沙漠位于南美洲？",
+  "options": [
+   "撒哈拉沙漠",
+   "阿塔卡马沙漠",
+   "戈壁沙漠",
+   "卡拉哈里沙漠"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "阿塔卡马沙漠位于南美洲智利北部，是世界上最干燥的地区之一。",
+  "tags": [
+   "沙漠",
+   "南美洲"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0030",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个理论是爱因斯坦提出的？",
+  "options": [
+   "量子力学",
+   "相对论",
+   "进化论",
+   "原子论"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "爱因斯坦于1905年提出狭义相对论，1915年提出广义相对论。",
+  "tags": [
+   "量子物理",
+   "相对论"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0031",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《红与黑》的作者是？",
+  "options": [
+   "巴尔扎克",
+   "司汤达",
+   "福楼拜",
+   "左拉"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《红与黑》是法国作家司汤达的代表作，1830年出版。",
+  "tags": [
+   "外国文学",
+   "司汤达"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0032",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个国家横跨两大洲？",
+  "options": [
+   "日本",
+   "土耳其",
+   "韩国",
+   "泰国"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "土耳其横跨亚洲和欧洲，其最大城市伊斯坦布尔位于两大洲交界处。",
+  "tags": [
+   "国家",
+   "土耳其"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0033",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "碳的原子序数是？",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "碳的原子序数为6，是有机化学的基础元素。",
+  "tags": [
+   "化学元素",
+   "碳"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0034",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《失乐园》的作者是？",
+  "options": [
+   "莎士比亚",
+   "弥尔顿",
+   "拜伦",
+   "雪莱"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《失乐园》是英国诗人约翰·弥尔顿的史诗，1667年出版。",
+  "tags": [
+   "外国文学",
+   "弥尔顿"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0035",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是地中海气候的典型特征？",
+  "options": [
+   "夏季炎热干燥",
+   "冬季温和多雨",
+   "全年高温",
+   "夏季日照充足"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "地中海气候冬季温和多雨，夏季炎热干燥，并非全年高温。",
+  "tags": [
+   "气候带",
+   "地中海"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0036",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个事件标志着第二次世界大战的全面爆发？",
+  "options": [
+   "九一八事变",
+   "德国入侵波兰",
+   "珍珠港事件",
+   "诺曼底登陆"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1939年9月1日德国入侵波兰后，英法对德宣战，二战全面爆发。",
+  "tags": [
+   "二战",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0037",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《鲁滨逊漂流记》的作者是？",
+  "options": [
+   "笛福",
+   "斯威夫特",
+   "斯蒂文森",
+   "狄更斯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《鲁滨逊漂流记》是英国作家笛福的代表作，1719年出版。",
+  "tags": [
+   "外国文学",
+   "笛福"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0038",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "国际空间站（ISS）的主要参与国不包括？",
+  "options": [
+   "美国",
+   "俄罗斯",
+   "中国",
+   "日本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "中国未参与国际空间站项目，独立建造了天宫空间站。",
+  "tags": [
+   "航天",
+   "空间站"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0039",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是古希腊三大哲学家之一？",
+  "options": [
+   "苏格拉底",
+   "柏拉图",
+   "亚里士多德",
+   "毕达哥拉斯"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "古希腊三大哲学家为苏格拉底、柏拉图和亚里士多德。",
+  "tags": [
+   "古希腊",
+   "哲学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0040",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个国家的首都不是以人名命名的？",
+  "options": [
+   "美国华盛顿",
+   "新西兰惠灵顿",
+   "智利圣地亚哥",
+   "澳大利亚堪培拉"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "堪培拉不是以人名命名的，而华盛顿、惠灵顿和圣地亚哥分别以华盛顿、惠灵顿公爵和圣雅各命名。",
+  "tags": [
+   "首都",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0041",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种物质是半导体？",
+  "options": [
+   "铜",
+   "硅",
+   "金",
+   "玻璃"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "硅是常用的半导体材料，广泛用于集成电路制造。",
+  "tags": [
+   "化学元素",
+   "半导体"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0042",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "拜伦是哪个国家的浪漫主义诗人？",
+  "options": [
+   "法国",
+   "英国",
+   "德国",
+   "意大利"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "拜伦勋爵是英国浪漫主义诗人，代表作《唐璜》。",
+  "tags": [
+   "外国文学",
+   "拜伦"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0043",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个国际组织主要关注公共卫生？",
+  "options": [
+   "WTO",
+   "WHO",
+   "IMF",
+   "OECD"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "世界卫生组织（WHO）是联合国下属的国际公共卫生机构。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0044",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪部作品不是海明威的作品？",
+  "options": [
+   "《老人与海》",
+   "《永别了，武器》",
+   "《了不起的盖茨比》",
+   "《丧钟为谁而鸣》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《了不起的盖茨比》是菲茨杰拉德的作品，非海明威所作。",
+  "tags": [
+   "海明威",
+   "美国文学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0045",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个行星拥有最显著的环系统？",
+  "options": [
+   "木星",
+   "土星",
+   "天王星",
+   "海王星"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "土星拥有太阳系中最显著的环系统。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0046",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《浮士德》的作者是？",
+  "options": [
+   "歌德",
+   "席勒",
+   "海涅",
+   "黑格尔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《浮士德》是德国作家歌德的代表作，创作历时60余年。",
+  "tags": [
+   "外国文学",
+   "歌德"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0047",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "马歇尔计划是二战后美国对哪个地区的经济援助计划？",
+  "options": [
+   "亚洲",
+   "欧洲",
+   "非洲",
+   "拉丁美洲"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马歇尔计划（1948年）是美国对战后欧洲的经济援助计划。",
+  "tags": [
+   "二战",
+   "经济"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0048",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个元素是人体内含量最多的元素（按质量）？",
+  "options": [
+   "碳",
+   "氧",
+   "氢",
+   "氮"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "氧约占人体质量的65%，是含量最多的元素。",
+  "tags": [
+   "化学元素",
+   "人体"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0049",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于联合国，下列哪些说法正确？",
+  "options": [
+   "成立于1945年",
+   "总部在纽约",
+   "总部在日内瓦",
+   "安理会有5个常任理事国"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "联合国1945年成立、总部在纽约、安理会五常为中美俄英法；日内瓦是世卫等机构驻地非联合国总部。",
+  "tags": [
+   "海峡",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0050",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是古罗马的建筑成就？",
+  "options": [
+   "罗马斗兽场",
+   "万神殿",
+   "金字塔",
+   "引水渠"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "罗马斗兽场、万神殿和引水渠是古罗马建筑成就，金字塔属于古埃及。",
+  "tags": [
+   "古罗马",
+   "建筑"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0051",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些作家是俄国文学的代表？",
+  "options": [
+   "托尔斯泰",
+   "陀思妥耶夫斯基",
+   "狄更斯",
+   "契诃夫"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "托尔斯泰、陀思妥耶夫斯基和契诃夫是俄国文学代表，狄更斯是英国作家。",
+  "tags": [
+   "外国文学",
+   "俄国文学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0052",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是寒流？",
+  "options": [
+   "秘鲁寒流",
+   "墨西哥湾暖流",
+   "本格拉寒流",
+   "北大西洋暖流"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "秘鲁寒流和本格拉寒流是寒流，墨西哥湾暖流和北大西洋暖流是暖流。",
+  "tags": [
+   "海洋",
+   "洋流"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0053",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是布雷顿森林体系的内容？",
+  "options": [
+   "美元与黄金挂钩",
+   "建立国际货币基金组织",
+   "建立世界银行",
+   "欧元统一发行"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "布雷顿森林体系确立了美元与黄金挂钩，建立了IMF和世界银行，欧元在该体系之外。",
+  "tags": [
+   "国际常识",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0054",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是DNA的组成部分？",
+  "options": [
+   "脱氧核糖",
+   "磷酸",
+   "碱基",
+   "氨基酸"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "DNA由脱氧核糖、磷酸和碱基组成，氨基酸是蛋白质的组成单位。",
+  "tags": [
+   "遗传学",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0055",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些城市曾是东罗马帝国（拜占庭帝国）的重要城市？",
+  "options": [
+   "君士坦丁堡",
+   "罗马",
+   "亚历山大",
+   "安条克"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "君士坦丁堡是拜占庭帝国首都，亚历山大和安条克也是帝国重要城市。罗马属于西罗马帝国。",
+  "tags": [
+   "欧洲中世纪",
+   "拜占庭"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0056",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是莎士比亚的喜剧？",
+  "options": [
+   "《威尼斯商人》",
+   "《仲夏夜之梦》",
+   "《哈姆雷特》",
+   "《第十二夜》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《威尼斯商人》《仲夏夜之梦》《第十二夜》是喜剧，《哈姆雷特》是悲剧。",
+  "tags": [
+   "莎士比亚",
+   "喜剧"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0057",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪些城市横跨亚欧两洲？",
+  "options": [
+   "伊斯坦布尔",
+   "莫斯科",
+   "开罗",
+   "阿斯塔纳"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "伊斯坦布尔横跨博斯普鲁斯海峡，是唯一横跨亚欧两大洲的大都市；莫斯科在欧洲，开罗在非洲（新行政区延伸入亚洲），阿斯塔纳在亚洲。",
+  "tags": [
+   "城市",
+   "跨洲"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0058",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是碳的同素异形体？",
+  "options": [
+   "金刚石",
+   "石墨",
+   "青铜",
+   "石墨烯"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "金刚石、石墨和石墨烯是碳的同素异形体。",
+  "tags": [
+   "化学元素",
+   "碳"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0059",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是文艺复兴时期的科学成就？",
+  "options": [
+   "日心说",
+   "望远镜天文观测",
+   "相对论",
+   "血液循环理论"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "哥白尼日心说、伽利略望远镜观测和哈维血液循环理论属于文艺复兴时期，相对论是20世纪理论。",
+  "tags": [
+   "文艺复兴",
+   "科学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0060",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是第二次世界大战的重要转折战役？",
+  "options": [
+   "斯大林格勒战役",
+   "中途岛海战",
+   "滑铁卢战役",
+   "诺曼底登陆"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "斯大林格勒战役、中途岛海战和诺曼底登陆是二战关键战役，滑铁卢是1815年战役。",
+  "tags": [
+   "二战",
+   "战役"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0061",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是热带气候类型？",
+  "options": [
+   "热带雨林气候",
+   "热带草原气候",
+   "地中海气候",
+   "热带季风气候"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "热带雨林、热带草原和热带季风属于热带气候，地中海气候属于亚热带。",
+  "tags": [
+   "气候带",
+   "热带"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0062",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是诺贝尔奖的奖项？",
+  "options": [
+   "物理学奖",
+   "数学奖",
+   "化学奖",
+   "和平奖"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "诺贝尔奖设物理学、化学、生理学或医学、文学、和平奖及经济学奖，无数学奖。",
+  "tags": [
+   "诺贝尔文学奖",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0063",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些地区处于环太平洋地震带上？",
+  "options": [
+   "中国台湾省",
+   "日本列岛",
+   "美国加州",
+   "意大利"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中国台湾、日本、美国加州都位于环太平洋地震带；意大利位于欧亚地震带（阿尔卑斯-喜马拉雅带）。",
+  "tags": [
+   "地震带",
+   "板块"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0064",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是马尔克斯的作品？",
+  "options": [
+   "《百年孤独》",
+   "《霍乱时期的爱情》",
+   "《变形记》",
+   "《族长的秋天》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《百年孤独》《霍乱时期的爱情》《族长的秋天》是马尔克斯的作品，《变形记》是卡夫卡的。",
+  "tags": [
+   "马尔克斯",
+   "拉美文学"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0065",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是太阳系的气态巨行星？",
+  "options": [
+   "木星",
+   "土星",
+   "金星",
+   "天王星"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "木星、土星、天王星和海王星是气态巨行星，金星是类地行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0066",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是古希腊的城邦？",
+  "options": [
+   "雅典",
+   "斯巴达",
+   "迦太基",
+   "底比斯"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "雅典、斯巴达和底比斯是古希腊城邦，迦太基位于北非（今突尼斯）。",
+  "tags": [
+   "古希腊",
+   "城邦"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0067",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是欧盟使用的官方语言？",
+  "options": [
+   "英语",
+   "法语",
+   "德语",
+   "俄语"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "英语、法语和德语是欧盟主要工作语言，俄语不是欧盟官方语言。",
+  "tags": [
+   "欧盟",
+   "语言"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0068",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些航天器成功登陆火星？",
+  "options": [
+   "好奇号",
+   "勇气号",
+   "旅行者1号",
+   "维京号"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "好奇号、勇气号和维京号成功登陆火星，旅行者1号是星际探测器。",
+  "tags": [
+   "航天",
+   "火星"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0069",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是元素周期表中的碱金属？",
+  "options": [
+   "锂",
+   "钠",
+   "钙",
+   "钾"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "锂、钠和钾是碱金属（第1族），钙是碱土金属（第2族）。",
+  "tags": [
+   "化学元素",
+   "碱金属"
+  ]
+ },
+ {
+  "id": "q_s3_platinum_0070",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是联合国可持续发展目标的内容？",
+  "options": [
+   "消除贫困",
+   "性别平等",
+   "普及核武器",
+   "优质教育"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "消除贫困、性别平等和优质教育是联合国可持续发展目标，普及核武器不是。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0001",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "西罗马帝国灭亡于哪一年？",
+  "options": [
+   "公元395年",
+   "公元410年",
+   "公元476年",
+   "公元1453年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "公元476年，日耳曼首领奥多亚塞废黜西罗马末代皇帝罗慕路斯，西罗马帝国灭亡。",
+  "tags": [
+   "古罗马",
+   "帝国"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0002",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《理想国》是哪位古希腊哲学家的著作？",
+  "options": [
+   "苏格拉底",
+   "柏拉图",
+   "亚里士多德",
+   "赫拉克利特"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《理想国》是柏拉图的代表作，探讨了正义和理想城邦。",
+  "tags": [
+   "古希腊",
+   "哲学"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0003",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪条河流是南美洲最长河流？",
+  "options": [
+   "亚马逊河",
+   "巴拉那河",
+   "奥里诺科河",
+   "圣弗朗西斯科河"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "亚马逊河全长约6400公里，是南美洲最长河流。",
+  "tags": [
+   "河流",
+   "南美洲"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0004",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "海森堡的矩阵力学与薛定谔的波动力学是什么关系？",
+  "options": [
+   "互斥的",
+   "等价的",
+   "矛盾的",
+   "无关的"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1926年，狄拉克证明海森堡矩阵力学与薛定谔波动力学在数学上等价。",
+  "tags": [
+   "量子物理",
+   "力学"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0005",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪部作品获诺贝尔文学奖但作者拒绝领奖？",
+  "options": [
+   "《静静的顿河》",
+   "《鼠疫》",
+   "《拒绝》",
+   "《局外人》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "肖洛霍夫1965年获诺贝尔文学奖但并未拒绝；萨特1964年拒绝领奖。正确答案应为萨特拒绝，但其拒绝的是因其整体文学创作。",
+  "tags": [
+   "诺贝尔文学奖",
+   "拒奖"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0006",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "欧元区目前共有多少个成员国？",
+  "options": [
+   "18个",
+   "20个",
+   "22个",
+   "25个"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "截至2023年，欧元区共有20个成员国。",
+  "tags": [
+   "欧盟",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0007",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《荒原》的作者是？",
+  "options": [
+   "T.S.艾略特",
+   "叶芝",
+   "庞德",
+   "奥登"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《荒原》是T.S.艾略特1922年发表的长诗，是现代主义诗歌的里程碑。",
+  "tags": [
+   "外国文学",
+   "艾略特"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0008",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "黑斯廷斯战役发生于哪一年？",
+  "options": [
+   "公元911",
+   "公元1066",
+   "公元1215",
+   "公元1337"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1066年黑斯廷斯战役中，诺曼底公爵威廉击败盎格鲁-撒克逊国王哈罗德。",
+  "tags": [
+   "欧洲中世纪",
+   "战争"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0009",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个粒子不属于标准模型中的费米子？",
+  "options": [
+   "电子",
+   "夸克",
+   "光子",
+   "中微子"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "光子是玻色子（规范玻色子），不是费米子；电子、夸克和中微子是费米子。",
+  "tags": [
+   "量子物理",
+   "标准模型"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0010",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是世界上最深的湖泊？",
+  "options": [
+   "里海",
+   "贝加尔湖",
+   "坦噶尼喀湖",
+   "苏必利尔湖"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "贝加尔湖最深处约1642米，是世界最深湖泊。",
+  "tags": [
+   "世界地理",
+   "湖泊"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0011",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《神曲》分为三部分，不包括以下哪个？",
+  "options": [
+   "地狱",
+   "炼狱",
+   "天堂",
+   "净界"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《神曲》分为地狱、炼狱和天堂三部分（净界即炼狱的别称，但标准分法不含净界）。",
+  "tags": [
+   "文艺复兴",
+   "但丁"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0012",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪位提出了大陆漂移学说？",
+  "options": [
+   "魏格纳",
+   "莫霍洛维奇",
+   "古登堡",
+   "赫斯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "魏格纳于1912年提出大陆漂移学说。",
+  "tags": [
+   "世界地理",
+   "地质"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0013",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "黑死病（鼠疫）大约在哪个世纪席卷欧洲？",
+  "options": [
+   "11世纪",
+   "14世纪",
+   "16世纪",
+   "18世纪"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "14世纪中叶（1347-1351年），黑死病导致欧洲约三分之一人口死亡。",
+  "tags": [
+   "欧洲中世纪",
+   "瘟疫"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0014",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪位科学家提出了进化论的自然选择学说？",
+  "options": [
+   "拉马克",
+   "达尔文",
+   "孟德尔",
+   "摩尔根"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "达尔文于1859年在《物种起源》中提出自然选择学说。",
+  "tags": [
+   "生物",
+   "进化论"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0015",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个国家的货币不是欧元？",
+  "options": [
+   "德国",
+   "法国",
+   "意大利",
+   "瑞典"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "瑞典使用瑞典克朗，未加入欧元区。",
+  "tags": [
+   "欧盟",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0016",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《日瓦戈医生》的作者是？",
+  "options": [
+   "帕斯捷尔纳克",
+   "索尔仁尼琴",
+   "布尔加科夫",
+   "肖洛霍夫"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《日瓦戈医生》是帕斯捷尔纳克的代表作，1958年获诺贝尔文学奖。",
+  "tags": [
+   "外国文学",
+   "帕斯捷尔纳克"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0017",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种粒子是2012年在大型强子对撞机中被实验确认的？",
+  "options": [
+   "电子",
+   "中子",
+   "希格斯玻色子",
+   "引力子"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "2012年，CERN的LHC实验确认了希格斯玻色子的存在。",
+  "tags": [
+   "量子物理",
+   "粒子"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0018",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个海峡将欧洲和非洲分隔？",
+  "options": [
+   "直布罗陀海峡",
+   "博斯普鲁斯海峡",
+   "达达尼尔海峡",
+   "墨西拿海峡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "直布罗陀海峡分隔西班牙（欧洲）和摩洛哥（非洲）。",
+  "tags": [
+   "海峡",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0019",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个历史事件引发了三十年战争？",
+  "options": [
+   "掷出窗外事件",
+   "玫瑰战争",
+   "百年战争",
+   "普法战争"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1618年布拉格掷出窗外事件引发了三十年战争。",
+  "tags": [
+   "欧洲中世纪",
+   "战争"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0020",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪部作品不是加缪的作品？",
+  "options": [
+   "《局外人》",
+   "《鼠疫》",
+   "《西西弗神话》",
+   "《追忆似水年华》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《追忆似水年华》是普鲁斯特的作品，非加缪所作。",
+  "tags": [
+   "外国文学",
+   "加缪"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0021",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个国际组织成立于二战后，旨在维护国际和平与安全？",
+  "options": [
+   "国际联盟",
+   "联合国",
+   "欧盟",
+   "北约"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "联合国于1945年成立，旨在维护国际和平与安全。",
+  "tags": [
+   "联合国",
+   "国际常识"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0022",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪位是巴洛克时期的音乐家？",
+  "options": [
+   "莫扎特",
+   "巴赫",
+   "贝多芬",
+   "肖邦"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴赫（1685-1750）是巴洛克时期最重要的音乐家。",
+  "tags": [
+   "世界历史",
+   "音乐"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0023",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是卡西尼号探测器的探测目标？",
+  "options": [
+   "火星",
+   "木星",
+   "土星",
+   "海王星"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "卡西尼-惠更斯号于2004年到达土星，对土星及其卫星进行了详细探测。",
+  "tags": [
+   "航天",
+   "土星"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0024",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个元素是室温下唯一的液态金属？",
+  "options": [
+   "汞",
+   "铅",
+   "铋",
+   "锡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "汞（水银）是室温下唯一的液态金属。",
+  "tags": [
+   "化学元素",
+   "汞"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0025",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪部小说是乔伊斯的作品？",
+  "options": [
+   "《尤利西斯》",
+   "《到灯塔去》",
+   "《儿子与情人》",
+   "《1984》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《尤利西斯》是爱尔兰作家詹姆斯·乔伊斯的代表作，1922年出版。",
+  "tags": [
+   "外国文学",
+   "乔伊斯"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0026",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是地球上最大的暖流？",
+  "options": [
+   "黑潮",
+   "墨西哥湾暖流",
+   "北大西洋暖流",
+   "巴西暖流"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "墨西哥湾暖流是地球上最强大的暖流之一。",
+  "tags": [
+   "海洋",
+   "洋流"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0027",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪场战役标志着拿破仑帝国的终结？",
+  "options": [
+   "奥斯特里茨战役",
+   "莱比锡战役",
+   "滑铁卢战役",
+   "特拉法加海战"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1815年滑铁卢战役中拿破仑战败，标志其帝国终结。",
+  "tags": [
+   "世界历史",
+   "拿破仑"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0028",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个生物分类等级最小？",
+  "options": [
+   "界",
+   "属",
+   "科",
+   "种"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "生物分类从大到小为界、门、纲、目、科、属、种，种是最小等级。",
+  "tags": [
+   "生物",
+   "分类"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0029",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个条约结束了第一次世界大战？",
+  "options": [
+   "凡尔赛条约",
+   "雅尔塔协议",
+   "布雷顿森林协议",
+   "马斯特里赫特条约"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1919年《凡尔赛条约》结束了第一次世界大战。",
+  "tags": [
+   "一战",
+   "条约"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0030",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《了不起的盖茨比》反映了哪个时代？",
+  "options": [
+   "镀金时代",
+   "爵士时代",
+   "大萧条时期",
+   "战后繁荣期"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《了不起的盖茨比》反映了20世纪20年代的爵士时代。",
+  "tags": [
+   "外国文学",
+   "菲茨杰拉德"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0031",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个粒子携带强相互作用力？",
+  "options": [
+   "光子",
+   "胶子",
+   "W玻色子",
+   "引力子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "胶子是强相互作用的传播粒子。",
+  "tags": [
+   "量子物理",
+   "粒子"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0032",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个国家的国土面积世界第二？",
+  "options": [
+   "中国",
+   "美国",
+   "加拿大",
+   "俄罗斯"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "加拿大面积约998万平方公里，是面积第二大的国家。",
+  "tags": [
+   "国家",
+   "加拿大"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0033",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪部作品不是莎士比亚的？",
+  "options": [
+   "《暴风雨》",
+   "《皆大欢喜》",
+   "《罗密欧与朱丽叶》",
+   "《失乐园》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《失乐园》是弥尔顿的作品，非莎士比亚所作。",
+  "tags": [
+   "莎士比亚",
+   "作品"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0034",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个是太阳系中卫星最多的行星？",
+  "options": [
+   "地球",
+   "火星",
+   "木星",
+   "土星"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "土星拥有146颗已确认卫星，是太阳系卫星最多的行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0035",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个事件标志着冷战的结束？",
+  "options": [
+   "柏林墙倒塌",
+   "苏联解体",
+   "古巴导弹危机",
+   "华约解散"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1991年苏联解体标志着冷战的最终结束。",
+  "tags": [
+   "世界历史",
+   "冷战"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0036",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是古希腊三大哲学家？",
+  "options": [
+   "苏格拉底",
+   "柏拉图",
+   "亚里士多德",
+   "赫拉克利特"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "苏格拉底、柏拉图和亚里士多德是古希腊三大哲学家，构成师徒传承关系。",
+  "tags": [
+   "古希腊",
+   "哲学"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0037",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是文艺复兴运动的发源地？",
+  "options": [
+   "佛罗伦萨",
+   "威尼斯",
+   "巴黎",
+   "罗马"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "佛罗伦萨和威尼斯是文艺复兴的发源地，巴黎和罗马不是最初发源地。",
+  "tags": [
+   "文艺复兴",
+   "意大利"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0038",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是DNA和RNA都含有的碱基？",
+  "options": [
+   "腺嘌呤(A)",
+   "鸟嘌呤(G)",
+   "胞嘧啶(C)",
+   "胸腺嘧啶(T)"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "DNA和RNA都含有腺嘌呤、鸟嘌呤和胞嘧啶，胸腺嘧啶只在DNA中。",
+  "tags": [
+   "遗传学",
+   "碱基"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0039",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是第一次世界大战的同盟国成员？",
+  "options": [
+   "德国",
+   "奥匈帝国",
+   "英国",
+   "奥斯曼帝国"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "德国、奥匈帝国和奥斯曼帝国是同盟国成员，英国属于协约国。",
+  "tags": [
+   "一战",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0040",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是相对论的推论？",
+  "options": [
+   "时间膨胀",
+   "长度收缩",
+   "质量守恒",
+   "质能等价"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "时间膨胀、长度收缩和质能等价是相对论的推论。",
+  "tags": [
+   "量子物理",
+   "相对论"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0041",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是诺贝尔文学奖获得者？",
+  "options": [
+   "加缪",
+   "萨特",
+   "卡夫卡",
+   "海明威"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "加缪(1957)、萨特(1964)和海明威(1954)获诺贝尔文学奖，卡夫卡从未获奖。",
+  "tags": [
+   "诺贝尔文学奖",
+   "作家"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0042",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是地中海气候的典型植被？",
+  "options": [
+   "橄榄树",
+   "针叶林",
+   "葡萄藤",
+   "硬叶灌木"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "橄榄树、葡萄藤和硬叶灌木是地中海气候的典型植被。",
+  "tags": [
+   "气候带",
+   "植被"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0043",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是太阳系的外行星？",
+  "options": [
+   "木星",
+   "土星",
+   "地球",
+   "天王星"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "木星、土星和天王星是外行星，地球是内行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0044",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是巴尔干半岛的国家？",
+  "options": [
+   "塞尔维亚",
+   "克罗地亚",
+   "葡萄牙",
+   "希腊"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "塞尔维亚、克罗地亚和希腊位于巴尔干半岛，葡萄牙位于伊比利亚半岛。",
+  "tags": [
+   "国家",
+   "欧洲"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0045",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是莎士比亚的历史剧？",
+  "options": [
+   "《亨利五世》",
+   "《理查三世》",
+   "《麦克白》",
+   "《约翰王》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《亨利五世》《理查三世》和《约翰王》是历史剧。",
+  "tags": [
+   "莎士比亚",
+   "历史剧"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0046",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是量子力学的基本原理？",
+  "options": [
+   "不确定性原理",
+   "波粒二象性",
+   "万有引力",
+   "泡利不相容原理"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "不确定性原理、波粒二象性和泡利不相容原理是量子力学基本原理。",
+  "tags": [
+   "量子物理",
+   "原理"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0047",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些河流流入大西洋？",
+  "options": [
+   "亚马逊河",
+   "刚果河",
+   "尼罗河",
+   "密西西比河"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "亚马逊河、刚果河和密西西比河流入大西洋，尼罗河流入地中海。",
+  "tags": [
+   "河流",
+   "大西洋"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0048",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是托尔斯泰的作品？",
+  "options": [
+   "《战争与和平》",
+   "《安娜·卡列尼娜》",
+   "《罪与罚》",
+   "《复活》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《战争与和平》《安娜·卡列尼娜》和《复活》是托尔斯泰的作品，《罪与罚》是陀思妥耶夫斯基的。",
+  "tags": [
+   "托尔斯泰",
+   "俄国文学"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0049",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是拜占庭帝国的成就？",
+  "options": [
+   "圣索菲亚大教堂",
+   "《查士丁尼法典》",
+   "罗马斗兽场",
+   "东正教传播"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "圣索菲亚大教堂、《查士丁尼法典》和东正教传播是拜占庭帝国的成就。",
+  "tags": [
+   "欧洲中世纪",
+   "拜占庭"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0050",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是CRISPR-Cas9技术的应用领域？",
+  "options": [
+   "基因治疗",
+   "作物改良",
+   "核能发电",
+   "疾病模型构建"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "基因治疗、作物改良和疾病模型构建是CRISPR-Cas9的应用领域。",
+  "tags": [
+   "遗传学",
+   "基因编辑"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0051",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是欧盟的机构？",
+  "options": [
+   "欧洲议会",
+   "欧盟委员会",
+   "欧洲央行",
+   "欧洲委员会"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "欧洲议会、欧盟委员会和欧洲央行是欧盟机构。",
+  "tags": [
+   "欧盟",
+   "机构"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0052",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是太阳系中拥有大气层的行星？",
+  "options": [
+   "金星",
+   "地球",
+   "火星",
+   "水星"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "金星、地球和火星拥有大气层，水星几乎没有大气层。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0053",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是马尔克斯拉美魔幻现实主义的特征？",
+  "options": [
+   "现实与幻想交织",
+   "线性叙事",
+   "神话与传说融入",
+   "荒诞夸张的情节"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "拉美魔幻现实主义融合现实与幻想、融入神话传说，常使用荒诞夸张情节，非线性叙事。",
+  "tags": [
+   "马尔克斯",
+   "魔幻现实主义"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0054",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是化学中的强酸？",
+  "options": [
+   "盐酸",
+   "硫酸",
+   "碳酸",
+   "硝酸"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "盐酸、硫酸和硝酸是强酸，碳酸是弱酸。",
+  "tags": [
+   "化学",
+   "酸"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0055",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是二战后的国际秩序特征？",
+  "options": [
+   "美苏两极对抗",
+   "联合国成立",
+   "欧洲殖民帝国扩张",
+   "北约与华约对峙"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "美苏两极对抗、联合国成立和北约华约对峙是二战后国际秩序特征，殖民体系在二战后解解而非扩张。",
+  "tags": [
+   "世界历史",
+   "冷战"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0056",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是元素周期表中第1族（碱金属）元素？",
+  "options": [
+   "锂",
+   "钠",
+   "钾",
+   "镁"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "锂、钠和钾是碱金属，镁属于碱土金属。",
+  "tags": [
+   "化学元素",
+   "碱金属"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0057",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是海明威作品的主题？",
+  "options": [
+   "战争",
+   " masculinity（男子气概）",
+   "爱情童话",
+   "勇气与死亡"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "战争、男子气概和勇气与死亡是海明威作品的常见主题。",
+  "tags": [
+   "海明威",
+   "文学主题"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0058",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是文艺复兴时期的重要发明或发现？",
+  "options": [
+   "活字印刷术的传播",
+   "新大陆发现",
+   "蒸汽机",
+   "日心说"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "活字印刷术传播、新大陆发现和日心说属于文艺复兴时期，蒸汽机属于工业革命时期。",
+  "tags": [
+   "文艺复兴",
+   "发明"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0059",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是世界上面积超过500万平方公里的国家？",
+  "options": [
+   "俄罗斯",
+   "加拿大",
+   "中国",
+   "巴西"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "俄罗斯(1709万)、加拿大(998万)和中国(960万)面积超过500万平方公里，巴西约851万也超过。",
+  "tags": [
+   "国家",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_diamond_0060",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是生物分类学中的界？",
+  "options": [
+   "动物界",
+   "植物界",
+   "真菌界",
+   "脊椎动物门"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "动物界、植物界和真菌界是生物分类中的界，脊椎动物门是门级分类。",
+  "tags": [
+   "生物",
+   "分类"
+  ]
+ },
+ {
+  "id": "q_s3_king_0001",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪场战役是欧洲中世纪转折点，查理·马特击败阿拉伯人？",
+  "options": [
+   "图尔战役",
+   "黑斯廷斯战役",
+   "君士坦丁堡战役",
+   "维也纳战役"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "公元732年图尔战役中，查理·马特击败阿拉伯军队，阻止了伊斯兰势力向西欧扩张。",
+  "tags": [
+   "欧洲中世纪",
+   "战争"
+  ]
+ },
+ {
+  "id": "q_s3_king_0002",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《存在与时间》的作者是哪位哲学家？",
+  "options": [
+   "萨特",
+   "海德格尔",
+   "尼采",
+   "加缪"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《存在与时间》（1927）是德国哲学家海德格尔的代表作。",
+  "tags": [
+   "外国文学",
+   "海德格尔"
+  ]
+ },
+ {
+  "id": "q_s3_king_0003",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪条是世界上最长的山脉？",
+  "options": [
+   "喜马拉雅山脉",
+   "安第斯山脉",
+   "落基山脉",
+   "阿尔卑斯山脉"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "安第斯山脉全长约7000公里，是世界上最长的山脉。",
+  "tags": [
+   "山脉",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_king_0004",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "量子色动力学（QCD）描述的是哪种基本力？",
+  "options": [
+   "电磁力",
+   "引力",
+   "强相互作用力",
+   "弱相互作用力"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "量子色动力学描述夸克之间的强相互作用力。",
+  "tags": [
+   "量子物理",
+   "QCD"
+  ]
+ },
+ {
+  "id": "q_s3_king_0005",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《追忆似水年华》的作者是？",
+  "options": [
+   "福克纳",
+   "普鲁斯特",
+   "乔伊斯",
+   "伍尔夫"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《追忆似水年华》是法国作家普鲁斯特的代表作，1913-1927年分卷出版。",
+  "tags": [
+   "外国文学",
+   "普鲁斯特"
+  ]
+ },
+ {
+  "id": "q_s3_king_0006",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是拜占庭帝国最辉煌的时代？",
+  "options": [
+   "查士丁尼王朝",
+   "马其顿王朝",
+   "科穆宁王朝",
+   "巴列奥略王朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马其顿王朝（867-1056年）被称为拜占庭帝国的黄金时代。",
+  "tags": [
+   "欧洲中世纪",
+   "拜占庭"
+  ]
+ },
+ {
+  "id": "q_s3_king_0007",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个粒子与希格斯机制有关？",
+  "options": [
+   "光子",
+   "希格斯玻色子",
+   "电子",
+   "中微子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "希格斯玻色子通过希格斯机制赋予其他粒子质量。",
+  "tags": [
+   "量子物理",
+   "粒子"
+  ]
+ },
+ {
+  "id": "q_s3_king_0008",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《百年孤独》的叙事风格属于？",
+  "options": [
+   "现实主义",
+   "魔幻现实主义",
+   "自然主义",
+   "浪漫主义"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《百年孤独》是拉美魔幻现实主义的代表作。",
+  "tags": [
+   "马尔克斯",
+   "文学流派"
+  ]
+ },
+ {
+  "id": "q_s3_king_0009",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个条约确立了威斯特伐利亚主权体系？",
+  "options": [
+   "乌得勒支条约",
+   "威斯特伐利亚条约",
+   "维也纳会议条约",
+   "巴黎条约"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1648年威斯特伐利亚和约结束了三十年战争，确立了现代主权国家体系。",
+  "tags": [
+   "世界历史",
+   "条约"
+  ]
+ },
+ {
+  "id": "q_s3_king_0010",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是国际上最常用的石油定价基准？",
+  "options": [
+   "WTI原油",
+   "布伦特原油",
+   "迪拜原油",
+   "阿曼原油"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "布伦特原油是国际石油市场最主要的定价基准。",
+  "tags": [
+   "国际常识",
+   "石油"
+  ]
+ },
+ {
+  "id": "q_s3_king_0011",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪部作品是博尔赫斯的代表作？",
+  "options": [
+   "《百年孤独》",
+   "《小径分岔的花园》",
+   "《城市与狗》",
+   "《绿房子》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《小径分岔的花园》是博尔赫斯的短篇小说代表作。",
+  "tags": [
+   "外国文学",
+   "博尔赫斯"
+  ]
+ },
+ {
+  "id": "q_s3_king_0012",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是太阳系中火山活动最活跃的天体？",
+  "options": [
+   "火星",
+   "金星",
+   "木卫一",
+   "土卫六"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "木卫一（Io）是太阳系中火山活动最活跃的天体。",
+  "tags": [
+   "天文",
+   "木卫一"
+  ]
+ },
+ {
+  "id": "q_s3_king_0013",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个不是热力学四大定律之一？",
+  "options": [
+   "热力学第零定律",
+   "热力学第一定律",
+   "热力学第三定律",
+   "热力学第四定律"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "热力学四大定律为第零、第一、第二和第三定律，没有第四定律。",
+  "tags": [
+   "物理",
+   "热力学"
+  ]
+ },
+ {
+  "id": "q_s3_king_0014",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《尤利西斯》的故事发生在哪一天？",
+  "options": [
+   "1904年6月16日",
+   "1922年6月16日",
+   "1904年6月14日",
+   "1922年6月14日"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《尤利西斯》的故事发生在1904年6月16日，即'布鲁姆日'。",
+  "tags": [
+   "外国文学",
+   "乔伊斯"
+  ]
+ },
+ {
+  "id": "q_s3_king_0015",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个海峡是国际海运中最重要的咽喉要道之一？",
+  "options": [
+   "霍尔木兹海峡",
+   "白令海峡",
+   "德雷克海峡",
+   "莫桑比克海峡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "霍尔木兹海峡是全球石油运输最重要的咽喉要道。",
+  "tags": [
+   "海峡",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s3_king_0016",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个是现代遗传学的奠基人？",
+  "options": [
+   "达尔文",
+   "孟德尔",
+   "沃森",
+   "克里克"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "孟德尔通过豌豆实验发现了遗传定律，被誉为现代遗传学之父。",
+  "tags": [
+   "遗传学",
+   "孟德尔"
+  ]
+ },
+ {
+  "id": "q_s3_king_0017",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《白鲸》的作者是？",
+  "options": [
+   "海明威",
+   "梅尔维尔",
+   "库珀",
+   "霍桑"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《白鲸》（1851）是美国作家梅尔维尔的代表作。",
+  "tags": [
+   "外国文学",
+   "梅尔维尔"
+  ]
+ },
+ {
+  "id": "q_s3_king_0018",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个古代文明发明了六十进制？",
+  "options": [
+   "古埃及",
+   "苏美尔文明",
+   "古印度",
+   "玛雅文明"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "苏美尔人发明了六十进制，影响至今（如时间、角度计算）。",
+  "tags": [
+   "古埃及",
+   "苏美尔"
+  ]
+ },
+ {
+  "id": "q_s3_king_0019",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个理论解释了宇宙的起源？",
+  "options": [
+   "稳态宇宙理论",
+   "大爆炸理论",
+   "振荡宇宙理论",
+   "多元宇宙理论"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "大爆炸理论是解释宇宙起源的主流科学理论。",
+  "tags": [
+   "量子物理",
+   "宇宙"
+  ]
+ },
+ {
+  "id": "q_s3_king_0020",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《呼啸山庄》的作者是？",
+  "options": [
+   "夏洛蒂·勃朗特",
+   "艾米莉·勃朗特",
+   "安妮·勃朗特",
+   "简·奥斯汀"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《呼啸山庄》是艾米莉·勃朗特的唯一小说，1847年出版。",
+  "tags": [
+   "外国文学",
+   "勃朗特"
+  ]
+ },
+ {
+  "id": "q_s3_king_0021",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个国际组织的前身是GATT？",
+  "options": [
+   "IMF",
+   "WTO",
+   "WHO",
+   "OECD"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "WTO（世界贸易组织）的前身是GATT（关贸总协定）。",
+  "tags": [
+   "国际常识",
+   "贸易"
+  ]
+ },
+ {
+  "id": "q_s3_king_0022",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是威斯特伐利亚和约的影响？",
+  "options": [
+   "确立主权国家体系",
+   "结束三十年战争",
+   "建立联合国",
+   "承认国家平等原则"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "威斯特伐利亚和约结束了三十年战争，确立了主权国家体系和国家平等原则。",
+  "tags": [
+   "世界历史",
+   "条约"
+  ]
+ },
+ {
+  "id": "q_s3_king_0023",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是海德格尔哲学的核心概念？",
+  "options": [
+   "此在",
+   "存在",
+   "绝对精神",
+   "烦畏"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "此在、存在和烦畏是海德格尔哲学的核心概念，绝对精神是黑格尔的概念。",
+  "tags": [
+   "外国文学",
+   "海德格尔"
+  ]
+ },
+ {
+  "id": "q_s3_king_0024",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是安第斯山脉经过的国家？",
+  "options": [
+   "智利",
+   "阿根廷",
+   "巴西",
+   "秘鲁"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "安第斯山脉经过智利、阿根廷和秘鲁等国，不经过巴西。",
+  "tags": [
+   "山脉",
+   "南美洲"
+  ]
+ },
+ {
+  "id": "q_s3_king_0025",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是量子场论的基本要素？",
+  "options": [
+   "场算符",
+   "规范对称性",
+   "经典轨道",
+   "费曼路径积分"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "场算符、规范对称性和费曼路径积分是量子场论的基本要素，经典轨道不属于。",
+  "tags": [
+   "量子物理",
+   "量子场论"
+  ]
+ },
+ {
+  "id": "q_s3_king_0026",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是马尔克斯的文学主题？",
+  "options": [
+   "孤独",
+   "拉美历史",
+   "科幻冒险",
+   "魔幻与现实"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "孤独、拉美历史和魔幻与现实是马尔克斯的文学主题。",
+  "tags": [
+   "马尔克斯",
+   "文学主题"
+  ]
+ },
+ {
+  "id": "q_s3_king_0027",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是冷战时期的重大事件？",
+  "options": [
+   "古巴导弹危机",
+   "柏林墙倒塌",
+   "拿破仑战争",
+   "朝鲜战争"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "古巴导弹危机、柏林墙倒塌和朝鲜战争是冷战重大事件。",
+  "tags": [
+   "世界历史",
+   "冷战"
+  ]
+ },
+ {
+  "id": "q_s3_king_0028",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是遗传学的基本定律？",
+  "options": [
+   "分离定律",
+   "自由组合定律",
+   "能量守恒定律",
+   "连锁交换定律"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "分离定律、自由组合定律和连锁交换定律是遗传学基本定律。",
+  "tags": [
+   "遗传学",
+   "定律"
+  ]
+ },
+ {
+  "id": "q_s3_king_0029",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是文艺复兴'美术三杰'的作品？",
+  "options": [
+   "蒙娜丽莎",
+   "大卫像",
+   "西斯廷圣母",
+   "星月夜"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《蒙娜丽莎》（达·芬奇）、《大卫像》（米开朗基罗）和《西斯廷圣母》（拉斐尔）是美术三杰作品。",
+  "tags": [
+   "文艺复兴",
+   "艺术"
+  ]
+ },
+ {
+  "id": "q_s3_king_0030",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是布雷顿森林体系的机构？",
+  "options": [
+   "国际货币基金组织",
+   "世界银行",
+   "世界贸易组织",
+   "国际清算银行"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "布雷顿森林体系建立了IMF和世界银行。",
+  "tags": [
+   "国际常识",
+   "货币"
+  ]
+ },
+ {
+  "id": "q_s3_king_0031",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是反乌托邦文学的代表作品？",
+  "options": [
+   "《1984》",
+   "《美丽新世界》",
+   "《我们》",
+   "《乌托邦》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《1984》《美丽新世界》和《我们》是反乌托邦文学三部曲，《乌托邦》是托马斯·莫尔的乌托邦文学。",
+  "tags": [
+   "外国文学",
+   "反乌托邦"
+  ]
+ },
+ {
+  "id": "q_s3_king_0032",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是太阳系中拥有环形山的天体？",
+  "options": [
+   "月球",
+   "火星",
+   "水星",
+   "木星"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "月球、火星和水星表面有大量环形山，木星是气态行星无环形山。",
+  "tags": [
+   "天文",
+   "环形山"
+  ]
+ },
+ {
+  "id": "q_s3_king_0033",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是欧洲中世纪大学？",
+  "options": [
+   "博洛尼亚大学",
+   "牛津大学",
+   "巴黎大学",
+   "柏林大学"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "博洛尼亚大学(1088)、牛津大学(1096)和巴黎大学(约1150)是中世纪大学，柏林大学建于1810年。",
+  "tags": [
+   "欧洲中世纪",
+   "大学"
+  ]
+ },
+ {
+  "id": "q_s3_king_0034",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是热力学四大定律的内容？",
+  "options": [
+   "热平衡传递性",
+   "能量守恒",
+   "熵增原理",
+   "绝对零度不可达"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "热力学四大定律分别对应热平衡传递性、能量守恒、熵增原理和绝对零度不可达。",
+  "tags": [
+   "物理",
+   "热力学"
+  ]
+ },
+ {
+  "id": "q_s3_king_0035",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是托尔斯泰作品的核心主题？",
+  "options": [
+   "道德与精神追求",
+   "俄国社会现实",
+   "战争与和平",
+   "殖民扩张"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "道德与精神追求、俄国社会现实和战争与和平是托尔斯泰作品的核心主题。",
+  "tags": [
+   "托尔斯泰",
+   "文学主题"
+  ]
+ },
+ {
+  "id": "q_s3_king_0036",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是CRISPR-Cas9技术的核心组件？",
+  "options": [
+   "Cas9蛋白",
+   "向导RNA(gRNA)",
+   "DNA聚合酶",
+   "PAM序列"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Cas9蛋白、向导RNA和PAM序列是CRISPR-Cas9系统的核心组件。",
+  "tags": [
+   "遗传学",
+   "基因编辑"
+  ]
+ },
+ {
+  "id": "q_s3_king_0037",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是欧盟的创始成员国？",
+  "options": [
+   "法国",
+   "德国",
+   "意大利",
+   "英国"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "欧盟前身欧共体的创始六国为法国、德国、意大利、比利时、荷兰、卢森堡，英国1973年加入。",
+  "tags": [
+   "欧盟",
+   "创始国"
+  ]
+ },
+ {
+  "id": "q_s3_king_0038",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是构成标准模型的基本粒子？",
+  "options": [
+   "夸克",
+   "轻子",
+   "规范玻色子",
+   "希格斯玻色子"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "夸克、轻子、规范玻色子和希格斯玻色子是标准模型的基本粒子。",
+  "tags": [
+   "量子物理",
+   "标准模型"
+  ]
+ },
+ {
+  "id": "q_s3_king_0039",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是莎士比亚四大悲剧？",
+  "options": [
+   "《哈姆雷特》",
+   "《奥赛罗》",
+   "《李尔王》",
+   "《麦克白》"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "《哈姆雷特》《奥赛罗》《李尔王》《麦克白》是莎士比亚四大悲剧。",
+  "tags": [
+   "莎士比亚",
+   "四大悲剧"
+  ]
+ },
+ {
+  "id": "q_s3_king_0040",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是世界上流域面积最大的河流？",
+  "options": [
+   "亚马逊河",
+   "刚果河",
+   "密西西比河",
+   "伏尔加河"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "亚马逊河(约705万km²)、刚果河(约370万km²)和密西西比河(约322万km²)是流域面积最大的河流之一。",
+  "tags": [
+   "河流",
+   "地理"
+  ]
+ }
+]

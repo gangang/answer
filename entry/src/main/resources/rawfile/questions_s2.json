@@ -1,0 +1,6653 @@
+[
+ {
+  "id": "q_s2_bronze_0001",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "《西游记》中去西天取经的唐僧俗名是什么？",
+  "options": [
+   "陈玄奘",
+   "江流儿",
+   "唐三藏",
+   "陈祎"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "唐僧法号玄奘，俗家姓陈，名祎（yī），是唐代著名高僧。",
+  "tags": [
+   "西游记",
+   "佛教"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0002",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "秦始皇是中国的第一位皇帝。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "公元前221年秦王嬴政统一六国后自称\"始皇帝\"，是中国历史上第一位使用\"皇帝\"称号的君主。",
+  "tags": [
+   "秦朝",
+   "皇帝"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0003",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "水在标准大气压下的沸点是100摄氏度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "在标准大气压（101.325千帕）下，纯水加热到100℃时会沸腾。海拔越高气压越低，沸点也会降低。",
+  "tags": [
+   "物理",
+   "沸点"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0004",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "一周有168个小时。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "一周有7天，每天24小时，7×24=168小时，所以该说法正确。",
+  "tags": [
+   "算术"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0005",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "珠穆朗玛峰是世界第一高峰。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "珠穆朗玛峰海拔8848.86米，是地球上海拔最高的山峰，位于中国与尼泊尔边境。",
+  "tags": [
+   "山峰",
+   "喜马拉雅"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0006",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "红绿灯中，哪个颜色的灯表示\"禁止通行\"？",
+  "options": [
+   "绿灯",
+   "黄灯",
+   "红灯",
+   "蓝灯"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "交通规则中红灯停、绿灯行、黄灯亮时需要减速，红灯表示禁止通行。",
+  "tags": [
+   "交通常识"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0007",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "米老鼠是迪士尼创作的经典动画形象。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "米老鼠由华特·迪士尼和乌布·伊沃克斯于1928年创作，是迪士尼公司的标志性形象。",
+  "tags": [
+   "动画",
+   "迪士尼"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0008",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "彩虹通常有几种颜色？",
+  "options": [
+   "5种",
+   "6种",
+   "7种",
+   "9种"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "彩虹按顺序为红、橙、黄、绿、蓝、靛、紫七色，即常说的\"七色彩虹\"。",
+  "tags": [
+   "光学",
+   "自然现象"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0009",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "\"欲穷千里目，更上一层楼\"出自王之涣的《登鹳雀楼》。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "这两句诗出自盛唐诗人王之涣的《登鹳雀楼》，全诗为\"白日依山尽，黄河入海流。欲穷千里目，更上一层楼。\"",
+  "tags": [
+   "唐诗",
+   "登鹳雀楼"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0010",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "一个正方形有4条相等的边。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正方形的定义就是四条边长度相等、四个角都是直角的四边形。",
+  "tags": [
+   "几何"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0011",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国的\"国宝\"大熊猫主要分布在哪个省？",
+  "options": [
+   "云南省",
+   "四川省",
+   "贵州省",
+   "陕西省"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "大熊猫主要栖息在四川、陕西和甘肃的山区，其中四川省是最主要的分布区，卧龙自然保护区就在四川。",
+  "tags": [
+   "大熊猫",
+   "四川"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0012",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国的首都是哪座城市？",
+  "options": [
+   "上海",
+   "广州",
+   "北京",
+   "深圳"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "北京是中华人民共和国的首都，也是全国的政治、文化中心。",
+  "tags": [
+   "中国地理"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0013",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "动画片《熊出没》中，两头狗熊的名字分别是什么？",
+  "options": [
+   "熊大和熊二",
+   "大熊和小熊",
+   "棕熊和黑熊",
+   "熊哥和熊弟"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《熊出没》主角是熊大、熊二两兄弟，与伐木工光头强之间发生许多有趣的故事。",
+  "tags": [
+   "动画",
+   "熊出没"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0014",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "人的正常体温大约是37摄氏度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人体正常体温一般在36.1℃~37.2℃之间，平均约为37℃，常以腋下温度衡量。",
+  "tags": [
+   "医学",
+   "体温"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0015",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "植物通过光合作用释放氧气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "植物利用光能将二氧化碳和水转化为有机物，同时释放氧气，这是大气氧气的重要来源。",
+  "tags": [
+   "植物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0016",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "\"谁知盘中餐，粒粒皆辛苦\"出自哪首诗？",
+  "options": [
+   "《静夜思》",
+   "《悯农》",
+   "《春晓》",
+   "《咏鹅》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自唐代李绅的《悯农》，提醒人们珍惜粮食、尊重劳动。",
+  "tags": [
+   "唐诗",
+   "悯农"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0017",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "10的一半是5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "10÷2=5，所以\"10的一半是5\"这个说法是正确的。",
+  "tags": [
+   "算术"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0018",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "端午节吃粽子是为了纪念屈原。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "相传屈原投江后，百姓为防止鱼虾啃食其身体而向江中投米团，后来演变成端午节吃粽子的习俗。",
+  "tags": [
+   "端午节",
+   "屈原"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0019",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "长江是中国最长的河流。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "长江全长约6300公里，是中国第一长河、世界第三长河，发源于青藏高原，注入东海。",
+  "tags": [
+   "河流",
+   "长江"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0020",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "《西游记》共有100回。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "吴承恩的《西游记》为章回体小说，通行本共一百回，讲述唐僧师徒西天取经的故事。",
+  "tags": [
+   "西游记",
+   "四大名著"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0021",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "太阳从哪个方向升起？",
+  "options": [
+   "西方",
+   "南方",
+   "东方",
+   "北方"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "地球自西向东自转，因此在地球上看到太阳从东边升起、西边落下。",
+  "tags": [
+   "天文",
+   "地球自转"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0022",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "拨打哪个电话号码可以呼叫救护车急救？",
+  "options": [
+   "110",
+   "119",
+   "120",
+   "122"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "120是医疗急救电话，110是报警电话，119是火警电话，122是交通事故报警电话。",
+  "tags": [
+   "急救安全"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0023",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "《三字经》的开头是\"人之初，性本善\"。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《三字经》是传统启蒙读物，开篇即\"人之初，性本善。性相近，习相远。\"",
+  "tags": [
+   "三字经",
+   "启蒙"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0024",
+  "stage": "bronze",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "三角形内角和是180度。",
+  "answer": [
+   0
+  ],
+  "explanation": "在欧几里得几何中，任何三角形的三个内角之和都等于180度。",
+  "tags": [
+   "几何",
+   "内角和"
+  ],
+  "options": [
+   "对",
+   "错"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0025",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "动画片《喜羊羊与灰太狼》中，灰太狼的老婆叫什么？",
+  "options": [
+   "红太狼",
+   "黄太狼",
+   "粉太狼",
+   "白太狼"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "红太狼是灰太狼的妻子，以平底锅为标志性武器，小灰灰的妈妈。",
+  "tags": [
+   "动画",
+   "喜羊羊"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0026",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "过马路时应该走人行横道。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人行横道（斑马线）是行人过街的法定通道，机动车须礼让行人，走斑马线最安全。",
+  "tags": [
+   "交通常识"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0027",
+  "stage": "bronze",
+  "category": "math",
+  "type": "single",
+  "difficulty": 1,
+  "question": "正数3和5之间（不含两端）有几个自然数？",
+  "options": [
+   "0个",
+   "1个",
+   "2个",
+   "3个"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "3和5之间的自然数只有4一个。",
+  "tags": [
+   "自然数"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0028",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "月亮自己会发光。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "月球本身不发光，我们看到的月光是月球反射的太阳光。",
+  "tags": [
+   "天文",
+   "月球"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0029",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "万里长城是为了抵御什么而修建的？",
+  "options": [
+   "洪水",
+   "北方游牧民族",
+   "海盗",
+   "台风"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "长城始建于春秋战国，历代修建主要为抵御北方游牧民族南下侵扰，秦朝时将各国长城连接起来。",
+  "tags": [
+   "长城",
+   "古代军事"
+  ]
+ },
+ {
+  "id": "q_s2_bronze_0030",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "《安徒生童话》的作者是哪国人？",
+  "options": [
+   "德国",
+   "丹麦",
+   "英国",
+   "法国"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "安徒生（1805-1875）是丹麦作家，著有《海的女儿》《丑小鸭》《卖火柴的小女孩》等经典童话。",
+  "tags": [
+   "童话",
+   "安徒生"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0001",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"纸上谈兵\"这个典故说的是战国时期的哪位将领？",
+  "options": [
+   "廉颇",
+   "赵括",
+   "白起",
+   "李牧"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "长平之战中，赵王用只会空谈兵法的赵括替换老将廉颇，导致赵军大败，\"纸上谈兵\"由此而来。",
+  "tags": [
+   "成语典故",
+   "战国"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0002",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"四面楚歌\"这个成语与下列哪位历史人物有关？",
+  "options": [
+   "刘邦",
+   "韩信",
+   "项羽",
+   "张良"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "垓下之战中，刘邦军队在夜里唱起楚地歌谣，项羽以为楚地尽失，军心涣散，最终兵败自刎于乌江。",
+  "tags": [
+   "成语典故",
+   "楚汉"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0003",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "人体中数量最多的细胞是？",
+  "options": [
+   "神经细胞",
+   "红细胞",
+   "皮肤细胞",
+   "肌肉细胞"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "红细胞是人体中数量最多的细胞，成年人体内约有25万亿个，负责运输氧气和二氧化碳。",
+  "tags": [
+   "生物",
+   "细胞"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0004",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上最深的海沟是马里亚纳海沟，它位于哪个大洋？",
+  "options": [
+   "大西洋",
+   "太平洋",
+   "印度洋",
+   "北冰洋"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马里亚纳海沟位于西太平洋，最深处约11034米，是已知海洋最深处。",
+  "tags": [
+   "海洋",
+   "海沟"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0005",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "一个数的3倍是27，这个数是多少？",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "设这个数为x，3x=27，x=9。",
+  "tags": [
+   "代数"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0006",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "电影《泰坦尼克号》的男主演是谁？",
+  "options": [
+   "布拉德·皮特",
+   "莱昂纳多·迪卡普里奥",
+   "汤姆·克鲁斯",
+   "约翰尼·德普"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "莱昂纳多·迪卡普里奥在1997年的《泰坦尼克号》中饰演穷画家杰克，凭借此片成为全球巨星。",
+  "tags": [
+   "电影"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0007",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "人体缺乏维生素C容易得什么病？",
+  "options": [
+   "佝偻病",
+   "坏血病",
+   "脚气病",
+   "夜盲症"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "缺乏维生素C会导致胶原蛋白合成障碍，引起牙龈出血、伤口难愈等症状，称为坏血病，古代船员常见。",
+  "tags": [
+   "营养",
+   "维生素"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0008",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "\"卧薪尝胆\"讲的是越王勾践的故事。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "越王勾践战败后为吴王夫差做奴仆，回国后睡柴草、尝苦胆，激励自己不忘耻辱，最终灭吴复国。",
+  "tags": [
+   "成语典故",
+   "春秋"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0009",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "\"完璧归赵\"的主人公是蔺相如。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "战国时期蔺相如奉命携和氏璧出使秦国，机智地使宝璧完好无损地回到赵国，官至上卿。",
+  "tags": [
+   "成语典故",
+   "战国"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0010",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "声音在真空中传播速度最快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "声音的传播需要介质，真空中没有物质，声音无法传播；声音在固体中传播通常最快。",
+  "tags": [
+   "物理",
+   "声学"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0011",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上面积最大的国家是？",
+  "options": [
+   "加拿大",
+   "中国",
+   "俄罗斯",
+   "美国"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "俄罗斯国土面积约1709万平方公里，横跨欧亚两洲，是世界面积第一大国；加拿大第二，中国第三或四位。",
+  "tags": [
+   "国家",
+   "国土"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0012",
+  "stage": "silver",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "圆周率π是一个无理数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "π=3.14159265...是无限不循环小数，属于无理数，无法表示为两个整数之比。",
+  "tags": [
+   "数论",
+   "圆周率"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0013",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "电影《霸王别姬》的主演之一是张国荣。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1993年陈凯歌执导的《霸王别姬》中，张国荣饰演京剧名伶程蝶衣，该片获得戛纳金棕榈奖。",
+  "tags": [
+   "电影",
+   "张国荣"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0014",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "发现煤气泄漏时，应该立即开灯查看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "开关产生的电火花可能点燃泄漏的煤气引起爆炸。正确做法是先关阀门、开窗通风，不要触动任何电器开关。",
+  "tags": [
+   "安全常识"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0015",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "三国时期\"赤壁之战\"主要交战双方是？",
+  "options": [
+   "魏与蜀",
+   "曹军与孙刘联军",
+   "吴与魏",
+   "蜀与吴"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "公元208年曹操大军与孙权刘备联军在赤壁交战，孙刘联军以火攻大败曹军，奠定三分天下格局。",
+  "tags": [
+   "三国",
+   "战役"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0016",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"人面桃花相映红\"出自唐代诗人崔护的哪首诗？",
+  "options": [
+   "《题都城南庄》",
+   "《春望》",
+   "《无题》",
+   "《锦瑟》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "崔护《题都城南庄》：\"去年今日此门中，人面桃花相映红。人面不知何处去，桃花依旧笑春风。\"",
+  "tags": [
+   "唐诗",
+   "典故"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0017",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种金属常温下呈液态？",
+  "options": [
+   "铁",
+   "汞",
+   "铝",
+   "锌"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "汞（水银）熔点约-38.9℃，是常温下唯一呈液态的金属，常用于温度计和血压计中。",
+  "tags": [
+   "化学",
+   "金属"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0018",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "黄河最终注入哪个海？",
+  "options": [
+   "东海",
+   "南海",
+   "渤海",
+   "黄海"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "黄河发源于青藏高原，自西向东流经9个省区，最终在山东省注入渤海。",
+  "tags": [
+   "河流",
+   "黄河"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0019",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "一个长方形长8厘米宽5厘米，它的周长是多少厘米？",
+  "options": [
+   "13厘米",
+   "26厘米",
+   "40厘米",
+   "20厘米"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "长方形周长=(长+宽)×2=(8+5)×2=26厘米。",
+  "tags": [
+   "几何"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0020",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "1986版《西游记》电视剧中孙悟空的扮演者是？",
+  "options": [
+   "六小龄童",
+   "迟重瑞",
+   "马德华",
+   "徐少华"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "六小龄童（章金莱）出身猴王世家，在1986版《西游记》中塑造了经典的孙悟空形象。",
+  "tags": [
+   "电视剧",
+   "西游记"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0021",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "成年人一般有多少颗牙齿？",
+  "options": [
+   "26颗",
+   "28颗",
+   "32颗",
+   "36颗"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "成年人牙齿包括上下各16颗（含智齿），共32颗；智齿并非人人都会长齐，所以有人只有28颗。",
+  "tags": [
+   "医学",
+   "牙齿"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0022",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "\"破釜沉舟\"的典故出自巨鹿之战，主人公是项羽。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巨鹿之战中项羽率军渡河后砸锅沉船，只带三日粮，以示决死一战，最终以少胜多大败秦军。",
+  "tags": [
+   "成语典故",
+   "秦末"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0023",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "《红楼梦》描写的是哪四大家族的兴衰？",
+  "options": [
+   "贾、史、王、薛",
+   "刘、关、张、赵",
+   "唐、宋、元、明",
+   "金、木、水、火"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《红楼梦》以贾、史、王、薛四大家族为背景，主线是贾宝玉与林黛玉、薛宝钗的爱情婚姻悲剧。",
+  "tags": [
+   "红楼梦",
+   "四大名著"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0024",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "蜜蜂通过舞蹈向同伴传递蜜源位置信息。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "侦察蜂回巢后跳\"8字舞\"（摇摆舞），舞蹈方向和时长对应蜜源的方向和距离，这是著名的蜜蜂\"语言\"。",
+  "tags": [
+   "生物",
+   "动物行为"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0025",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "埃及的尼罗河是世界第一长河。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "尼罗河全长约6650公里，传统上被认为是世界第一长河（近年对亚马逊河的测量存在争议，但教科书中通行说法仍是尼罗河）。",
+  "tags": [
+   "河流",
+   "非洲"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0026",
+  "stage": "silver",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "一个数除以0等于0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "0不能作除数，任何数除以0没有意义，这是数学中的基本规定。",
+  "tags": [
+   "算术"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0027",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "宫崎骏的电影《千与千寻》获得过奥斯卡最佳动画长片奖。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《千与千寻》获第75届奥斯卡最佳动画长片奖，还获得了柏林电影节金熊奖，是宫崎骏最负盛名的作品。",
+  "tags": [
+   "动画",
+   "宫崎骏"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0028",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "被烫伤后应立即涂抹牙膏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "涂牙膏会掩盖伤情、增加感染风险，还影响医生判断。正确做法是用流动冷水冲洗降温至少15-20分钟。",
+  "tags": [
+   "急救安全"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0029",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"贞观之治\"是唐朝哪位皇帝在位时期的治世？",
+  "options": [
+   "唐高祖李渊",
+   "唐太宗李世民",
+   "唐高宗李治",
+   "唐玄宗李隆基"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "唐太宗李世民在位期间政治清明、经济恢复、民族和睦，因其年号\"贞观\"，史称\"贞观之治\"。",
+  "tags": [
+   "唐朝",
+   "治世"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0030",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "成语\"负荆请罪\"中请罪的人是谁？",
+  "options": [
+   "蔺相如",
+   "廉颇",
+   "赵奢",
+   "平原君"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "老将廉颇不服蔺相如位在自己之上，后知其顾全大局，便袒露上身背荆条登门谢罪，二人成为刎颈之交。",
+  "tags": [
+   "成语典故",
+   "战国"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0031",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种维生素有助于钙的吸收？",
+  "options": [
+   "维生素A",
+   "维生素B",
+   "维生素C",
+   "维生素D"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "维生素D能促进肠道对钙、磷的吸收，儿童缺乏维生素D会导致佝偻病，所以补钙常同时补维D。",
+  "tags": [
+   "营养",
+   "维生素"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0032",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国的\"五岳\"中，位于河南省的是？",
+  "options": [
+   "泰山",
+   "华山",
+   "衡山",
+   "嵩山"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "五岳指东岳泰山（山东）、西岳华山（陕西）、南岳衡山（湖南）、北岳恒山（山西）、中岳嵩山（河南）。",
+  "tags": [
+   "五岳",
+   "名山"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0033",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "100以内最大的质数是多少？",
+  "options": [
+   "93",
+   "95",
+   "97",
+   "99"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "97是质数；93=3×31、95=5×19、99=9×11都是合数。",
+  "tags": [
+   "数论",
+   "质数"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0034",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "电影《流浪地球》改编自谁的同名小说？",
+  "options": [
+   "韩松",
+   "刘慈欣",
+   "王晋康",
+   "郝景芳"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《流浪地球》改编自刘慈欣的同名科幻小说，2019年上映后开启了中国科幻电影的新纪元。",
+  "tags": [
+   "电影",
+   "科幻"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0035",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "汽车安全气囊里充的主要是什么气体？",
+  "options": [
+   "氧气",
+   "氮气",
+   "氢气",
+   "二氧化碳"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "安全气囊由叠氮化钠等固体物质瞬间反应产生大量氮气充满，氮气性质稳定安全。",
+  "tags": [
+   "物理",
+   "汽车安全"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0036",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "司马迁的《史记》是中国第一部纪传体通史。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《史记》记述了从黄帝到汉武帝约三千年的历史，首创纪传体，被鲁迅誉为\"史家之绝唱，无韵之离骚\"。",
+  "tags": [
+   "史记",
+   "史学"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0037",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"海上生明月，天涯共此时\"是谁的诗句？",
+  "options": [
+   "张九龄",
+   "王勃",
+   "李白",
+   "孟浩然"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "此句出自唐代张九龄《望月怀远》，是望月怀人的千古名句。",
+  "tags": [
+   "唐诗",
+   "名句"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0038",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "人体最大的器官是肝脏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "人体最大的器官是皮肤（约1.5-2平方米），肝脏是人体最大的内脏器官。",
+  "tags": [
+   "生物",
+   "器官"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0039",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "澳大利亚的首都是？",
+  "options": [
+   "悉尼",
+   "墨尔本",
+   "堪培拉",
+   "布里斯班"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "悉尼和墨尔本曾争夺首都之位相持不下，最终折中在两城之间新建堪培拉作为首都。",
+  "tags": [
+   "国家",
+   "首都"
+  ]
+ },
+ {
+  "id": "q_s2_silver_0040",
+  "stage": "silver",
+  "category": "math",
+  "type": "single",
+  "difficulty": 2,
+  "question": "时钟3点整，时针与分针的夹角是多少度？",
+  "options": [
+   "30度",
+   "60度",
+   "90度",
+   "120度"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "钟面一圈360度共12小时，每小时30度。3点整时针指向3、分针指向12，相隔3小时，夹角3×30=90度。",
+  "tags": [
+   "几何",
+   "钟表问题"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0001",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国历史上第一位女皇帝武则天建立的王朝国号是？",
+  "options": [
+   "周",
+   "唐",
+   "汉",
+   "魏"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "武则天于690年称帝，改国号为\"周\"，史称武周，是中国历史上唯一的正统女皇帝。",
+  "tags": [
+   "武则天",
+   "唐朝"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0002",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"人生自古谁无死，留取丹心照汗青\"的作者是？",
+  "options": [
+   "岳飞",
+   "文天祥",
+   "辛弃疾",
+   "陆游"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自南宋文天祥《过零丁洋》，表达了他宁死不屈的民族气节。",
+  "tags": [
+   "宋诗",
+   "爱国"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0003",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "光在真空中的传播速度约为每秒多少公里？",
+  "options": [
+   "30万公里",
+   "3万公里",
+   "300万公里",
+   "3000公里"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "光速约299792458米/秒，约每秒30万公里，是宇宙中最快的速度。",
+  "tags": [
+   "物理",
+   "光速"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0004",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上最大的高原是？",
+  "options": [
+   "巴西高原",
+   "青藏高原",
+   "黄土高原",
+   "东非高原"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巴西高原面积约500万平方公里，是世界最大的高原；青藏高原是世界最高的高原，称为\"世界屋脊\"。",
+  "tags": [
+   "地形",
+   "高原"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0005",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个等差数列前3项为2、5、8，它的第10项是多少？",
+  "options": [
+   "26",
+   "29",
+   "32",
+   "35"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "公差d=3，第10项=首项+(n-1)×d=2+9×3=29。",
+  "tags": [
+   "数列",
+   "代数"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0006",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "电影《肖申克的救赎》中，安迪用多长时间挖通了逃生通道？",
+  "options": [
+   "5年",
+   "10年",
+   "19年",
+   "25年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "安迪用一把小石锤花了19年挖通墙壁，爬过500码污水管道重获自由，\"有些鸟儿注定关不住\"。",
+  "tags": [
+   "电影",
+   "经典台词"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0007",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种食物富含优质蛋白质？",
+  "options": [
+   "白菜",
+   "鸡蛋",
+   "苹果",
+   "黄瓜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "鸡蛋含有人体所需的全部必需氨基酸，生物利用率高，是优质蛋白质的典型代表。",
+  "tags": [
+   "营养",
+   "蛋白质"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0008",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "郑和首次下西洋是在哪个皇帝在位期间？",
+  "options": [
+   "明太祖朱元璋",
+   "明成祖朱棣",
+   "明仁宗朱高炽",
+   "明宣宗朱瞻基"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1405年起明成祖朱棣派郑和率船队七下西洋，最远到达非洲东海岸，是世界航海史上的壮举。",
+  "tags": [
+   "明朝",
+   "航海"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0009",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"但愿人长久，千里共婵娟\"出自苏轼的哪首词？",
+  "options": [
+   "《念奴娇·赤壁怀古》",
+   "《水调歌头》",
+   "《江城子·密州出猎》",
+   "《定风波》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "苏轼《水调歌头·明月几时有》中\"但愿人长久，千里共婵娟\"表达了对弟弟苏辙的思念与美好祝愿。",
+  "tags": [
+   "宋词",
+   "苏轼"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0010",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "RNA 的中文全称是？",
+  "options": [
+   "脱氧核糖核酸",
+   "核糖核酸",
+   "核糖体",
+   "核小体"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "RNA即核糖核酸，通常为单链，参与蛋白质合成（mRNA、tRNA、rRNA等）；DNA才是脱氧核糖核酸。",
+  "tags": [
+   "生物",
+   "遗传"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0011",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "死海是世界上海拔最低的湖泊，它的湖面海拔约为多少？",
+  "options": [
+   "-100米",
+   "-200米",
+   "-430米",
+   "-800米"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "死海湖面海拔约-430米，是世界陆地最低点，因盐度极高人可以轻松漂浮在水面。",
+  "tags": [
+   "湖泊",
+   "死海"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0012",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "两个奇数相加，结果一定是？",
+  "options": [
+   "奇数",
+   "偶数",
+   "质数",
+   "无法确定"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "奇数可表示为2k+1，两奇数相加为2(k1+k2+1)，必为2的倍数，即偶数。",
+  "tags": [
+   "数论",
+   "奇偶性"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0013",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "《哈利·波特》系列小说的作者是英国作家J.K.罗琳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "J.K.罗琳1997年起出版《哈利·波特》七部曲，成为全球最畅销的图书系列之一。",
+  "tags": [
+   "小说",
+   "哈利波特"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0014",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "油锅起火时可以用水扑灭。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "水比油重，倒入后会带着燃烧的油四处飞溅，扩大火势。正确做法是关火、盖锅盖隔绝空气，或用灭火器。",
+  "tags": [
+   "安全常识",
+   "消防"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0015",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于\"靖康之变\"，下列说法正确的有？",
+  "options": [
+   "金军攻破开封",
+   "北宋灭亡",
+   "宋徽宗被俘",
+   "发生在南宋时期"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1127年金军攻破开封，俘虏宋徽宗、宋钦宗父子，北宋灭亡，史称\"靖康之变\"。",
+  "tags": [
+   "宋朝",
+   "事件"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0016",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于鲁迅的《狂人日记》，下列说法正确的有？",
+  "options": [
+   "中国第一篇白话小说",
+   "发表于《新青年》",
+   "收录于小说集《呐喊》",
+   "作者笔名\"鲁迅\"首次使用"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "《狂人日记》1918年发表于《新青年》，是中国现代文学史上第一篇白话小说，收入《呐喊》，\"鲁迅\"这一笔名也首次使用。",
+  "tags": [
+   "鲁迅",
+   "现代文学"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0017",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些气体在常温常压下是无色无味的？",
+  "options": [
+   "氧气",
+   "二氧化氮",
+   "氮气",
+   "氯气"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "氧气和氮气都是无色无味气体；二氧化氮是红棕色刺激性气体，氯气是黄绿色刺激性气体。",
+  "tags": [
+   "化学",
+   "气体"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0018",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些国家与中国接壤？",
+  "options": [
+   "缅甸",
+   "老挝",
+   "泰国",
+   "越南"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "缅甸、老挝、越南都与中国接壤；泰国在老挝以西，不与中国接壤。",
+  "tags": [
+   "邻国",
+   "亚洲"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0019",
+  "stage": "gold",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些数的平方等于49？",
+  "options": [
+   "7",
+   "-7",
+   "0",
+   "49"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "7²=49，(-7)²=49，所以平方等于49的数有两个：7和-7。",
+  "tags": [
+   "代数",
+   "平方"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0020",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "电影《千与千寻》中千寻在汤婆婆的汤屋里的工作是什么？",
+  "options": [
+   "烧锅炉",
+   "招待客人",
+   "管理财务",
+   "做饭"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "千寻被汤婆婆夺走名字后叫\"小千\"，在汤屋做招待客人、烧水等服务工作。",
+  "tags": [
+   "动画",
+   "千与千寻"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0021",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "在野外迷路时，白天可以利用什么辨别方向？",
+  "options": [
+   "月亮",
+   "太阳",
+   "星星",
+   "极光"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "白天用太阳辨向：正午太阳在正南（北半球中纬度），或结合手表指针法判定方向；月亮星星是夜间的参照。",
+  "tags": [
+   "户外",
+   "方向"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0022",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于\"戊戌变法\"，下列说法正确的有？",
+  "options": [
+   "发生在光绪帝在位期间",
+   "又称\"百日维新\"",
+   "康有为、梁启超是核心人物",
+   "变法最终取得成功"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1898年（农历戊戌年）光绪帝支持康有为、梁启超推行变法，历时103天失败，故称\"百日维新\"。",
+  "tags": [
+   "近代史",
+   "变法"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0023",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《水浒传》中绰号\"及时雨\"的是谁？",
+  "options": [
+   "林冲",
+   "宋江",
+   "鲁智深",
+   "武松"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "宋江仗义疏财、扶危济困，江湖人称\"及时雨\"，是梁山泊起义军的首领。",
+  "tags": [
+   "水浒传",
+   "绰号"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0024",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于人体肝脏，下列说法正确的有？",
+  "options": [
+   "是最大的消化腺",
+   "分泌胆汁",
+   "有解毒功能",
+   "位于腹腔左上方"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "肝脏是人体最大的消化腺，分泌胆汁帮助消化脂肪，还有解毒、代谢等功能；肝脏位于腹腔右上方。",
+  "tags": [
+   "生物",
+   "消化"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0025",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国的\"天府之国\"指的是哪个盆地？",
+  "options": [
+   "塔里木盆地",
+   "四川盆地",
+   "准噶尔盆地",
+   "柴达木盆地"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "四川盆地土壤肥沃、气候温和、物产丰富，自古被誉为\"天府之国\"。",
+  "tags": [
+   "盆地",
+   "四川"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0026",
+  "stage": "gold",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "一件商品先涨价10%再降价10%，下列说法正确的有？",
+  "options": [
+   "现价低于原价",
+   "现价高于原价",
+   "两次变动的基数不同",
+   "现价等于原价"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "设原价100，涨10%后110，再降10%是110×0.9=99，低于原价；因为降价10%的基数是涨价后的价格。",
+  "tags": [
+   "百分比",
+   "应用题"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0027",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "华语乐坛\"四大天王\"不包括下列哪位？",
+  "options": [
+   "张学友",
+   "刘德华",
+   "周华健",
+   "郭富城"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "四大天王指张学友、刘德华、黎明、郭富城，1992年被命名，是香港乐坛黄金时代的标志。",
+  "tags": [
+   "音乐",
+   "天王"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0028",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种饮品含咖啡因？",
+  "options": [
+   "牛奶",
+   "绿茶",
+   "豆浆",
+   "矿泉水"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "绿茶、咖啡、可乐等都含咖啡因，具有提神作用，睡前不宜多饮。",
+  "tags": [
+   "饮食",
+   "咖啡因"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0029",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于我国古代\"四大发明\"？",
+  "options": [
+   "造纸术",
+   "地动仪",
+   "指南针",
+   "火药"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "四大发明是造纸术、印刷术、指南针、火药；地动仪是张衡的发明，不属于四大发明。",
+  "tags": [
+   "四大发明",
+   "科技史"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0030",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"横眉冷对千夫指，俯首甘为孺子牛\"出自鲁迅的哪部作品？",
+  "options": [
+   "《自嘲》",
+   "《呐喊》",
+   "《野草》",
+   "《朝花夕拾》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "此联出自鲁迅1932年《自嘲》诗，展现了他对敌人决绝、对人民奉献的精神。",
+  "tags": [
+   "鲁迅",
+   "诗歌"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0031",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种现象是化学变化？",
+  "options": [
+   "冰融化",
+   "纸燃烧",
+   "水蒸发",
+   "玻璃打碎"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "纸燃烧生成二氧化碳和水等新物质，属于化学变化；其余三种只是形态改变，属于物理变化。",
+  "tags": [
+   "化学",
+   "物质变化"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0032",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"知识就是力量\"这句名言出自哪位英国哲学家？",
+  "options": [
+   "牛顿",
+   "培根",
+   "达尔文",
+   "洛克"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "弗朗西斯·培根在《沉思录》中提出\"知识就是力量\"，他是英国文艺复兴时期的哲学家、科学方法奠基人。",
+  "tags": [
+   "名言",
+   "哲学家"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0033",
+  "stage": "gold",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些数既是2的倍数又是3的倍数？",
+  "options": [
+   "8",
+   "12",
+   "18",
+   "20"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explanation": "12÷2=6、12÷3=4；18÷2=9、18÷3=6。8和20只是2的倍数，不是3的倍数。",
+  "tags": [
+   "数论",
+   "倍数"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0034",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "电视剧《甄嬛传》的故事背景是哪个朝代？",
+  "options": [
+   "明朝",
+   "清朝",
+   "元朝",
+   "宋朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《甄嬛传》改编自流潋紫小说，故事设定在清朝雍正年间后宫，孙俪饰演的甄嬛从秀女成长为太后。",
+  "tags": [
+   "电视剧",
+   "古装"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0035",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些行为有助于保护视力？",
+  "options": [
+   "远眺放松眼睛",
+   "关灯玩手机",
+   "保持正确阅读距离",
+   "长时间连续用眼"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "远眺和保持正确阅读距离有助于视力；关灯玩手机和长时间连续用眼损害视力。",
+  "tags": [
+   "健康",
+   "视力"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0036",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于丝绸之路，下列说法正确的有？",
+  "options": [
+   "起点是长安",
+   "由张骞出使西域开辟",
+   "连接了亚欧贸易",
+   "只运输丝绸"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "西汉张骞通西域后开辟丝绸之路，起点长安（今西安），连接亚欧，运丝绸也运茶叶、瓷器、香料等，不只丝绸。",
+  "tags": [
+   "丝绸之路",
+   "汉朝"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0037",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《三国演义》中\"三顾茅庐\"请出的是谁？",
+  "options": [
+   "关羽",
+   "诸葛亮",
+   "庞统",
+   "司马懿"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "刘备三次亲赴隆中拜访诸葛亮，诸葛亮以《隆中对》为刘备规划三分天下大计，随后出山辅佐。",
+  "tags": [
+   "三国演义",
+   "典故"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0038",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "地球自转一周大约需要多长时间？",
+  "options": [
+   "12小时",
+   "24小时",
+   "365天",
+   "30天"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "地球自转一周约23小时56分4秒（恒星日），日常生活中近似为24小时，自转产生昼夜交替。",
+  "tags": [
+   "天文",
+   "地球"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0039",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪座城市被称为\"春城\"？",
+  "options": [
+   "广州",
+   "昆明",
+   "杭州",
+   "成都"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "昆明地处云贵高原，纬度低海拔高，四季如春、气候温和，故有\"春城\"美誉。",
+  "tags": [
+   "城市",
+   "气候"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0040",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "0.25 等于几分之几？",
+  "options": [
+   "1/2",
+   "1/4",
+   "1/5",
+   "2/5"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "0.25=25/100=1/4。",
+  "tags": [
+   "分数",
+   "小数"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0041",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "迈克尔·杰克逊的经典太空步属于什么类型的舞蹈动作？",
+  "options": [
+   "跳跃动作",
+   "滑步动作",
+   "旋转动作",
+   "翻腾动作"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "太空步（Moonwalk）是一种视觉上像倒着走却向后滑的滑步技巧，是迈克尔·杰克逊的标志性舞步。",
+  "tags": [
+   "音乐",
+   "舞蹈"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0042",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种食物含钙量最高？",
+  "options": [
+   "牛奶",
+   "菠菜",
+   "苹果",
+   "米饭"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "牛奶每100毫升约含钙100-120毫克，且吸收率高，是补钙首选；菠菜虽含钙但草酸影响吸收。",
+  "tags": [
+   "营养",
+   "钙"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0043",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《清明上河图》描绘的是哪个朝代的都城景象？",
+  "options": [
+   "唐朝",
+   "北宋",
+   "南宋",
+   "明朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "张择端的《清明上河图》生动记录了北宋汴京（今开封）的城市面貌和市井生活，是国宝级文物。",
+  "tags": [
+   "名画",
+   "宋朝"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0044",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "成语\"画龙点睛\"的主人公是哪位南朝画家？",
+  "options": [
+   "顾恺之",
+   "吴道子",
+   "张僧繇",
+   "王维"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "传说张僧繇画龙不点眼睛，说点了会飞走，点睛后龙果真腾空而去，\"画龙点睛\"比喻关键一笔。",
+  "tags": [
+   "成语典故",
+   "绘画"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0045",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "蝙蝠是靠眼睛的敏锐视力在夜间捕食的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蝙蝠主要靠回声定位（声呐）在夜间捕食，发出超声波通过回波判断猎物位置，并非靠视力。",
+  "tags": [
+   "生物",
+   "回声定位"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0046",
+  "stage": "gold",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "世界上最长的山脉是安第斯山脉。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "安第斯山脉纵贯南美西部，全长约8900公里，是世界上最长的山脉，被称为\"南美洲的脊梁\"。",
+  "tags": [
+   "山脉",
+   "南美"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0047",
+  "stage": "gold",
+  "category": "math",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "0是任何非零整数的因数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "因数的定义：若a×b=c，则a、b都是c的因数。0乘任何数都是0，不能构成非零数的因数，0不是非零整数的因数。",
+  "tags": [
+   "数论",
+   "因数"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0048",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "卓别林是无声电影时代的喜剧大师。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "卓别林以头戴圆帽、手持拐杖的流浪汉形象闻名，是无声电影时代最伟大的喜剧演员和导演。",
+  "tags": [
+   "电影史",
+   "喜剧"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0049",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "抢救心脏骤停患者时，心肺复苏的按压位置在胸口正中。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "胸外按压位置在两乳头连线中点（胸骨下半段），按压深度5-6厘米、频率每分钟100-120次。",
+  "tags": [
+   "急救安全",
+   "心肺复苏"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0050",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"焚书坑儒\"发生在哪个朝代？",
+  "options": [
+   "秦朝",
+   "汉朝",
+   "隋朝",
+   "商朝"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "秦始皇为统一思想，采纳李斯建议下令焚毁民间藏书并坑杀方士儒生，史称\"焚书坑儒\"。",
+  "tags": [
+   "秦朝",
+   "事件"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0051",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪部作品不是老舍所写？",
+  "options": [
+   "《骆驼祥子》",
+   "《茶馆》",
+   "《边城》",
+   "《四世同堂》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《边城》是沈从文的代表作；老舍的代表作有《骆驼祥子》《茶馆》《四世同堂》等。",
+  "tags": [
+   "老舍",
+   "现代文学"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0052",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "植物进行光合作用主要吸收什么气体？",
+  "options": [
+   "氧气",
+   "二氧化碳",
+   "氮气",
+   "氢气"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "光合作用吸收二氧化碳和水，在光能作用下合成有机物并释放氧气。",
+  "tags": [
+   "植物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0053",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些海峡是重要的国际航运要道？",
+  "options": [
+   "马六甲海峡",
+   "直布罗陀海峡",
+   "渤海海峡",
+   "白令海峡"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "马六甲海峡、直布罗陀海峡、白令海峡都是重要国际航道；渤海海峡在中国内海，非国际要道。",
+  "tags": [
+   "海峡",
+   "航运"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0054",
+  "stage": "gold",
+  "category": "math",
+  "type": "single",
+  "difficulty": 3,
+  "question": "一个三角形两边长分别为3和5，第三边可能是多少？",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "8"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "三角形两边之和大于第三边、两边之差小于第三边：5-3=2<x<5+3=8，只有4满足。",
+  "tags": [
+   "几何",
+   "三角形"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0055",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪部电影讲述了造梦师深入多层梦境盗取和植入思想的故事？",
+  "options": [
+   "《源代码》",
+   "《盗梦空间》",
+   "《黑客帝国》",
+   "《明日边缘》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《盗梦空间》（Inception）由诺兰执导、莱昂纳多主演，讲述在多层梦境中\"植入意念\"的故事。",
+  "tags": [
+   "电影",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0056",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪组都属于人体必需的微量元素？",
+  "options": [
+   "碘和铁",
+   "钙和磷",
+   "钠和钾",
+   "硫和氯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "碘、铁、锌、硒等属微量元素（日需<100mg）；钙、磷、钠、钾、硫、氯、镁是常量元素。",
+  "tags": [
+   "营养",
+   "元素"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0057",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "甲午战争后签订的不平等条约是？",
+  "options": [
+   "《南京条约》",
+   "《马关条约》",
+   "《辛丑条约》",
+   "《北京条约》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1895年甲午战败后李鸿章赴日签订《马关条约》，割让台湾、赔款白银二亿两。",
+  "tags": [
+   "近代史",
+   "条约"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0058",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"粉骨碎身浑不怕，要留清白在人间\"写的是什么物品？",
+  "options": [
+   "梅花",
+   "石灰",
+   "竹子",
+   "蜡烛"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自明代于谦《石灰吟》，以石灰喻高洁人格，历经锤炼仍保持清白。",
+  "tags": [
+   "古诗",
+   "咏物"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0059",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种动物是变温（冷血）动物？",
+  "options": [
+   "鸟类",
+   "哺乳类",
+   "蛇",
+   "鲸鱼"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "蛇是爬行动物，体温随环境变化（变温动物），需要晒太阳升温才能活动；鸟类和哺乳类是恒温动物。",
+  "tags": [
+   "生物",
+   "动物"
+  ]
+ },
+ {
+  "id": "q_s2_gold_0060",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪条河流被称为\"中国的母亲河\"？",
+  "options": [
+   "长江",
+   "黄河",
+   "淮河",
+   "海河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "黄河孕育了中华文明，流域是华夏文明的重要发源地，因此被称为\"母亲河\"。",
+  "tags": [
+   "河流",
+   "黄河"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0001",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"杯酒释兵权\"，下列说法正确的有？",
+  "options": [
+   "发生在北宋",
+   "主角是宋太祖赵匡胤",
+   "目的是加强中央集权",
+   "通过战争手段实现"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "宋太祖赵匡胤通过宴请高级将领的方式，以高官厚禄换取他们交出兵权，和平加强中央集权。",
+  "tags": [
+   "宋朝",
+   "集权"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0002",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《老人与海》的作者是？",
+  "options": [
+   "海明威",
+   "马克·吐温",
+   "福克纳",
+   "杰克·伦敦"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "海明威在《老人与海》（1952）中塑造了与大鱼搏斗的古巴老渔夫圣地亚哥，凭此获诺贝尔文学奖。",
+  "tags": [
+   "外国文学",
+   "诺贝尔奖"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0003",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于爱因斯坦的相对论，下列说法正确的有？",
+  "options": [
+   "狭义相对论提出于1905年",
+   "广义相对论提出于1915年",
+   "彻底改变了人类对时空的理解",
+   "相对论证明了牛顿力学完全错误"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "爱因斯坦1905年提出狭义相对论，1915年提出广义相对论；相对论是牛顿力学在高速、强引力下的推广，低速时牛顿力学仍然成立。",
+  "tags": [
+   "物理",
+   "相对论"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0004",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些国家横跨两大洲？",
+  "options": [
+   "土耳其",
+   "俄罗斯",
+   "埃及",
+   "日本"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "土耳其横跨亚欧（伊斯坦布尔跨博斯普鲁斯海峡），俄罗斯横跨亚欧，埃及跨亚非（西奈半岛）。日本是岛国不跨洲。",
+  "tags": [
+   "国家",
+   "跨洲"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0005",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "log₂8 的值是多少？",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "8"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2³=8，所以log₂8=3，即2的多少次方等于8。",
+  "tags": [
+   "对数"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0006",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电影《教父》的故事背景是哪个族群的黑帮？",
+  "options": [
+   "爱尔兰裔",
+   "意大利裔",
+   "犹太裔",
+   "华裔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《教父》讲述意大利裔美国黑手党柯里昂家族的故事，马龙·白兰度饰演的维托·柯里昂成为经典银幕形象。",
+  "tags": [
+   "电影",
+   "经典"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0007",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种维生素是脂溶性的？",
+  "options": [
+   "维生素B1",
+   "维生素C",
+   "维生素A",
+   "维生素B12"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "脂溶性维生素有A、D、E、K，它们可溶于脂肪并在体内储存；B族和C是水溶性维生素，不易储存。",
+  "tags": [
+   "营养",
+   "维生素"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0008",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"安史之乱\"，下列说法正确的有？",
+  "options": [
+   "发生在唐朝",
+   "安禄山、史思明发动叛乱",
+   "是唐朝由盛转衰的转折点",
+   "叛乱持续了不到一年"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "755年安禄山、史思明发动叛乱，历时近八年，是唐朝由盛转衰的转折点。",
+  "tags": [
+   "唐朝",
+   "叛乱"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0009",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"路漫漫其修远兮，吾将上下而求索\"出自谁的作品？",
+  "options": [
+   "李白",
+   "屈原",
+   "杜甫",
+   "白居易"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自屈原《离骚》，表达了他追求真理、不畏艰难的执着精神。",
+  "tags": [
+   "楚辞",
+   "屈原"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0010",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于原子结构，下列说法正确的有？",
+  "options": [
+   "原子核由质子和中子组成",
+   "中子不带电",
+   "电子带负电",
+   "氢原子核含有中子"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "原子核由质子和中子组成（氢核除外，只有质子）；中子不带电，电子带负电。",
+  "tags": [
+   "物理",
+   "原子结构"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0011",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于热带雨林气候，下列说法正确的有？",
+  "options": [
+   "全年高温",
+   "全年多雨",
+   "月均温25℃以上",
+   "主要分布在两极地区"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "热带雨林气候分布在赤道附近，全年高温（月均温25℃以上）、多雨（年降水量2000mm以上）。",
+  "tags": [
+   "气候",
+   "热带"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0012",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "一个正六边形有几条对称轴？",
+  "options": [
+   "3条",
+   "4条",
+   "6条",
+   "12条"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正六边形有6条对称轴（3条对角线+3条对边中点连线），具有6重旋转对称性。",
+  "tags": [
+   "几何",
+   "对称"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0013",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电视剧《权力的游戏》改编自哪部奇幻小说系列？",
+  "options": [
+   "《指环王》",
+   "《冰与火之歌》",
+   "《纳尼亚传奇》",
+   "《时光之轮》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "HBO剧《权力的游戏》改编自乔治·R·R·马丁的《冰与火之歌》系列，以复杂的政治斗争和人物命运著称。",
+  "tags": [
+   "美剧",
+   "奇幻"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0014",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种疾病是由蚊虫叮咬传播的？",
+  "options": [
+   "流感",
+   "疟疾",
+   "肺结核",
+   "艾滋病"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "疟疾由按蚊叮咬传播疟原虫引起，症状包括周期性高热、寒战；全球每年数亿人感染。",
+  "tags": [
+   "医学",
+   "传染病"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0015",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"文景之治\"出现在哪个朝代？",
+  "options": [
+   "秦朝",
+   "西汉",
+   "东汉",
+   "唐朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "汉文帝、汉景帝在位期间推行休养生息政策，轻徭薄赋，社会经济恢复发展，史称\"文景之治\"。",
+  "tags": [
+   "汉朝",
+   "治世"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0016",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于《百年孤独》，下列说法正确的有？",
+  "options": [
+   "作者是马尔克斯",
+   "是魔幻现实主义代表作",
+   "描写布恩迪亚家族七代人",
+   "故事发生在亚洲"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《百年孤独》以布恩迪亚家族七代人的兴衰映射拉丁美洲百年历史，是魔幻现实主义文学的巅峰之作。",
+  "tags": [
+   "外国文学",
+   "流派"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0017",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种力属于强相互作用（强核力）的体现？",
+  "options": [
+   "苹果落地",
+   "磁铁吸铁",
+   "原子核内质子间的结合",
+   "梳头后梳子吸小纸屑"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "强核力将质子和中子束缚在原子核内，是四种基本力中最强的，但作用范围仅10^-15米；其余三项分别是引力、电磁力（宏观）。",
+  "tags": [
+   "物理",
+   "基本力"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0018",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些地理现象与板块碰撞挤压有关？",
+  "options": [
+   "喜马拉雅山脉",
+   "青藏高原",
+   "东非大裂谷",
+   "大西洋中脊"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "印度洋板块与欧亚板块碰撞挤压使喜马拉雅山脉和青藏高原隆起；东非大裂谷和大西洋中脊是板块张裂形成。",
+  "tags": [
+   "板块构造",
+   "山脉"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0019",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "sin30° 的值是多少？",
+  "options": [
+   "0",
+   "1/2",
+   "√3/2",
+   "1"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "30°角的正弦值sin30°=1/2，余弦cos30°=√3/2，正切tan30°=√3/3。",
+  "tags": [
+   "三角函数"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0020",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电影《盗梦空间》中梦境的图腾物件属于谁？",
+  "options": [
+   "阿里阿德涅",
+   "柯布",
+   "亚瑟",
+   "伊姆斯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "柯布（莱昂纳多饰）的图腾是一个陀螺，如果永转不停说明在梦境中，倒下则说明在现实。",
+  "tags": [
+   "电影",
+   "道具"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0021",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种物质属于碳水化合物？",
+  "options": [
+   "蛋白质",
+   "葡萄糖",
+   "脂肪",
+   "维生素"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "葡萄糖（C₆H₁₂O₆）是最典型的碳水化合物，由C、H、O组成，是人体主要能量来源。",
+  "tags": [
+   "营养",
+   "化学"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0022",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"王安石变法\"，下列说法正确的有？",
+  "options": [
+   "发生在北宋",
+   "宋神宗支持推行",
+   "包括青苗法",
+   "变法取得完全成功"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1069年宋神宗任用王安石推行富国强兵之政，包括青苗法、募役法等，因触动既得利益遭强烈反对最终失败。",
+  "tags": [
+   "宋朝",
+   "变法"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0023",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于莎士比亚的\"四大悲剧\"？",
+  "options": [
+   "《哈姆雷特》",
+   "《奥赛罗》",
+   "《罗密欧与朱丽叶》",
+   "《麦克白》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "四大悲剧是《哈姆雷特》《奥赛罗》《李尔王》《麦克白》；《罗密欧与朱丽叶》虽是悲剧但不属四大。",
+  "tags": [
+   "外国文学",
+   "莎士比亚"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0024",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种发电方式不直接消耗燃料也不看天吃饭（不受天气影响）？",
+  "options": [
+   "风力发电",
+   "光伏发电",
+   "核能发电",
+   "太阳能热水器"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "核电靠核裂变释能，稳定不受天气影响；风电、光伏都依赖自然条件。",
+  "tags": [
+   "能源",
+   "电力"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0025",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "世界上最大的沙漠是？",
+  "options": [
+   "撒哈拉沙漠",
+   "戈壁沙漠",
+   "南极荒漠",
+   "阿拉伯沙漠"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "南极荒漠面积约1400万平方公里，是广义上世界最大荒漠；撒哈拉是最大的热带沙质沙漠（约900万平方公里）。",
+  "tags": [
+   "沙漠",
+   "地理之最"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0026",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "一个正方体有几条棱？",
+  "options": [
+   "8条",
+   "10条",
+   "12条",
+   "6条"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "正方体有8个顶点，每个顶点连出3条棱，每条棱被2个顶点共享：8×3÷2=12条棱。",
+  "tags": [
+   "几何",
+   "立体"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0027",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "宫崎骏动画《龙猫》中龙猫的原型是哪种动物？",
+  "options": [
+   "熊猫",
+   "狸猫",
+   "熊",
+   "猫"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "龙猫（Totoro）是宫崎骏创造的精灵形象，原型有狸猫（日本民间传说中的妖怪）的元素，是森林守护者。",
+  "tags": [
+   "动画",
+   "宫崎骏"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0028",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种行为可能导致\"鼠标手\"（腕管综合征）？",
+  "options": [
+   "长时间打字",
+   "长时间站立",
+   "跑步",
+   "游泳"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "长期重复手腕动作（如打字、使用鼠标）压迫正中神经，导致手指麻木疼痛，俗称\"鼠标手\"。",
+  "tags": [
+   "健康",
+   "职业病"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0029",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"昭君出塞\"发生在哪个朝代？",
+  "options": [
+   "秦朝",
+   "西汉",
+   "唐朝",
+   "宋朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "汉元帝时宫女王昭君自愿远嫁匈奴呼韩邪单于，和亲换来了汉匈半个多世纪的和平。",
+  "tags": [
+   "汉朝",
+   "和亲"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0030",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"先天下之忧而忧，后天下之乐而乐\"出自谁的文章？",
+  "options": [
+   "苏轼",
+   "范仲淹",
+   "欧阳修",
+   "王安石"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自北宋范仲淹《岳阳楼记》，表达了心怀天下、以民为先的政治抱负。",
+  "tags": [
+   "宋文",
+   "名句"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0031",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于细胞器，下列说法正确的有？",
+  "options": [
+   "核糖体合成蛋白质",
+   "线粒体供能",
+   "高尔基体加工运输",
+   "溶酶体合成蛋白质"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "核糖体是蛋白质合成场所，线粒体是动力工厂，高尔基体负责加工运输；溶酶体负责消化分解，不合成蛋白质。",
+  "tags": [
+   "生物",
+   "细胞器"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0032",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个洋流是暖流？",
+  "options": [
+   "秘鲁寒流",
+   "拉布拉多寒流",
+   "黑潮",
+   "加利福尼亚寒流"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "黑潮（日本暖流）是北太平洋西部的一支强大暖流，由南向北流动，使日本气候温暖。",
+  "tags": [
+   "洋流",
+   "海洋"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0033",
+  "stage": "platinum",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "一个圆的半径扩大到原来的3倍，下列说法正确的有？",
+  "options": [
+   "面积扩大到9倍",
+   "周长扩大到3倍",
+   "面积扩大到3倍",
+   "周长扩大到6倍"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "S=πr²，r变3倍则S变9倍；C=2πr，r变3倍则C变3倍。",
+  "tags": [
+   "几何",
+   "圆"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0034",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电影《辛德勒名单》的导演是？",
+  "options": [
+   "斯皮尔伯格",
+   "卡梅隆",
+   "诺兰",
+   "科波拉"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "斯皮尔伯格1993年执导的《辛德勒名单》讲述德国商人辛德勒二战中拯救千余名犹太人的故事，获奥斯卡最佳影片。",
+  "tags": [
+   "电影",
+   "二战"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0035",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种急救顺序是正确的？",
+  "options": [
+   "先包扎止血再呼救",
+   "先呼救再施救",
+   "先搬运伤员再呼救",
+   "先找家人再处理"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "遇严重伤情应先拨打120等急救电话呼救，再就地施救；出血可同步按压止血，呼救是争取黄金时间的前提。",
+  "tags": [
+   "急救安全"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0036",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"土木堡之变\"中被瓦剌俘虏的明朝皇帝是？",
+  "options": [
+   "明太祖朱元璋",
+   "明成祖朱棣",
+   "明英宗朱祁镇",
+   "明武宗朱厚照"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1449年明英宗在土木堡被瓦剌太师也先击败俘虏，于谦力主坚守北京并拥立景帝，后英宗被释返京。",
+  "tags": [
+   "明朝",
+   "事件"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0037",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"仰天大笑出门去，我辈岂是蓬蒿人\"是谁的诗句？",
+  "options": [
+   "杜甫",
+   "李白",
+   "王维",
+   "苏轼"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自李白《南陵别儿童入京》，写于他奉诏入京时，豪情满怀自信非凡。",
+  "tags": [
+   "唐诗",
+   "李白"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0038",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种金属的导电性最好？",
+  "options": [
+   "铜",
+   "银",
+   "金",
+   "铝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "银是常温下导电性最好的金属，但价格高且易氧化，所以电线多用导电性第二的铜。",
+  "tags": [
+   "物理",
+   "导电"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0039",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "世界上最长的河流全部位于哪个大洲？",
+  "options": [
+   "亚洲",
+   "非洲",
+   "南美洲",
+   "北美洲"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "尼罗河全长约6650公里，是世界第一长河，干流自南向北纵贯非洲东北部，注入地中海。",
+  "tags": [
+   "河流",
+   "非洲"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0040",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个数是无理数？",
+  "options": [
+   "0.5",
+   "1/3",
+   "√2",
+   "0.75"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "√2≈1.41421356...是无限不循环小数，不能表示为分数，是无理数；其余均可表示为分数。",
+  "tags": [
+   "数论",
+   "无理数"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0041",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "漫威电影宇宙第一阶段（无限传奇）的最终boss是？",
+  "options": [
+   "奥创",
+   "洛基",
+   "灭霸",
+   "惊奇队长"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "灭霸（Thanos）是漫威电影宇宙前三阶段的最终反派，收集六颗无限宝石打出响指消灭宇宙一半生命。",
+  "tags": [
+   "漫威",
+   "超级英雄"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0042",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种物质在食品标签中属于\"反式脂肪\"来源？",
+  "options": [
+   "橄榄油",
+   "代可可脂",
+   "花生油",
+   "鱼油"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "代可可脂、人造奶油等含部分氢化植物油，是反式脂肪的主要来源，过量摄入增加心血管疾病风险。",
+  "tags": [
+   "营养",
+   "食品安全"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0043",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"开元盛世\"是哪个皇帝在位时期？",
+  "options": [
+   "唐太宗",
+   "唐高宗",
+   "唐玄宗",
+   "唐肃宗"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "唐玄宗李隆基在位前期年号\"开元\"，国力达鼎盛，社会繁荣、文化灿烂，史称\"开元盛世\"。",
+  "tags": [
+   "唐朝",
+   "盛世"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0044",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "卡夫卡的《变形记》中格里高尔变成了什么？",
+  "options": [
+   "蜘蛛",
+   "甲虫",
+   "老鼠",
+   "蛇"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "卡夫卡《变形记》开篇即\"一天早晨格里高尔从不安的睡梦中醒来，发现自己变成了一只巨大的甲虫\"。",
+  "tags": [
+   "外国文学",
+   "卡夫卡"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0045",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于木星，下列说法正确的有？",
+  "options": [
+   "太阳系最大行星",
+   "体积是地球的1000多倍",
+   "有卫星",
+   "距离太阳最近的行星"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "木星是太阳系最大行星，体积约地球的1321倍，有95颗以上已确认卫星；水星才是距太阳最近的行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0046",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于\"四大文明古国\"？",
+  "options": [
+   "古埃及",
+   "古印度",
+   "古希腊",
+   "古巴比伦"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "四大文明古国指古埃及、古巴比伦、古印度、中国；古希腊是在古埃及和古巴比伦文明影响下发展起来的。",
+  "tags": [
+   "文明史"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0047",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "一个袋子里有3红球2白球，随机摸一个，摸到红球概率是？",
+  "options": [
+   "1/2",
+   "2/5",
+   "3/5",
+   "3/4"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "总球数3+2=5个，红球3个，P(红)=3/5。",
+  "tags": [
+   "概率"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0048",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "动画《你的名字》的导演是？",
+  "options": [
+   "宫崎骏",
+   "新海诚",
+   "押井守",
+   "今敏"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "新海诚2016年执导的《你的名字》以唯美画面和跨越时空的爱情故事成为日本动画票房现象级作品。",
+  "tags": [
+   "动画",
+   "新海诚"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0049",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于正常成人血压，下列哪些说法正确？",
+  "options": [
+   "收缩压90-139mmHg",
+   "舒张压60-89mmHg",
+   "收缩压≥180mmHg属正常",
+   "舒张压≥120mmHg属正常"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "正常收缩压90-139、舒张压60-89mmHg；≥180/120mmHg为高血压急症非正常。",
+  "tags": [
+   "医学",
+   "血压"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0050",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国历史上最后一位皇帝是？",
+  "options": [
+   "光绪帝",
+   "同治帝",
+   "宣统帝（溥仪）",
+   "咸丰帝"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "爱新觉罗·溥仪年号宣统，1912年2月退位，是中国历史上最后一位皇帝。",
+  "tags": [
+   "清朝",
+   "末代皇帝"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0051",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"墙角的花，当你孤芳自赏时，世界就小了\"出自谁的散文诗集？",
+  "options": [
+   "泰戈尔",
+   "冰心",
+   "徐志摩",
+   "鲁迅"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自冰心的《繁星·春水》，是一部受泰戈尔《飞鸟集》影响的哲理小诗集。",
+  "tags": [
+   "现代文学",
+   "冰心"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0052",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于化学变化？",
+  "options": [
+   "铁生锈",
+   "牛奶变酸",
+   "冰融化",
+   "木材燃烧"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "铁生锈、牛奶变酸、木材燃烧都有新物质生成，是化学变化；冰融化只是物态变化，属于物理变化。",
+  "tags": [
+   "化学",
+   "物质变化"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0053",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个国家位于北美洲？",
+  "options": [
+   "墨西哥",
+   "巴拿马",
+   "古巴",
+   "海地"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "墨西哥位于北美洲南部；巴拿马位于中美洲（通常归北美洲），古巴和海地是加勒比海岛国（通常归北美洲）。按通行地理划分墨西哥是最标准的北美洲国家答案。",
+  "tags": [
+   "国家",
+   "美洲"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0054",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "一组数据3、5、5、7、9的中位数是？",
+  "options": [
+   "3",
+   "5",
+   "7",
+   "9"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "5个数按小到大排列为3、5、5、7、9，中位数即第3个位置，是5。",
+  "tags": [
+   "统计",
+   "中位数"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0055",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "《让子弹飞》的导演兼主演是？",
+  "options": [
+   "张艺谋",
+   "姜文",
+   "冯小刚",
+   "陈凯歌"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "姜文执导并主演了《让子弹飞》（2010），台词犀利、节奏明快，成为中国电影史上的现象级作品。",
+  "tags": [
+   "电影",
+   "姜文"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0056",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种物质摄入过多会导致痛风？",
+  "options": [
+   "盐",
+   "糖",
+   "嘌呤",
+   "胆固醇"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "嘌呤代谢产生尿酸，尿酸过高结晶沉积关节导致痛风；海鲜、动物内脏、啤酒等高嘌呤食物应控制。",
+  "tags": [
+   "营养",
+   "痛风"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0057",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"商鞅变法\"，下列说法正确的有？",
+  "options": [
+   "发生在秦国",
+   "秦孝公支持推行",
+   "奖励耕战",
+   "变法最终彻底失败"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "商鞅在秦孝公支持下变法，奖励耕战、推行县制，为秦统一奠定基础；商鞅虽被车裂，但秦法未废，变法并未彻底失败。",
+  "tags": [
+   "战国",
+   "变法"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0058",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "朱自清的散文《背影》中父亲给儿子买了什么？",
+  "options": [
+   "糖果",
+   "橘子",
+   "苹果",
+   "梨"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "朱自清在《背影》中描写父亲翻过月台去买橘子的场景，那份沉默深沉的父爱感动了无数读者。",
+  "tags": [
+   "现代散文",
+   "朱自清"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0059",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于臭氧层，下列说法正确的有？",
+  "options": [
+   "位于平流层",
+   "吸收紫外线",
+   "氟利昂会破坏臭氧层",
+   "臭氧层在南极上空已经完全消失"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "臭氧层在平流层中吸收大部分紫外线，是地球生命的保护伞；氟利昂破坏臭氧层，但经全球治理正在缓慢恢复。",
+  "tags": [
+   "大气",
+   "环保"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0060",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些经线是东西半球的分界线？",
+  "options": [
+   "西经20°",
+   "东经160°",
+   "本初子午线0°",
+   "东经120°"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "东西半球分界线是西经20°和东经160°组成的经线圈；本初子午线和东经120°不是。",
+  "tags": [
+   "经纬度",
+   "半球"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0061",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "3的阶乘（3!）等于多少？",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "27"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "3!=3×2×1=6。阶乘表示从1到n的连乘积。",
+  "tags": [
+   "代数",
+   "阶乘"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0062",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电影《阿凡达》中潘多拉星球的原住民是？",
+  "options": [
+   "纳美人",
+   "艾沃人",
+   "罗克人",
+   "维斯特人"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "纳美人（Na'vi）是潘多拉星球上身高约3米的蓝色皮肤原住民，与自然和谐共生。",
+  "tags": [
+   "电影",
+   "科幻"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0063",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种运动主要属于有氧运动？",
+  "options": [
+   "举重",
+   "短跑",
+   "慢跑",
+   "跳远"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "有氧运动指中等强度、长时间、有节奏的运动（慢跑、游泳、骑行等），能增强心肺功能、消耗脂肪。",
+  "tags": [
+   "健康",
+   "运动"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0064",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"指鹿为马\"的典故，下列说法正确的有？",
+  "options": [
+   "主人公是赵高",
+   "发生在秦朝末年",
+   "目的是测试群臣是否顺从",
+   "主人公是曹操"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "秦末宦官赵高为测试群臣是否顺从，献鹿于秦二世称是马，不顺从者后来被清洗。",
+  "tags": [
+   "成语典故",
+   "秦朝"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0065",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"我对这片土地爱得深沉\"出自艾青的哪首诗？",
+  "options": [
+   "《大堰河——我的保姆》",
+   "《我爱这土地》",
+   "《北方》",
+   "《向太阳》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"为什么我的眼里常含泪水？因为我对这土地爱得深沉\"出自艾青1938年的《我爱这土地》。",
+  "tags": [
+   "现代诗",
+   "艾青"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0066",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种疾病与胰岛素缺乏直接相关？",
+  "options": [
+   "高血压",
+   "糖尿病",
+   "冠心病",
+   "哮喘"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1型糖尿病是胰岛素绝对缺乏，2型以胰岛素抵抗为主；胰岛素由胰岛β细胞分泌，调节血糖。",
+  "tags": [
+   "医学",
+   "内分泌"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0067",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是亚洲和欧洲的分界线？",
+  "options": [
+   "乌拉尔山脉",
+   "大高加索山脉",
+   "马六甲海峡",
+   "土耳其海峡"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "亚欧分界线包括乌拉尔山脉、乌拉尔河、里海、大高加索山脉、土耳其海峡等；马六甲海峡在东南亚。",
+  "tags": [
+   "大洲分界",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0068",
+  "stage": "platinum",
+  "category": "math",
+  "type": "single",
+  "difficulty": 4,
+  "question": "如果x+5=12，那么x等于多少？",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "x+5=12，两边减5，得x=7。",
+  "tags": [
+   "代数",
+   "方程"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0069",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "周星驰电影《大话西游》中至尊宝的台词\"曾经有一份真挚的爱情\"结尾是？",
+  "options": [
+   "我一定会好好珍惜",
+   "我没有好好珍惜",
+   "我从未拥有过",
+   "我希望再来一次"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"曾经有一份真挚的爱情摆在我面前，我没有好好珍惜，直到失去才追悔莫及\"是《大话西游》经典台词。",
+  "tags": [
+   "电影",
+   "周星驰"
+  ]
+ },
+ {
+  "id": "q_s2_platinum_0070",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种食物在发芽后会产生有毒的龙葵素？",
+  "options": [
+   "土豆",
+   "红薯",
+   "洋葱",
+   "大蒜"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "土豆发芽或变绿后龙葵素含量大增，食用后可能引起中毒症状（恶心、呕吐、腹泻），应深挖去芽或弃食。",
+  "tags": [
+   "食品安全",
+   "植物毒素"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0001",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "“淝水之战”中前秦的统帅是谁？",
+  "options": [
+   "苻坚",
+   "姚苌",
+   "慕容垂",
+   "拓跋珪"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "383年前秦皇帝苻坚率大军南下攻东晋，在淝水被谢玄所率北府兵以少胜多击溃，前秦由此衰落。",
+  "tags": [
+   "战役",
+   "魏晋"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0002",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "“驱除鞑虏，恢复中华”的口号最早由谁提出？",
+  "options": [
+   "孙中山",
+   "黄兴",
+   "章太炎",
+   "朱元璋"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "章太炎在1903年《驳康有为论革命书》中最早提出此口号，后孙中山将其纳入同盟会纲领。",
+  "tags": [
+   "近代史",
+   "革命"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0003",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "北魏孝文帝改革的内容不包括下列哪项？",
+  "options": [
+   "迁都洛阳",
+   "改用汉语",
+   "推行均田制",
+   "废除科举制"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "孝文帝推行汉化：迁都洛阳、改汉语汉姓、穿汉服、通汉婚、推行均田制；科举制隋朝才创立。",
+  "tags": [
+   "北魏",
+   "改革"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0004",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "关于“澶渊之盟”，下列说法正确的是？",
+  "options": [
+   "是北宋与辽之间的和约",
+   "北宋每年向辽送岁币",
+   "双方约为兄弟之国",
+   "此后宋辽百年无大战"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1005年北宋与辽在澶州订立和约，宋每年向辽送银十万两、绢二十万匹，约为兄弟之国，此后百年间基本维持和平。",
+  "tags": [
+   "宋朝",
+   "外交"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0005",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪些是唐朝的治世或盛世？",
+  "options": [
+   "贞观之治",
+   "开元盛世",
+   "文景之治",
+   "永徽之治"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "贞观之治（太宗）、开元盛世（玄宗）、永徽之治（高宗）均为唐朝；文景之治是西汉。",
+  "tags": [
+   "唐朝",
+   "盛世"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0006",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于“洋务运动”，下列说法正确的有？",
+  "options": [
+   "发生在晚清",
+   "核心口号是“师夷长技以自强”",
+   "代表人物有李鸿章、张之洞",
+   "最终使中国完全实现了近代化"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "洋务运动是19世纪60-90年代清政府的自救运动，兴办军事和民用工业、建新式海陆军，甲午战败标志运动破产。",
+  "tags": [
+   "近代史",
+   "洋务"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0007",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪些战役发生在东汉末年至三国时期？",
+  "options": [
+   "官渡之战",
+   "赤壁之战",
+   "夷陵之战",
+   "淝水之战"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "官渡之战（200年）、赤壁之战（208年）、夷陵之战（222年）均属三国前后；淝水之战是东晋时期。",
+  "tags": [
+   "三国",
+   "战役"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0008",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "关于“郑和下西洋”，下列说法正确的是？",
+  "options": [
+   "发生在明朝永乐年间",
+   "最远到达非洲东海岸",
+   "比哥伦布首航美洲早半个多世纪",
+   "目的是殖民扩张"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1405-1433年郑和七下西洋，比1492年哥伦布首航早87年，最远到东非，目的是宣扬国威和朝贡贸易，非殖民扩张。",
+  "tags": [
+   "明朝",
+   "航海"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0009",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "“落霞与孤鹜齐飞，秋水共长天一色”出自谁的文赋？",
+  "options": [
+   "李白",
+   "王勃",
+   "苏轼",
+   "杜牧"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自初唐王勃《滕王阁序》，以晚霞、飞鸟、秋水构成绝美画面，成为传世佳句。",
+  "tags": [
+   "唐文",
+   "名句"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0010",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "诺贝尔文学奖第一位亚洲获奖者是？",
+  "options": [
+   "莫言",
+   "川端康成",
+   "泰戈尔",
+   "大江健三郎"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "泰戈尔（印度）1913年获诺贝尔文学奖，是第一位获此殊荣的亚洲作家，代表作《吉檀迦利》。",
+  "tags": [
+   "诺贝尔奖",
+   "外国文学"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0011",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪部不是雨果的作品？",
+  "options": [
+   "《悲惨世界》",
+   "《巴黎圣母院》",
+   "《红与黑》",
+   "《九三年》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《红与黑》是司汤达的作品；雨果的代表作有《悲惨世界》《巴黎圣母院》《九三年》等。",
+  "tags": [
+   "外国文学",
+   "雨果"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0012",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些作品是鲁迅所写？",
+  "options": [
+   "《阿Q正传》",
+   "《祝福》",
+   "《家》",
+   "《狂人日记》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《阿Q正传》《祝福》《狂人日记》均出自鲁迅；《家》是巴金的作品。",
+  "tags": [
+   "鲁迅",
+   "现代文学"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0013",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于中国“四大名著”？",
+  "options": [
+   "《红楼梦》",
+   "《西游记》",
+   "《聊斋志异》",
+   "《三国演义》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "四大名著是《红楼梦》《西游记》《水浒传》《三国演义》；《聊斋志异》是蒲松龄的文言短篇小说集。",
+  "tags": [
+   "四大名著",
+   "古典小说"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0014",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于莎士比亚，下列说法正确的有？",
+  "options": [
+   "英国文艺复兴时期戏剧家",
+   "四大悲剧包括《哈姆雷特》",
+   "被称为“人类文学的奥林匹斯山”上的巨人",
+   "《罗密欧与朱丽叶》属于四大悲剧"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "莎士比亚是英国文艺复兴时期最伟大的戏剧家，四大悲剧是《哈姆雷特》《奥赛罗》《李尔王》《麦克白》；《罗密欧与朱丽叶》不属四大。",
+  "tags": [
+   "外国文学",
+   "莎士比亚"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0015",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于杜甫，下列说法正确的有？",
+  "options": [
+   "被称为“诗圣”",
+   "与李白并称“李杜”",
+   "代表作有《三吏》《三别》",
+   "是豪放派词人代表"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "杜甫是唐代伟大现实主义诗人，被称为“诗圣”，与李白并称“李杜”，代表作《三吏》《三别》《春望》等；豪放派是宋词概念。",
+  "tags": [
+   "唐诗",
+   "杜甫"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0016",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是朱自清的散文作品？",
+  "options": [
+   "《背影》",
+   "《荷塘月色》",
+   "《春》",
+   "《繁星》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "朱自清代表作有《背影》《荷塘月色》《春》等；《繁星》是冰心的散文诗集。",
+  "tags": [
+   "现代散文",
+   "朱自清"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0017",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪位科学家提出了能量量子假说？",
+  "options": [
+   "爱因斯坦",
+   "普朗克",
+   "玻尔",
+   "德布罗意"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1900年普朗克提出能量辐射是量子化的，量子力学由此开端，他因此获1918年诺贝尔物理学奖。",
+  "tags": [
+   "物理",
+   "量子力学"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0018",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "人体内含量最多的元素是？",
+  "options": [
+   "碳",
+   "氢",
+   "氧",
+   "氮"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "氧约占人体质量的65%，主要以水的形式存在；碳约18%、氢约10%、氮约3%。",
+  "tags": [
+   "化学",
+   "人体"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0019",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种粒子带负电荷且存在于原子核外？",
+  "options": [
+   "质子",
+   "中子",
+   "电子",
+   "光子"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "电子带负电，在原子核外不同能级上运动；质子带正电在核内，中子不带电也在核内。",
+  "tags": [
+   "物理",
+   "粒子"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0020",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于化学变化，下列说法正确的有？",
+  "options": [
+   "有新物质生成",
+   "可能伴随发光发热",
+   "原子种类发生改变",
+   "一定伴随颜色变化"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "化学变化有新物质生成并常伴随发光、发热等能量变化，但原子种类不变（核反应才是原子层面的变化）；颜色变化不是判据。",
+  "tags": [
+   "化学",
+   "物质变化"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0021",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "关于光合作用，下列说法正确的是？",
+  "options": [
+   "吸收二氧化碳",
+   "释放氧气",
+   "需要光能",
+   "在细胞核中进行"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "光合作用在叶绿体中进行，吸收CO₂和水，利用光能合成有机物并释放O₂。",
+  "tags": [
+   "生物",
+   "光合作用"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0022",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪些属于太阳系的类地行星（岩石行星）？",
+  "options": [
+   "水星",
+   "金星",
+   "地球",
+   "木星"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "类地行星有水星、金星、地球、火星（岩石表面）；木星是气态巨行星。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0023",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于DNA和RNA，下列说法正确的有？",
+  "options": [
+   "DNA是脱氧核糖核酸",
+   "RNA是核糖核酸",
+   "DNA通常是双链结构",
+   "RNA携带全部遗传信息"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "DNA是脱氧核糖核酸通常为双链，是主要遗传物质；RNA是核糖核酸通常为单链，参与蛋白质合成等过程。",
+  "tags": [
+   "生物",
+   "遗传"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0024",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "关于牛顿第三定律，下列说法正确的是？",
+  "options": [
+   "力总是成对出现",
+   "作用力与反作用力大小相等",
+   "作用力与反作用力方向相反",
+   "作用力与反作用力作用在同一物体上"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "牛顿第三定律：作用力和反作用力大小相等、方向相反、分别作用在两个不同物体上。",
+  "tags": [
+   "物理",
+   "牛顿定律"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0025",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种电池是可充电的二次电池？",
+  "options": [
+   "普通干电池",
+   "锂离子电池",
+   "一次性纽扣电池",
+   "一次性碱锰电池"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "锂离子电池是可充电的二次电池，充放电是锂离子在正负极间嵌入脱出的可逆反应；普通干电池和纽扣电池不可充电。",
+  "tags": [
+   "化学",
+   "能源"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0026",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个城市位于南半球？",
+  "options": [
+   "北京",
+   "伦敦",
+   "悉尼",
+   "纽约"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "悉尼位于澳大利亚东南沿海，纬度约南纬33°，是南半球最大城市之一；北京、伦敦、纽约都在北半球。",
+  "tags": [
+   "城市",
+   "半球"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0027",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "世界上海拔最高的大淡水湖是？",
+  "options": [
+   "里海",
+   "贝加尔湖",
+   "的的喀喀湖",
+   "青海湖"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "的的喀喀湖位于秘鲁和玻利维亚交界处，海拔约3812米，是世界海拔最高的大淡水湖。",
+  "tags": [
+   "湖泊",
+   "海拔"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0028",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个国家不属于“金砖国家”创始成员？",
+  "options": [
+   "中国",
+   "俄罗斯",
+   "韩国",
+   "印度"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "金砖国家（BRICS）创始成员包括巴西、俄罗斯、印度、中国，2010年加入南非；韩国不属于金砖国家。",
+  "tags": [
+   "国际组织",
+   "国家"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0029",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些地貌与板块运动直接相关？",
+  "options": [
+   "喜马拉雅山脉",
+   "东非大裂谷",
+   "日本列岛",
+   "撒哈拉沙漠"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "板块碰撞形成喜马拉雅山脉，张裂形成东非大裂谷，俯冲带形成日本列岛及火山海沟；撒哈拉沙漠的形成与大气环流有关。",
+  "tags": [
+   "板块构造",
+   "地貌"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0030",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于洋流对气候的影响，下列说法正确的有？",
+  "options": [
+   "暖流增温增湿",
+   "寒流降温减湿",
+   "北大西洋暖流使西北欧温暖",
+   "秘鲁寒流使沿岸增湿"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "暖流流经海域增温增湿，寒流降温减湿；北大西洋暖流使西北欧冬季比同纬度温暖；秘鲁寒流使南美西岸干燥。",
+  "tags": [
+   "洋流",
+   "气候"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0031",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些国家位于环太平洋火山地震带？",
+  "options": [
+   "日本",
+   "智利",
+   "新西兰",
+   "英国"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "环太平洋火山地震带上的国家有日本、智利、新西兰、菲律宾、印尼等；英国位于欧亚板块内部，远离板块边界。",
+  "tags": [
+   "火山地震",
+   "板块"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0032",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于地球大气层，下列说法正确的有？",
+  "options": [
+   "对流层天气现象最丰富",
+   "平流层含有臭氧层",
+   "中间层是温度最低的区域",
+   "外逸层空气最稠密"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "对流层集中了大部分水汽和天气现象，平流层臭氧吸收紫外线，中间层温度最低约-90℃；外逸层空气极其稀薄。",
+  "tags": [
+   "大气",
+   "分层"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0033",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "世界上面积最大的内陆国是？",
+  "options": [
+   "蒙古",
+   "哈萨克斯坦",
+   "乍得",
+   "阿富汗"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "哈萨克斯坦面积约272万平方公里，是世界最大的内陆国，西临里海但不临开阔海域。",
+  "tags": [
+   "国家",
+   "内陆国"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0034",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "sin45° + cos45° 的值是多少？",
+  "options": [
+   "1",
+   "√2",
+   "√3",
+   "0"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "sin45°=cos45°=√2/2，所以sin45°+cos45°=√2/2+√2/2=√2。",
+  "tags": [
+   "三角函数"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0035",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "正十边形的每个外角是多少度？",
+  "options": [
+   "18°",
+   "36°",
+   "45°",
+   "72°"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正n边形外角和为360°，每个外角=360°÷n=360°÷10=36°。",
+  "tags": [
+   "几何",
+   "多边形"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0036",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "2的10次方（2¹⁰）的值是多少？",
+  "options": [
+   "256",
+   "512",
+   "1024",
+   "2048"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "2¹⁰=1024，是计算机科学中常见的数值（1KB=1024B的由来）。",
+  "tags": [
+   "代数",
+   "指数"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0037",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些数是质数？",
+  "options": [
+   "97",
+   "89",
+   "91",
+   "87"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "97和89都是质数；91=7×13，87=3×29，都是合数。",
+  "tags": [
+   "数论",
+   "质数"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0038",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于概率，下列说法正确的有？",
+  "options": [
+   "必然事件概率为1",
+   "不可能事件概率为0",
+   "任何事件概率都在0到1之间",
+   "公平硬币抛出正面概率为0.6"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "概率范围[0,1]，必然事件=1，不可能事件=0；公平硬币正反面概率各0.5。",
+  "tags": [
+   "概率"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0039",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是轴对称图形？",
+  "options": [
+   "正方形",
+   "等腰三角形",
+   "平行四边形",
+   "圆"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "正方形有4条对称轴，等腰三角形有1条对称轴，圆有无数条；一般平行四边形不是轴对称（是中心对称）。",
+  "tags": [
+   "几何",
+   "对称"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0040",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "袋中有4红3白共7球，随机摸出2球不放回，下列说法正确的有？",
+  "options": [
+   "都是红球的概率是6/21",
+   "都是白球的概率是3/21",
+   "至少一个红球的概率是18/21",
+   "一红一白的概率是7/21"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "C(7,2)=21种取法；4红取2=C(4,2)=6；3白取2=C(3,2)=3；一红一白=4×3=12，概率12/21不是7/21。",
+  "tags": [
+   "概率",
+   "组合"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0041",
+  "stage": "diamond",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些等式成立？",
+  "options": [
+   "log₂8=3",
+   "2³=8",
+   "log₃9=2",
+   "3³=27"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "log₂8=3（因为2³=8）；log₃9=2（因为3²=9）；3³=27也成立。",
+  "tags": [
+   "对数",
+   "指数"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0042",
+  "stage": "diamond",
+  "category": "math",
+  "type": "single",
+  "difficulty": 5,
+  "question": "一个圆锥底面半径3、高4，它的体积是多少？",
+  "options": [
+   "12π",
+   "36π",
+   "24π",
+   "48π"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "圆锥V=1/3·πr²h=1/3×π×9×4=12π。",
+  "tags": [
+   "几何",
+   "体积"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0043",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "电影《星际穿越》中的超大质量黑洞叫什么名字？",
+  "options": [
+   "萨根蒂利亚",
+   "卡冈图雅",
+   "甘尼米德",
+   "萨根黑洞"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《星际穿越》中的黑洞叫卡冈图雅（Gargantua），其视觉呈现基于物理学家基普·索恩的广义相对论计算。",
+  "tags": [
+   "电影",
+   "科幻"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0044",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "宫崎骏动画《幽灵公主》的故事背景是日本哪个时代？",
+  "options": [
+   "平安时代",
+   "室町时代",
+   "江户时代",
+   "镰仓时代"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《幽灵公主》设定在日本室町时代（约14-16世纪），展现人与自然的冲突。",
+  "tags": [
+   "动画",
+   "宫崎骏"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0045",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《教父》中老教父维托·柯里昂的扮演者是谁？",
+  "options": [
+   "阿尔·帕西诺",
+   "马龙·白兰度",
+   "罗伯特·德尼罗",
+   "詹姆斯·凯恩"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马龙·白兰度饰演老教父维托·柯里昂，凭此角获得奥斯卡最佳男主角。",
+  "tags": [
+   "电影",
+   "经典"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0046",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些电影是克里斯托弗·诺兰执导的？",
+  "options": [
+   "《盗梦空间》",
+   "《星际穿越》",
+   "《阿凡达》",
+   "《记忆碎片》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《盗梦空间》《星际穿越》《记忆碎片》都是诺兰作品；《阿凡达》是卡梅隆执导的。",
+  "tags": [
+   "电影",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0047",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于宫崎骏动画，下列说法正确的有？",
+  "options": [
+   "《千与千寻》获奥斯卡最佳动画长片",
+   "《龙猫》中的龙猫是森林守护者",
+   "《幽灵公主》背景是室町时代",
+   "宫崎骏从未获得过奥斯卡"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《千与千寻》获第75届奥斯卡最佳动画长片奖，宫崎骏本人于2014年获奥斯卡终身成就奖。",
+  "tags": [
+   "动画",
+   "宫崎骏"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0048",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列华语电影中，唯一获得戛纳金棕榈奖的是？",
+  "options": [
+   "《霸王别姬》",
+   "《活着》",
+   "《一一》",
+   "《花样年华》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1993年陈凯歌《霸王别姬》是华语电影唯一获戛纳金棕榈奖的影片；《活着》获评审团大奖，《花样年华》获最佳技术奖，《一一》获最佳导演。",
+  "tags": [
+   "电影",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0049",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是周星驰执导或主演的电影？",
+  "options": [
+   "《大话西游》",
+   "《功夫》",
+   "《让子弹飞》",
+   "《美人鱼》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《大话西游》《功夫》《美人鱼》是周星驰作品；《让子弹飞》是姜文作品。",
+  "tags": [
+   "电影",
+   "周星驰"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0050",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "电影《楚门的世界》中楚门生活的地方其实是什么？",
+  "options": [
+   "精神病院",
+   "大型真人秀摄影棚",
+   "虚拟现实世界",
+   "政府实验基地"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《楚门的世界》中楚门从出生起就生活在巨大摄影棚里，他的一切都被全球直播，是真人秀主角。",
+  "tags": [
+   "电影",
+   "经典"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0051",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种物质不属于人体必需营养素？",
+  "options": [
+   "蛋白质",
+   "膳食纤维",
+   "酒精",
+   "脂肪"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "人体必需营养素包括蛋白质、脂类、碳水化合物、维生素、矿物质、水和膳食纤维；酒精不是营养素。",
+  "tags": [
+   "营养",
+   "健康"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0052",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "成年人安静状态下正常心率范围是每分钟多少次？",
+  "options": [
+   "40-60次",
+   "60-100次",
+   "100-140次",
+   "140-180次"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "成年人安静时正常心率为60-100次/分；低于60为心动过缓，高于100为心动过速（运动时升高属正常）。",
+  "tags": [
+   "医学",
+   "心率"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0053",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种烹饪方式产生的有害物质通常最少？",
+  "options": [
+   "炭火烧烤",
+   "油炸",
+   "蒸煮",
+   "烟熏"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "蒸煮温度低（≤100℃），几乎不产生苯并芘、杂环胺等有害物；烧烤、油炸、烟熏高温烹饪都会产生更多有害物质。",
+  "tags": [
+   "饮食健康",
+   "烹饪"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0054",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于食品营养标签，下列说法正确的有？",
+  "options": [
+   "NRV%表示营养素参考值百分比",
+   "反式脂肪应尽量少摄入",
+   "“0脂肪”等于“0热量”",
+   "钠含量过高不利于血压控制"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "NRV%表示每100g食品中营养素占每日推荐量的比例；反式脂肪和过量钠都应控制；“0脂肪”食品可能含大量糖，不等于0热量。",
+  "tags": [
+   "食品安全",
+   "标签"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0055",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于健康的睡眠习惯？",
+  "options": [
+   "固定作息时间",
+   "睡前避免蓝光刺激",
+   "睡前适量运动到疲劳",
+   "保持卧室黑暗安静"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "固定作息、睡前远离手机蓝光、黑暗安静的卧室环境都有助于睡眠；睡前剧烈运动会使神经兴奋反而影响入睡。",
+  "tags": [
+   "健康",
+   "睡眠"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0056",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于家用电器的安全使用，下列说法正确的有？",
+  "options": [
+   "湿手不能触碰插座",
+   "电器着火先断电再灭火",
+   "可以使用铝线替代保险丝",
+   "大功率电器不宜共用一个插排"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "湿手触电风险高；电器着火应先断电再用干粉灭火器或沙土灭火；铝线替代保险丝会失去保护作用引发火灾；大功率电器共用插排易过载。",
+  "tags": [
+   "安全常识",
+   "用电"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0057",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于“黄金抢救4分钟”内的正确急救做法？",
+  "options": [
+   "立即拨打120",
+   "立即开始心肺复苏",
+   "大声拍打患者测试反应",
+   "给昏迷患者喂水"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "心脏骤停后4分钟内是抢救黄金期：呼叫120、判断意识（轻拍重唤）、立即胸外按压；给昏迷患者喂水可能窒息。",
+  "tags": [
+   "急救安全",
+   "心肺复苏"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0058",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于运动健康，下列说法正确的有？",
+  "options": [
+   "有氧运动主要靠脂肪供能",
+   "力量训练能增加肌肉量",
+   "运动后立即大量饮用冰水",
+   "每周建议中等强度运动150分钟以上"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "中等强度有氧靠脂肪供能为主；力量训练增肌；世卫建议每周至少150分钟中等强度运动；运动后猛灌冰水刺激肠胃和心脏。",
+  "tags": [
+   "健康",
+   "运动"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0059",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种食品添加剂的主要作用是防腐？",
+  "options": [
+   "山梨酸钾",
+   "胭脂红",
+   "阿斯巴甜",
+   "柠檬酸"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "山梨酸钾是常用防腐剂；胭脂红是着色剂，阿斯巴甜是甜味剂，柠檬酸是酸度调节剂。",
+  "tags": [
+   "食品安全",
+   "添加剂"
+  ]
+ },
+ {
+  "id": "q_s2_diamond_0060",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "室内燃气泄漏时，下列哪种做法是正确的？",
+  "options": [
+   "立即开灯查看",
+   "立即打开门窗通风并关闭阀门",
+   "用打火机检查漏点",
+   "立即开启抽油烟机排气"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "燃气泄漏严禁触动电器开关和明火（电火花可能引爆），应先关阀门、轻开窗通风，到室外再打电话报修。",
+  "tags": [
+   "安全常识",
+   "燃气"
+  ]
+ },
+ {
+  "id": "q_s2_king_0001",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "“罢黜百家，独尊儒术”是哪位皇帝采纳董仲舒的建议推行的？",
+  "options": [
+   "汉高祖",
+   "汉文帝",
+   "汉武帝",
+   "汉宣帝"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "汉武帝采纳董仲舒建议罢黜百家、独尊儒术，设立太学、以五经取士，儒学从此成为两千年正统思想。",
+  "tags": [
+   "汉朝",
+   "思想"
+  ]
+ },
+ {
+  "id": "q_s2_king_0002",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "“万历三大征”不包括下列哪次战争？",
+  "options": [
+   "宁夏之役",
+   "朝鲜之役",
+   "播州之役",
+   "土木堡之役"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "万历三大征指宁夏哱拜之役、抗倭援朝之役、播州杨应龙之役；土木堡之役发生在正统年间（1449年），早于万历。",
+  "tags": [
+   "明朝",
+   "战争"
+  ]
+ },
+ {
+  "id": "q_s2_king_0003",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国历史上在位时间最长的皇帝是？",
+  "options": [
+   "汉武帝",
+   "唐玄宗",
+   "康熙帝",
+   "乾隆帝"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "康熙帝8岁登基在位61年（1661-1722），是中国历史上在位最长的皇帝；乾隆实际掌权64年但名义在位60年。",
+  "tags": [
+   "清朝",
+   "帝王"
+  ]
+ },
+ {
+  "id": "q_s2_king_0004",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于“辛亥革命”，下列说法正确的有？",
+  "options": [
+   "爆发于1911年",
+   "标志性事件是武昌起义",
+   "推翻了清朝统治",
+   "建立了完整意义的资产阶级共和国"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1911年武昌起义引发辛亥革命，推翻清朝、结束帝制，但革命果实被袁世凯窃取，未建立稳固的资产阶级共和国。",
+  "tags": [
+   "近代史",
+   "革命"
+  ]
+ },
+ {
+  "id": "q_s2_king_0005",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些历史事件发生在北宋？",
+  "options": [
+   "靖康之变",
+   "王安石变法",
+   "澶渊之盟",
+   "靖难之役"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "澶渊之盟（1005）、王安石变法（1069）、靖康之变（1127）均发生在北宋；靖难之役是明朝朱棣夺位战争。",
+  "tags": [
+   "宋朝",
+   "事件"
+  ]
+ },
+ {
+  "id": "q_s2_king_0006",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于“西安事变”，下列说法正确的有？",
+  "options": [
+   "发生于1936年",
+   "张学良、杨虎城发动",
+   "促成国共第二次合作",
+   "事件得到和平解决"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "1936年12月张学良、杨虎城兵谏扣蒋，中共斡旋下和平解决，促成抗日民族统一战线（国共第二次合作）的建立。",
+  "tags": [
+   "近代史",
+   "西安事变"
+  ]
+ },
+ {
+  "id": "q_s2_king_0007",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于《南京条约》的内容，下列说法正确的有？",
+  "options": [
+   "割让香港岛",
+   "赔款白银2100万银元",
+   "开放五口通商",
+   "中国完全获得了关税自主权"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1842年《南京条约》割让香港岛、赔款2100万银元、开放广厦福宁上五口通商，但协定关税使中国丧失关税自主权。",
+  "tags": [
+   "近代史",
+   "条约"
+  ]
+ },
+ {
+  "id": "q_s2_king_0008",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "“开元通宝”是哪个朝代铸造的货币？",
+  "options": [
+   "汉朝",
+   "唐朝",
+   "宋朝",
+   "元朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "唐高祖武德四年（621年）铸开元通宝，开创了以“通宝”为名的货币体系，“开元”是开辟新纪元之意，非年号。",
+  "tags": [
+   "唐朝",
+   "经济"
+  ]
+ },
+ {
+  "id": "q_s2_king_0009",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "“问渠那得清如许，为有源头活水来”的作者是？",
+  "options": [
+   "陆游",
+   "朱熹",
+   "程颢",
+   "王阳明"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自南宋理学家朱熹《观书有感》，以方塘喻治学，源头活水喻不断汲取新知。",
+  "tags": [
+   "宋诗",
+   "理学"
+  ]
+ },
+ {
+  "id": "q_s2_king_0010",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "《百年孤独》中布恩迪亚家族的第一代族长叫什么？",
+  "options": [
+   "奥雷里亚诺",
+   "何塞·阿尔卡蒂奥",
+   "阿玛兰妲",
+   "乌尔苏拉"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "何塞·阿尔卡蒂奥·布恩迪亚是家族第一代，沉迷炼金与科学幻想，最终疯癫被绑在栗树下；乌尔苏拉是他的妻子。",
+  "tags": [
+   "外国文学",
+   "百年孤独"
+  ]
+ },
+ {
+  "id": "q_s2_king_0011",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "“两情若是久长时，又岂在朝朝暮暮”出自谁的词？",
+  "options": [
+   "柳永",
+   "秦观",
+   "李清照",
+   "晏殊"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "此句出自北宋秦观《鹊桥仙·纤云弄巧》，借牛郎织女写超越朝暮的永恒爱情。",
+  "tags": [
+   "宋词",
+   "秦观"
+  ]
+ },
+ {
+  "id": "q_s2_king_0012",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于《红楼梦》，下列说法正确的有？",
+  "options": [
+   "前八十回为曹雪芹所著",
+   "后四十回一般认为高鹗续写",
+   "“金陵十二钗”指十二位女性人物",
+   "全书共一百二十回"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "通行本《红楼梦》共120回，前80回曹雪芹著，后40回一般认为高鹗（或无名氏）续；金陵十二钗指林黛玉、薛宝钗等12位女子。",
+  "tags": [
+   "红楼梦",
+   "四大名著"
+  ]
+ },
+ {
+  "id": "q_s2_king_0013",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些人物是唐宋八大家？",
+  "options": [
+   "韩愈",
+   "柳宗元",
+   "李白",
+   "王安石"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "唐宋八大家指唐代的韩愈、柳宗元和宋代的欧阳修、苏洵、苏轼、苏辙、王安石、曾巩；李白是诗人非八大家。",
+  "tags": [
+   "唐宋八大家",
+   "古文"
+  ]
+ },
+ {
+  "id": "q_s2_king_0014",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于世界文学名著，下列说法正确的有？",
+  "options": [
+   "《战争与和平》作者是托尔斯泰",
+   "《悲惨世界》作者是雨果",
+   "《红与黑》作者是巴尔扎克",
+   "《变形记》作者是卡夫卡"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《红与黑》的作者是司汤达，不是巴尔扎克；其余对应关系均正确。",
+  "tags": [
+   "外国文学",
+   "名著"
+  ]
+ },
+ {
+  "id": "q_s2_king_0015",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国现代文学史上“问题小说”的代表作家是？",
+  "options": [
+   "叶圣陶",
+   "沈从文",
+   "施蛰存",
+   "张恨水"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "叶圣陶以《倪焕之》《这也是一个人？》等“问题小说”开风气之先，关注教育与社会人生问题。",
+  "tags": [
+   "现代文学",
+   "问题小说"
+  ]
+ },
+ {
+  "id": "q_s2_king_0016",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "元素周期表中第1号元素和最后一位天然元素分别是？",
+  "options": [
+   "氢和铀",
+   "氢和钚",
+   "氦和铀",
+   "氢和锔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1号是氢，92号铀是最后一种天然存在量可观的元素，93号镎之后主要是人工合成元素。",
+  "tags": [
+   "化学",
+   "元素周期表"
+  ]
+ },
+ {
+  "id": "q_s2_king_0017",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "DNA双螺旋结构的发现者是谁？",
+  "options": [
+   "孟德尔和摩尔根",
+   "沃森和克里克",
+   "达尔文和赫胥黎",
+   "鲍林和富兰克林"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1953年沃森和克里克依据X射线衍射数据提出DNA双螺旋模型，1962年获诺贝尔奖；富兰克林的衍射照片是关键证据。",
+  "tags": [
+   "生物",
+   "遗传"
+  ]
+ },
+ {
+  "id": "q_s2_king_0018",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个物理量的单位不是以科学家名字命名的？",
+  "options": [
+   "牛顿",
+   "焦耳",
+   "千克",
+   "安培"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "牛顿（力）、焦耳（能量）、安培（电流）都以科学家命名；千克是质量基本单位，源自法国“grave”传统，非人名。",
+  "tags": [
+   "物理",
+   "单位"
+  ]
+ },
+ {
+  "id": "q_s2_king_0019",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于进化论，下列说法正确的有？",
+  "options": [
+   "达尔文提出自然选择学说",
+   "《物种起源》1859年出版",
+   "进化论证明了用进废退是正确的",
+   "现代进化论综合了遗传学成果"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "达尔文1859年出版《物种起源》提出自然选择；“用进废退”是拉马克的观点已被否定；现代综合进化论融合了孟德尔遗传学。",
+  "tags": [
+   "生物",
+   "进化论"
+  ]
+ },
+ {
+  "id": "q_s2_king_0020",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些发现获得过诺贝尔物理学奖？",
+  "options": [
+   "发现X射线",
+   "发现放射性",
+   "发现电子",
+   "提出能量量子假说"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "伦琴（X射线1901首届）、贝克勒尔（放射性1903）、汤姆逊（电子1906）、普朗克（量子假说1918）都因此获奖。",
+  "tags": [
+   "物理",
+   "诺贝尔奖"
+  ]
+ },
+ {
+  "id": "q_s2_king_0021",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于化学元素，下列说法正确的有？",
+  "options": [
+   "金符号Au来自拉丁语aurum",
+   "钠符号Na来自拉丁语natrium",
+   "铁符号Fe来自德语Eisen",
+   "钾符号K来自拉丁语kalium"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Au、Na、K都源自拉丁语；Fe来自拉丁语ferrum，不是德语Eisen。",
+  "tags": [
+   "化学",
+   "元素符号"
+  ]
+ },
+ {
+  "id": "q_s2_king_0022",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "世界上第一台通用电子计算机是？",
+  "options": [
+   "ENIAC",
+   "UNIVAC",
+   "EDVAC",
+   "Apple I"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "ENIAC于1946年在宾夕法尼亚大学诞生，用约18000个电子管，最初为计算弹道而造，是公认的第一台通用电子计算机。",
+  "tags": [
+   "计算机",
+   "科技史"
+  ]
+ },
+ {
+  "id": "q_s2_king_0023",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个海峡沟通了红海与亚丁湾？",
+  "options": [
+   "霍尔木兹海峡",
+   "曼德海峡",
+   "博斯普鲁斯海峡",
+   "莫桑比克海峡"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "曼德海峡连接红海与亚丁湾（印度洋），是苏伊士运河航线的咽喉，最窄处约26公里。",
+  "tags": [
+   "海峡",
+   "航运"
+  ]
+ },
+ {
+  "id": "q_s2_king_0024",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "世界上最大的群岛国家是？",
+  "options": [
+   "菲律宾",
+   "日本",
+   "印度尼西亚",
+   "马来西亚"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "印度尼西亚由约17500个岛屿组成，是世界上最大的群岛国家；菲律宾约7641个岛居第二。",
+  "tags": [
+   "国家",
+   "群岛"
+  ]
+ },
+ {
+  "id": "q_s2_king_0025",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "撒哈拉沙漠的形成与其海岸线平行的什么洋流有关？",
+  "options": [
+   "加那利寒流",
+   "本格拉寒流",
+   "索马里寒流",
+   "几内亚暖流"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "加那利寒流沿非洲西北海岸南下，降温减湿使沿岸干燥，是撒哈拉西部干旱的重要原因之一。",
+  "tags": [
+   "沙漠",
+   "洋流"
+  ]
+ },
+ {
+  "id": "q_s2_king_0026",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于世界地理之最，下列说法正确的有？",
+  "options": [
+   "最大的岛屿是格陵兰岛",
+   "最大的半岛是阿拉伯半岛",
+   "最深的湖泊是贝加尔湖",
+   "最大的高原是青藏高原"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "格陵兰岛最大（约217万km²）、阿拉伯半岛最大（约322万km²）、贝加尔湖最深（约1642米）；最大高原是巴西高原，青藏高原是最高的高原。",
+  "tags": [
+   "地理之最"
+  ]
+ },
+ {
+  "id": "q_s2_king_0027",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些河流注入大西洋（含其属海）？",
+  "options": [
+   "亚马逊河",
+   "尼罗河",
+   "长江",
+   "密西西比河"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "亚马逊河注入大西洋，尼罗河注入地中海（大西洋属海），密西西比河注入墨西哥湾（大西洋属海）；长江注入东海属太平洋水系。",
+  "tags": [
+   "河流",
+   "水系"
+  ]
+ },
+ {
+  "id": "q_s2_king_0028",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于中国的行政区划，下列说法正确的有？",
+  "options": [
+   "共有34个省级行政区",
+   "海南省是中国最南端的省级行政区",
+   "重庆是最年轻的直辖市",
+   "经济特区包括深圳、珠海、汕头、厦门"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "中国有34个省级行政区（含港澳台）；最南端的省是海南省（三沙市在其境内）；重庆1997年设直辖市，比海南建省晚但比港澳回归早；四大经济特区为深圳、珠海、汕头、厦门。",
+  "tags": [
+   "中国地理",
+   "行政区"
+  ]
+ },
+ {
+  "id": "q_s2_king_0029",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "斐波那契数列 1、1、2、3、5、8、13… 的第10项是多少？",
+  "options": [
+   "34",
+   "55",
+   "89",
+   "144"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "从第3项起每项是前两项之和：1、1、2、3、5、8、13、21、34、55，第10项是55。",
+  "tags": [
+   "数列",
+   "斐波那契"
+  ]
+ },
+ {
+  "id": "q_s2_king_0030",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "lg100 + log₂8 的值是多少？",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "lg100=2（10²=100），log₂8=3（2³=8），2+3=5。",
+  "tags": [
+   "对数"
+  ]
+ },
+ {
+  "id": "q_s2_king_0031",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "从5名候选人中选正、副班长各1人，共有多少种不同选法？",
+  "options": [
+   "10种",
+   "20种",
+   "25种",
+   "5种"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "正班长5种选择，选定后副班长从剩下4人中选，共5×4=20种（排列问题A(5,2)）。",
+  "tags": [
+   "排列组合"
+  ]
+ },
+ {
+  "id": "q_s2_king_0032",
+  "stage": "king",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于函数与方程，下列说法正确的有？",
+  "options": [
+   "y=x²的图像是抛物线",
+   "y=2x+1是一次函数",
+   "x²+1=0在实数范围内无解",
+   "y=1/x的定义域包含x=0"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "y=x²是抛物线，y=2x+1是一次函数，x²+1=0实数范围内无解；y=1/x的x不能取0。",
+  "tags": [
+   "代数",
+   "函数"
+  ]
+ },
+ {
+  "id": "q_s2_king_0033",
+  "stage": "king",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些图形绕轴旋转一周能形成圆柱？",
+  "options": [
+   "矩形绕其一条边旋转",
+   "矩形绕其对角线旋转",
+   "圆绕其直径所在平面外一直线旋转",
+   "矩形绕与其平行且不相交的直线旋转"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explanation": "矩形绕一条边（或绕与边平行且不相交的直线）旋转形成圆柱；绕对角线旋转形成双锥体。",
+  "tags": [
+   "几何",
+   "旋转体"
+  ]
+ },
+ {
+  "id": "q_s2_king_0034",
+  "stage": "king",
+  "category": "math",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于黄金分割，下列说法正确的有？",
+  "options": [
+   "黄金比约为0.618",
+   "黄金比是(√5-1)/2",
+   "黄金矩形去正方形后仍似黄金矩形",
+   "达·芬奇《维特鲁威人》应用了黄金比例"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "黄金比φ=(√5-1)/2≈0.618，黄金矩形截去正方形后剩余仍是黄金矩形，文艺复兴艺术大量应用黄金比例。",
+  "tags": [
+   "数学美学",
+   "黄金分割"
+  ]
+ },
+ {
+  "id": "q_s2_king_0035",
+  "stage": "king",
+  "category": "math",
+  "type": "single",
+  "difficulty": 6,
+  "question": "一个正方体内能放入的最大球的体积与正方体体积之比是多少？",
+  "options": [
+   "π/6",
+   "π/4",
+   "π/3",
+   "2π/3"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "最大球直径等于棱长a，V球=(4/3)π(a/2)³=πa³/6，V正方体=a³，比为π/6≈0.52。",
+  "tags": [
+   "几何",
+   "体积"
+  ]
+ },
+ {
+  "id": "q_s2_king_0036",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "电影《教父》系列共几部？",
+  "options": [
+   "2部",
+   "3部",
+   "4部",
+   "5部"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《教父》三部曲分别于1972、1974、1990年上映，前两部均获奥斯卡最佳影片。",
+  "tags": [
+   "电影",
+   "系列"
+  ]
+ },
+ {
+  "id": "q_s2_king_0037",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "华语电影中唯一同时获得戛纳金棕榈奖的影片是？",
+  "options": [
+   "《活着》",
+   "《霸王别姬》",
+   "《花样年华》",
+   "《大红灯笼高高挂》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1993年陈凯歌执导的《霸王别姬》获戛纳金棕榈奖，至今仍是华语电影唯一斩获该奖的作品。",
+  "tags": [
+   "电影",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s2_king_0038",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于电影奖项，下列说法正确的有？",
+  "options": [
+   "奥斯卡金像奖是美国的电影奖项",
+   "戛纳金棕榈是法国的奖项",
+   "金熊奖是柏林电影节最高奖",
+   "金球奖只颁给动画电影"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "奥斯卡由美国电影艺术与科学学院颁发，戛纳金棕榈、柏林金熊分别是法德两国电影节最高奖；金球奖覆盖电影和电视各类别。",
+  "tags": [
+   "电影",
+   "奖项"
+  ]
+ },
+ {
+  "id": "q_s2_king_0039",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些电影由克里斯托弗·诺兰执导？",
+  "options": [
+   "《蝙蝠侠：黑暗骑士》",
+   "《敦刻尔克》",
+   "《银翼杀手2049》",
+   "《奥本海默》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《黑暗骑士》《敦刻尔克》《奥本海默》都是诺兰执导；《银翼杀手2049》是丹尼斯·维伦纽瓦执导。",
+  "tags": [
+   "电影",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s2_king_0040",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于健康体检指标，下列说法正确的有？",
+  "options": [
+   "空腹血糖正常值约3.9-6.1mmol/L",
+   "总胆固醇理想值低于5.2mmol/L",
+   "尿酸男性超过420μmol/L为高尿酸",
+   "血压120/80是高血压"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "空腹血糖3.9-6.1mmol/L正常；总胆固醇理想<5.2mmol/L；男性尿酸>420μmol/L为高尿酸血症；120/80是正常血压。",
+  "tags": [
+   "医学",
+   "体检"
+  ]
+ }
+]

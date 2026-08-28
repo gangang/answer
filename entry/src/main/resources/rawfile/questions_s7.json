@@ -1,0 +1,6684 @@
+[
+ {
+  "id": "q_s7_bronze_0001",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "人民币的货币单位是什么？",
+  "options": [
+   "元",
+   "角",
+   "分",
+   "厘"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人民币的基本单位是元，辅币单位是角和分，1元=10角=100分。",
+  "tags": [
+   "货币",
+   "金融常识"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0002",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国A股市场的主板市场在上海证券交易所和哪个交易所上市交易？",
+  "options": [
+   "深圳证券交易所",
+   "北京证券交易所",
+   "香港交易所",
+   "全国股转系统"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国主板市场包括上海证券交易所和深圳证券交易所。",
+  "tags": [
+   "股票",
+   "证券市场"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0003",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "阿里巴巴集团由谁创立？",
+  "options": [
+   "马化腾",
+   "马云",
+   "李彦宏",
+   "刘强东"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "阿里巴巴集团由马云于1999年在杭州创立，最初是一个B2B电子商务平台。",
+  "tags": [
+   "著名公司",
+   "阿里巴巴"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0004",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国人民银行是中国的中央银行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国人民银行成立于1948年12月1日，是中华人民共和国的中央银行。",
+  "tags": [
+   "中央银行",
+   "金融常识"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0005",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "股票市场中\"牛市\"指价格持续下跌的市场行情。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"牛市\"指价格持续上涨的行情，\"熊市\"指价格持续下跌的行情。",
+  "tags": [
+   "股票",
+   "市场术语"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0006",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国四大国有商业银行包括工商银行、农业银行、中国银行和建设银行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "工、农、中、建四大行是中国最主要的国有商业银行。",
+  "tags": [
+   "银行",
+   "金融常识"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0007",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国外汇储备长期居世界第一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国外汇储备长期位居世界第一，2024年约3.2万亿美元。",
+  "tags": [
+   "金融常识",
+   "外汇储备"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0008",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "微信是哪个公司开发的即时通讯软件？",
+  "options": [
+   "阿里巴巴",
+   "腾讯",
+   "字节跳动",
+   "百度"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "微信由腾讯公司于2011年推出，目前是中国用户量最大的即时通讯应用。",
+  "tags": [
+   "知名App",
+   "微信"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0009",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪个是搜索引擎？",
+  "options": [
+   "抖音",
+   "百度",
+   "美团",
+   "滴滴"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "百度是中国最大的搜索引擎，由李彦宏于2000年创立。",
+  "tags": [
+   "互联网",
+   "搜索引擎"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0010",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "抖音的母公司是？",
+  "options": [
+   "腾讯",
+   "阿里巴巴",
+   "字节跳动",
+   "快手"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "抖音由字节跳动于2016年推出，是中国最流行的短视频平台之一。",
+  "tags": [
+   "知名App",
+   "字节跳动"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0011",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "HTML是超文本标记语言的缩写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "HTML全称HyperText Markup Language，是构建网页的标准标记语言。",
+  "tags": [
+   "编程语言",
+   "Web"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0012",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "5G是第五代移动通信技术的简称。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "5G全称第五代移动通信技术，相比4G具有更高速度、更低时延的特点。",
+  "tags": [
+   "通信技术",
+   "5G"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0013",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "人工智能的英文缩写是AI。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "AI全称Artificial Intelligence，即人工智能。",
+  "tags": [
+   "人工智能",
+   "科技常识"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0014",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国第一条高速铁路是哪条线路？",
+  "options": [
+   "京沪高铁",
+   "武广高铁",
+   "京津城际铁路",
+   "京广高铁"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "京津城际铁路于2008年8月1日通车，是中国第一条设计时速350公里的高速铁路。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0015",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "C919是中国自主研制的什么类型飞机？",
+  "options": [
+   "战斗机",
+   "大型客机",
+   "直升机",
+   "运输机"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "C919是中国商飞研制的单通道大型客机，2022年获得型号合格证。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0016",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国的国内航线航班号通常以什么字母开头？",
+  "options": [
+   "C",
+   "H",
+   "K",
+   "Z"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国国内航班号通常以C开头（如CA、CZ等航空公司代码），字母C代表China。",
+  "tags": [
+   "航空",
+   "交通常识"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0017",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国的高速铁路运营里程居世界第一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "截至2024年，中国高铁运营里程超过4.5万公里，居世界第一。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0018",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国港珠澳大桥连接香港、珠海和澳门三地。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "港珠澳大桥于2018年通车，全长55公里，是世界最长的跨海大桥。",
+  "tags": [
+   "桥梁建筑",
+   "超级工程"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0019",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国最大的港口是上海港。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "上海港是全球货物吞吐量和集装箱吞吐量最大的港口。",
+  "tags": [
+   "港口",
+   "船舶"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0020",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "古代丝绸之路的起点是中国的哪座城市？",
+  "options": [
+   "洛阳",
+   "长安（今西安）",
+   "敦煌",
+   "兰州"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "丝绸之路以长安（今西安）为起点，经河西走廊通往中亚和欧洲。",
+  "tags": [
+   "丝绸之路",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0021",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "郑和下西洋最远到达哪里？",
+  "options": [
+   "东南亚",
+   "印度",
+   "非洲东海岸",
+   "日本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "郑和船队最远到达非洲东海岸的木骨都束（今索马里一带）和红海沿岸。",
+  "tags": [
+   "郑和下西洋",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0022",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "郑和下西洋发生在明朝。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "郑和于1405-1433年间七下西洋，是在明成祖朱棣的命令下进行的。",
+  "tags": [
+   "郑和下西洋",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0023",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "\"一带一路\"倡议由中国于2013年提出。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2013年习近平分别提出\"丝绸之路经济带\"和\"21世纪海上丝绸之路\"倡议。",
+  "tags": [
+   "一带一路",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0024",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "马可·波罗是意大利旅行家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马可·波罗（1254-1324）是威尼斯共和国商人、旅行家，曾在元朝时期来华。",
+  "tags": [
+   "大航海时代",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0025",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "丝绸之路经济带连接中国和欧洲。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "丝绸之路经济带从中国出发，经中亚通往欧洲。",
+  "tags": [
+   "丝绸之路",
+   "一带一路"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0026",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国人民解放军的建军节是几月几日？",
+  "options": [
+   "7月1日",
+   "8月1日",
+   "10月1日",
+   "9月3日"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1927年8月1日南昌起义标志着中国共产党独立领导武装斗争，8月1日被定为建军节。",
+  "tags": [
+   "军事常识",
+   "国防"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0027",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国的国防政策性质是？",
+  "options": [
+   "进攻性",
+   "防御性",
+   "扩张性",
+   "中立性"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "中国奉行防御性的国防政策，不称霸、不扩张。",
+  "tags": [
+   "军事常识",
+   "国防政策"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0028",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国第一艘航空母舰命名为\"辽宁舰\"。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "辽宁舰（舷号16）是中国第一艘航空母舰，2012年正式入列。",
+  "tags": [
+   "国防科技",
+   "航空母舰"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0029",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "隐形战斗机是指肉眼看不见的飞机。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "隐形飞机的\"隐身\"指降低雷达探测信号特征，并非肉眼不可见。",
+  "tags": [
+   "国防科技",
+   "隐身技术"
+  ]
+ },
+ {
+  "id": "q_s7_bronze_0030",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "核武器是国家战略威慑力量的核心。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "核武器作为大规模杀伤性武器，是国家战略威慑的核心力量。",
+  "tags": [
+   "国防科技",
+   "核武器"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0001",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国A股市场中，股票代码以\"600\"开头的股票在上交所哪个板块上市？",
+  "options": [
+   "主板",
+   "科创板",
+   "创业板",
+   "新三板"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "上交所主板股票代码以600、601、603、605开头，科创板以688开头。",
+  "tags": [
+   "股票",
+   "证券市场"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0002",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国科创板于哪一年正式开市？",
+  "options": [
+   "2018年",
+   "2019年",
+   "2020年",
+   "2021年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "科创板于2019年7月22日正式开市，首批25家公司上市交易。",
+  "tags": [
+   "股票",
+   "科创板"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0003",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"GDP\"的全称是什么？",
+  "options": [
+   "国内生产总值",
+   "国民生产总值",
+   "国内消费总值",
+   "国民收入总值"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "GDP即Gross Domestic Product，国内生产总值，衡量一个国家或地区一定时期内生产的全部最终产品和服务的市场价值。",
+  "tags": [
+   "经济指标",
+   "宏观经济学"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0004",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "京东集团的创始人是谁？",
+  "options": [
+   "马云",
+   "刘强东",
+   "李彦宏",
+   "黄峥"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "京东集团由刘强东于1998年创立，最初在中关村销售电子产品。",
+  "tags": [
+   "著名公司",
+   "京东"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0005",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"CPI\"反映的是什么？",
+  "options": [
+   "生产者价格",
+   "消费者价格",
+   "出口价格",
+   "房价"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "CPI即Consumer Price Index（居民消费价格指数），反映居民购买的消费品和服务价格变动程度。",
+  "tags": [
+   "经济指标",
+   "通货膨胀"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0006",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国第一张信用卡由哪家银行发行？",
+  "options": [
+   "中国银行",
+   "工商银行",
+   "建设银行",
+   "招商银行"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国银行于1985年发行了中国第一张信用卡——\"中银卡\"。",
+  "tags": [
+   "银行",
+   "信用卡"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0007",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "比特币是一种由中央银行发行的法定数字货币。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "比特币是去中心化的加密货币，不由任何中央银行发行，不属于法定货币。",
+  "tags": [
+   "区块链",
+   "数字货币"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0008",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "股票的市盈率（P/E）等于股价除以每股收益。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "市盈率（Price/Earnings ratio）= 每股股价 ÷ 每股收益（EPS），衡量股票估值水平。",
+  "tags": [
+   "股票",
+   "财务指标"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0009",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国的消费税属于间接税。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "消费税是间接税，由生产或销售环节缴纳，最终转嫁给消费者承担。",
+  "tags": [
+   "税收",
+   "经济学"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0010",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个是中国的第一代互联网搜索引擎？",
+  "options": [
+   "搜狐",
+   "百度",
+   "搜狗",
+   "360搜索"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "搜狐（SoHoo）于1998年推出，是中国最早的互联网搜索引擎之一，后发展为综合门户。",
+  "tags": [
+   "互联网发展史",
+   "搜索引擎"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0011",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "Python语言的创始人是谁？",
+  "options": [
+   "Guido van Rossum",
+   "James Gosling",
+   "Bjarne Stroustrup",
+   "Dennis Ritchie"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Python由荷兰程序员Guido van Rossum于1989年创建，1991年首次发布。",
+  "tags": [
+   "编程语言",
+   "Python"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0012",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "淘宝网是阿里巴巴哪一年推出的？",
+  "options": [
+   "2001年",
+   "2003年",
+   "2005年",
+   "2007年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "淘宝网于2003年由阿里巴巴集团创立，后成为全球最大的C2C电商平台。",
+  "tags": [
+   "知名App",
+   "电子商务"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0013",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个不是机器学习的主要类型？",
+  "options": [
+   "监督学习",
+   "无监督学习",
+   "强化学习",
+   "随机学习"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "机器学习主要类型包括监督学习、无监督学习和强化学习，\"随机学习\"不是标准分类。",
+  "tags": [
+   "人工智能",
+   "机器学习"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0014",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "全球万维网（WWW）的发明者是谁？",
+  "options": [
+   "比尔·盖茨",
+   "蒂姆·伯纳斯-李",
+   "乔布斯",
+   "马克·扎克伯格"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蒂姆·伯纳斯-李于1989年在CERN发明万维网（World Wide Web），1991年对外公开。",
+  "tags": [
+   "互联网发展史",
+   "WWW"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0015",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "区块链技术最早应用于哪种产品？",
+  "options": [
+   "以太坊",
+   "比特币",
+   "莱特币",
+   "瑞波币"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "区块链技术最早作为比特币的底层技术出现，由中本聪于2008年提出。",
+  "tags": [
+   "区块链",
+   "数字货币"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0016",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "Java语言最初是为嵌入式系统设计的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Java由Sun Microsystems于1995年推出，最初名为Oak，旨在用于交互式电视和嵌入式设备。",
+  "tags": [
+   "编程语言",
+   "Java"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0017",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "IP地址中的\"localhost\"通常对应IP地址127.0.0.1。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "127.0.0.1是回环地址（loopback），通常被称为localhost，用于本机内部通信。",
+  "tags": [
+   "互联网基础",
+   "网络协议"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0018",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "ChatGPT由OpenAI开发。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "ChatGPT由OpenAI于2022年11月发布，基于GPT大语言模型。",
+  "tags": [
+   "人工智能",
+   "ChatGPT"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0019",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "复兴号CR400系列高铁的最高运营时速是多少？",
+  "options": [
+   "300公里",
+   "350公里",
+   "380公里",
+   "400公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "复兴号CR400系列最高运营时速350公里，是目前世界上运营速度最快的高铁之一。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0020",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "C919大型客机最多可载客多少人？",
+  "options": [
+   "约150人",
+   "约190人",
+   "约250人",
+   "约300人"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "C919标准布局可载客约158-168人，最大载客量约190人，属于单通道窄体客机。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0021",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界最长跨海大桥港珠澳大桥于哪一年正式通车？",
+  "options": [
+   "2016年",
+   "2017年",
+   "2018年",
+   "2019年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "港珠澳大桥于2018年10月23日正式通车，全长55公里。",
+  "tags": [
+   "桥梁建筑",
+   "超级工程"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0022",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国北斗导航系统的正式名称是？",
+  "options": [
+   "北斗卫星导航系统",
+   "北斗全球定位系统",
+   "北斗空间导航系统",
+   "北斗通信定位系统"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北斗卫星导航系统（BDS）是中国自主建设的卫星导航系统，2020年正式开通全球服务。",
+  "tags": [
+   "交通工程",
+   "卫星导航"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0023",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "三峡大坝位于中国哪条河流上？",
+  "options": [
+   "黄河",
+   "长江",
+   "珠江",
+   "淮河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "三峡大坝位于长江干流上，是世界最大的水利枢纽工程。",
+  "tags": [
+   "超级工程",
+   "水利工程"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0024",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国京张高铁是2022年北京冬奥会的重要配套交通工程。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "京张高铁于2019年通车，是北京冬奥会张家口赛区的重要交通保障。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0025",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "波音747是世界上第一种双发宽体客机。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "波音747是四发宽体客机，被称为\"Jumbo Jet\"。第一种双发宽体客机是空客A300。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0026",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "张骞出使西域发生在哪个朝代？",
+  "options": [
+   "秦朝",
+   "汉朝",
+   "唐朝",
+   "宋朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "张骞于公元前138年和公元前119年两次出使西域，开辟了丝绸之路，发生在西汉汉武帝时期。",
+  "tags": [
+   "丝绸之路",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0027",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "郑和下西洋比哥伦布发现新大陆早了多少年？",
+  "options": [
+   "约50年",
+   "约87年",
+   "约100年",
+   "约200年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "郑和首次下西洋在1405年，哥伦布发现新大陆在1492年，相差约87年。",
+  "tags": [
+   "郑和下西洋",
+   "大航海时代"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0028",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "海上丝绸之路最早形成于哪个朝代？",
+  "options": [
+   "秦朝",
+   "汉朝",
+   "唐朝",
+   "宋朝"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "海上丝绸之路形成于秦汉时期，汉武帝时开辟了从南海出发的海上航线。",
+  "tags": [
+   "丝绸之路",
+   "海上贸易"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0029",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "马可·波罗来华时中国处于哪个朝代？",
+  "options": [
+   "唐朝",
+   "宋朝",
+   "元朝",
+   "明朝"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "马可·波罗于1271年从威尼斯出发，1275年抵达元大都，在元朝任职17年。",
+  "tags": [
+   "大航海时代",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0030",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"一带一路\"中\"一带\"指的是什么？",
+  "options": [
+   "丝绸之路经济带",
+   "21世纪海上丝绸之路",
+   "环太平洋经济带",
+   "欧亚经济带"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"一带\"指丝绸之路经济带，\"一路\"指21世纪海上丝绸之路。",
+  "tags": [
+   "一带一路",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0031",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "郑和下西洋最远到达过红海沿岸地区。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "郑和船队曾到达红海沿岸的麦加（天方），部分船员完成了朝觐。",
+  "tags": [
+   "郑和下西洋",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0032",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "哥伦布发现新大陆是在15世纪。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "哥伦布于1492年发现美洲新大陆，属于15世纪末。",
+  "tags": [
+   "大航海时代",
+   "地理大发现"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0033",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "丝绸之路上的\"楼兰\"古国位于今天的中国新疆。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "楼兰古国遗址位于今天新疆维吾尔自治区若羌县境内，是丝绸之路上的重要节点。",
+  "tags": [
+   "丝绸之路",
+   "历史地理"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0034",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国歼-20是哪种类型的战斗机？",
+  "options": [
+   "第三代",
+   "第四代",
+   "第五代",
+   "第六代"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "歼-20是中国第五代隐身战斗机，2017年正式服役。",
+  "tags": [
+   "国防科技",
+   "战斗机"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0035",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国第三艘航空母舰的名称是？",
+  "options": [
+   "辽宁舰",
+   "山东舰",
+   "福建舰",
+   "广东舰"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "福建舰（舷号18）是中国第三艘航空母舰，也是首艘采用电磁弹射的航母。",
+  "tags": [
+   "国防科技",
+   "航空母舰"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0036",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上第一颗原子弹由哪个国家研制成功？",
+  "options": [
+   "苏联",
+   "德国",
+   "美国",
+   "英国"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "美国于1945年7月16日在新墨西哥州成功试爆了世界第一颗原子弹，代号\"三位一体\"。",
+  "tags": [
+   "军事历史",
+   "核武器"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0037",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国东风-41导弹属于哪种类型？",
+  "options": [
+   "巡航导弹",
+   "洲际弹道导弹",
+   "防空导弹",
+   "反舰导弹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "东风-41是中国研制的新一代陆基洲际弹道导弹，射程可达14000公里以上。",
+  "tags": [
+   "国防科技",
+   "导弹"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0038",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国是世界上第三个掌握载人航天技术的国家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2003年神舟五号成功发射，中国成为继苏联和美国之后第三个独立掌握载人航天技术的国家。",
+  "tags": [
+   "国防科技",
+   "航天"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0039",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "无人机在军事上只能用于侦察任务。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "现代军用无人机既可执行侦察任务，也可执行打击、电子战等多种任务。",
+  "tags": [
+   "国防科技",
+   "无人机"
+  ]
+ },
+ {
+  "id": "q_s7_silver_0040",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国的国防预算由全国人民代表大会审批。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国的国防费预算由全国人民代表大会审查批准，是法定程序。",
+  "tags": [
+   "军事常识",
+   "国防政策"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0001",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "上交所科创板的股票代码以什么数字开头？",
+  "options": [
+   "600",
+   "688",
+   "300",
+   "000"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "科创板股票代码以688开头，属于上交所。创业板以300开头属于深交所。",
+  "tags": [
+   "股票",
+   "科创板"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0002",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国人民银行宣布降准时，\"降准\"指的是降低什么？",
+  "options": [
+   "基准利率",
+   "存款准备金率",
+   "外汇准备金率",
+   "贷款利率"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "降准指降低存款准备金率，使商业银行可贷资金增加，释放流动性。",
+  "tags": [
+   "货币政策",
+   "金融工具"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0003",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "拼多多由谁创立？",
+  "options": [
+   "黄峥",
+   "王兴",
+   "张一鸣",
+   "程维"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "拼多多由黄峥于2015年创立，以社交拼团模式迅速崛起，2018年在纳斯达克上市。",
+  "tags": [
+   "著名公司",
+   "拼多多"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0004",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"LPR\"是什么的缩写？",
+  "options": [
+   "长期准备金率",
+   "贷款市场报价利率",
+   "流动性溢价率",
+   "最低准备金率"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "LPR全称Loan Prime Rate（贷款市场报价利率），是中国银行间同业拆借中心每月公布的基础利率。",
+  "tags": [
+   "货币政策",
+   "利率"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0005",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "华为公司由谁创立？",
+  "options": [
+   "任正非",
+   "柳传志",
+   "张瑞敏",
+   "雷军"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "华为由任正非于1987年在深圳创立，现已发展为全球领先的ICT基础设施和智能终端提供商。",
+  "tags": [
+   "著名公司",
+   "华为"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0006",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国\"双11\"购物节最早起源于哪个电商平台？",
+  "options": [
+   "京东",
+   "淘宝",
+   "拼多多",
+   "苏宁"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"双11\"由淘宝商城（后改名天猫）于2009年首创，最初只有27个品牌参与。",
+  "tags": [
+   "营销广告",
+   "电商"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0007",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪项不是证券投资基金的基本类型？",
+  "options": [
+   "股票型基金",
+   "债券型基金",
+   "货币型基金",
+   "房产型基金"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "证券投资基金主要分为股票型、债券型、货币型和混合型，\"房产型基金\"不属于标准分类。",
+  "tags": [
+   "基金",
+   "金融产品"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0008",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国的\"新三板\"正式名称是什么？",
+  "options": [
+   "全国中小企业股份转让系统",
+   "中小企业股权交易市场",
+   "创业板股份转让系统",
+   "全国场外交易市场"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "新三板全称全国中小企业股份转让系统，2013年正式揭牌运营。",
+  "tags": [
+   "股票",
+   "证券市场"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0009",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是中国的政策性银行？",
+  "options": [
+   "国家开发银行",
+   "中国进出口银行",
+   "中国农业发展银行",
+   "中国工商银行"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "三大政策性银行为国开行、进出口银行、农发行；工商银行是商业银行。",
+  "tags": [
+   "银行",
+   "金融体系"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0010",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是常见的股票技术分析指标？",
+  "options": [
+   "MACD",
+   "KDJ",
+   "RSI",
+   "GDP"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "MACD、KDJ、RSI都是股票技术分析指标；GDP是国内生产总值，是宏观经济指标。",
+  "tags": [
+   "股票",
+   "技术分析"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0011",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于央行的货币政策工具？",
+  "options": [
+   "公开市场操作",
+   "存款准备金率",
+   "再贷款再贴现",
+   "财政补贴"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "公开市场操作、存款准备金率和再贷款再贴现是央行货币政策工具；财政补贴属于财政政策。",
+  "tags": [
+   "货币政策",
+   "金融工具"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0012",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "科创板实行注册制改革。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "科创板于2019年设立时即实行注册制，是中国资本市场注册制改革的试点。",
+  "tags": [
+   "股票",
+   "科创板"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0013",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国第一条互联网专线于哪一年正式开通？",
+  "options": [
+   "1987年",
+   "1994年",
+   "1995年",
+   "2000年"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1987年9月20日，钱天白发出中国第一封电子邮件，标志着中国与国际互联网的首次连接。",
+  "tags": [
+   "互联网发展史",
+   "中国互联网"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0014",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个编程语言由Google开发？",
+  "options": [
+   "Python",
+   "Go",
+   "Ruby",
+   "PHP"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Go语言由Google于2009年发布，由Robert Griesemer、Rob Pike和Ken Thompson设计。",
+  "tags": [
+   "编程语言",
+   "Go"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0015",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "AlphaGo击败李世石是在哪一年？",
+  "options": [
+   "2015年",
+   "2016年",
+   "2017年",
+   "2018年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2016年3月，DeepMind的AlphaGo以4:1击败围棋世界冠军李世石，是AI发展史上的里程碑。",
+  "tags": [
+   "人工智能",
+   "AlphaGo"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0016",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪个是中国自主研发的深度学习框架？",
+  "options": [
+   "TensorFlow",
+   "PyTorch",
+   "飞桨PaddlePaddle",
+   "MXNet"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "飞桨（PaddlePaddle）由百度开发，是中国首个开源开放的产业级深度学习框架。",
+  "tags": [
+   "人工智能",
+   "深度学习"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0017",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "微信的创始人是？",
+  "options": [
+   "马化腾",
+   "张小龙",
+   "张志东",
+   "陈一丹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "微信由张小龙带领的广州研发团队开发，张小龙被称为\"微信之父\"。",
+  "tags": [
+   "知名App",
+   "微信"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0018",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以太坊智能合约主要使用什么编程语言？",
+  "options": [
+   "Solidity",
+   "JavaScript",
+   "Python",
+   "C++"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Solidity是以太坊智能合约的主要编程语言，由Gavin Wood等人设计。",
+  "tags": [
+   "区块链",
+   "智能合约"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0019",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个不是区块链的基本特征？",
+  "options": [
+   "去中心化",
+   "不可篡改",
+   "中心化管理",
+   "可追溯"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "区块链的基本特征包括去中心化、不可篡改、可追溯、透明性等，\"中心化管理\"与区块链理念相反。",
+  "tags": [
+   "区块链",
+   "技术特征"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0020",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于人工智能的子领域？",
+  "options": [
+   "机器学习",
+   "计算机视觉",
+   "自然语言处理",
+   "区块链挖矿"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "机器学习、计算机视觉和自然语言处理都是AI的核心子领域；区块链挖矿不属于AI范畴。",
+  "tags": [
+   "人工智能",
+   "子领域"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0021",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些语言是解释型编程语言？",
+  "options": [
+   "Python",
+   "JavaScript",
+   "C++",
+   "Ruby"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Python、JavaScript和Ruby是解释型语言；C++是编译型语言。",
+  "tags": [
+   "编程语言",
+   "解释型"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0022",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "区块链上的数据一旦确认写入就实际上不可篡改。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "区块链通过哈希链和共识机制保证数据不可篡改，一旦确认写入，修改成本极高。",
+  "tags": [
+   "区块链",
+   "技术特征"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0023",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "华为鸿蒙OS（HarmonyOS）于2021年正式推出商用版本。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "鸿蒙OS于2019年发布品牌，2021年6月正式推出商用版本HarmonyOS 2.0。",
+  "tags": [
+   "互联网发展史",
+   "操作系统"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0024",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国CR400系列复兴号动车组最高测试速度达到多少？",
+  "options": [
+   "350km/h",
+   "385km/h",
+   "420km/h",
+   "450km/h"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "CR400系列最高测试速度达420km/h以上，但商业运营时速限制在350km/h。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0025",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "AG600是中国自主研发的什么类型飞机？",
+  "options": [
+   "战斗机",
+   "大型水陆两栖飞机",
+   "运输机",
+   "预警机"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "AG600\"鲲龙\"是中国自主研发的大型水陆两栖飞机，2017年首飞，可用于森林灭火和海上救援。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0026",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上运营里程最长的高铁线路是？",
+  "options": [
+   "京沪高铁",
+   "京广高铁",
+   "武广高铁",
+   "沪昆高铁"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "京广高铁全长2298公里，是世界运营里程最长的高铁线路。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0027",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "杭州湾跨海大桥全长约多少公里？",
+  "options": [
+   "26公里",
+   "36公里",
+   "45公里",
+   "55公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "杭州湾跨海大桥全长36公里，于2008年通车，曾是世界最长的跨海大桥。",
+  "tags": [
+   "桥梁建筑",
+   "超级工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0028",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国空间站\"天宫\"由几个核心舱段组成？",
+  "options": [
+   "2个",
+   "3个",
+   "4个",
+   "5个"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "中国空间站由天和核心舱、问天实验舱、梦天实验舱三个舱段组成。",
+  "tags": [
+   "超级工程",
+   "航天工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0029",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "青藏铁路是世界上海拔最高的高原铁路，其最高点海拔约为？",
+  "options": [
+   "4500米",
+   "5072米",
+   "5300米",
+   "6000米"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "青藏铁路最高点唐古拉山口海拔5072米，是世界海拔最高的铁路。",
+  "tags": [
+   "超级工程",
+   "铁路工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0030",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个不是港珠澳大桥的组成部分？",
+  "options": [
+   "海中桥隧",
+   "人工岛",
+   "海底隧道",
+   "大坝"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "港珠澳大桥由海中桥梁、海底隧道和人工岛组成，不包含大坝。",
+  "tags": [
+   "桥梁建筑",
+   "超级工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0031",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国第一条城市轨道交通（地铁）在哪个城市开通？",
+  "options": [
+   "北京",
+   "上海",
+   "广州",
+   "天津"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北京地铁一期工程于1969年10月1日通车，是中国第一条城市轨道交通线路。",
+  "tags": [
+   "交通工程",
+   "城市交通"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0032",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上第一架成功飞行的飞机的发明者是？",
+  "options": [
+   "爱迪生",
+   "莱特兄弟",
+   "冯如",
+   "蒙哥尔费"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "莱特兄弟于1903年12月17日驾驶\"飞行者一号\"完成了人类历史上首次有动力载人飞行。",
+  "tags": [
+   "飞机",
+   "航空史"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0033",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于中国的超级工程？",
+  "options": [
+   "三峡工程",
+   "南水北调",
+   "青藏铁路",
+   "港珠澳大桥"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "三峡工程、南水北调、青藏铁路和港珠澳大桥都属于中国超级工程。",
+  "tags": [
+   "超级工程",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0034",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是中国自主研发的飞机型号？",
+  "options": [
+   "C919",
+   "AG600",
+   "歼-20",
+   "波音737"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "C919、AG600和歼-20都是中国自主研发的飞机；波音737是美国波音公司的产品。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0035",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "中国是高速铁路运营里程最长的国家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "截至2024年中国高铁运营里程超4.5万公里，占全球高铁总里程的70%以上。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0036",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "张骞第一次出使西域的目的是什么？",
+  "options": [
+   "通商",
+   "联络大月氏夹击匈奴",
+   "取经",
+   "探索新航线"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "汉武帝派张骞出使西域，目的是联络大月氏夹击匈奴，虽未达成军事目的，却意外开通了丝绸之路。",
+  "tags": [
+   "丝绸之路",
+   "中外交流"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0037",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "郑和下西洋的船队中，最大的宝船长约多少米？",
+  "options": [
+   "50米",
+   "100米",
+   "138米",
+   "200米"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "据《明史》记载，郑和宝船长四十四丈四尺，宽十八丈，约合138米长。",
+  "tags": [
+   "郑和下西洋",
+   "造船工程"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0038",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "唐代长安城中专门接待外国商人的机构叫什么？",
+  "options": [
+   "市舶司",
+   "鸿胪寺",
+   "蕃坊",
+   "都护府"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "唐代长安设有蕃坊供外国商人居住，广州等地设有市舶司管理海外贸易。",
+  "tags": [
+   "丝绸之路",
+   "唐代贸易"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0039",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "明朝实行海禁政策，但以下哪个时期短暂开放了海上贸易？",
+  "options": [
+   "洪武年间",
+   "永乐年间",
+   "嘉靖年间",
+   "崇祯年间"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "明成祖永乐年间派遣郑和下西洋，是明朝海禁政策中的短暂开放时期。",
+  "tags": [
+   "郑和下西洋",
+   "海禁政策"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0040",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "古代丝绸之路上的重要中转站敦煌以什么闻名？",
+  "options": [
+   "瓷器",
+   "丝绸",
+   "莫高窟壁画",
+   "茶叶"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "敦煌莫高窟是丝绸之路上的重要文化遗产，以壁画和雕塑闻名于世。",
+  "tags": [
+   "丝绸之路",
+   "文化遗产"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0041",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "海上丝绸之路在宋代最重要的出口商品是？",
+  "options": [
+   "丝绸",
+   "瓷器",
+   "茶叶",
+   "香料"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "宋代海上贸易以瓷器为主要出口商品，因此海上丝绸之路也被称为\"海上陶瓷之路\"。",
+  "tags": [
+   "丝绸之路",
+   "海上贸易"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0042",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "利玛窦来华传教时向中国介绍了什么西方科学知识？",
+  "options": [
+   "进化论",
+   "世界地图与数学",
+   "蒸汽机",
+   "电学"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "利玛窦与徐光启合译《几何原本》，并绘制《坤舆万国全图》，将西方地理学和数学引入中国。",
+  "tags": [
+   "中外交流",
+   "西学东渐"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0043",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"一带一路\"合作倡议包含的\"五通\"不包括下列哪项？",
+  "options": [
+   "政策沟通",
+   "设施联通",
+   "贸易畅通",
+   "军事互通"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "\"五通\"指政策沟通、设施联通、贸易畅通、资金融通和民心相通，不包括军事互通。",
+  "tags": [
+   "一带一路",
+   "国际合作"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0044",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是丝绸之路上的重要贸易商品？",
+  "options": [
+   "丝绸",
+   "瓷器",
+   "茶叶",
+   "智能手机"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "丝绸、瓷器和茶叶是古代丝绸之路上的主要贸易商品；智能手机是现代产品。",
+  "tags": [
+   "丝绸之路",
+   "贸易商品"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0045",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于郑和下西洋到达过的地区？",
+  "options": [
+   "东南亚",
+   "印度洋沿岸",
+   "非洲东海岸",
+   "美洲大陆"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "郑和船队到达东南亚、印度洋沿岸和非洲东海岸；未到达美洲大陆。",
+  "tags": [
+   "郑和下西洋",
+   "航海路线"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0046",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于大航海时代的著名航海家？",
+  "options": [
+   "哥伦布",
+   "麦哲伦",
+   "达·伽马",
+   "玄奘"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "哥伦布、麦哲伦和达·伽马是大航海时代的著名航海家；玄奘是唐朝僧人。",
+  "tags": [
+   "大航海时代",
+   "航海家"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0047",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "郑和下西洋的航海活动持续了近30年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "郑和七下西洋从1405年到1433年，持续了28年。",
+  "tags": [
+   "郑和下西洋",
+   "航海史"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0048",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国第一颗原子弹于哪年试爆成功？",
+  "options": [
+   "1962年",
+   "1964年",
+   "1967年",
+   "1970年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1964年10月16日，中国在罗布泊成功试爆第一颗原子弹。",
+  "tags": [
+   "军事历史",
+   "核武器"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0049",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国第一颗氢弹于哪年试爆成功？",
+  "options": [
+   "1965年",
+   "1967年",
+   "1970年",
+   "1972年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1967年6月17日中国成功试爆第一颗氢弹，从原子弹到氢弹仅用了2年8个月。",
+  "tags": [
+   "军事历史",
+   "核武器"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0050",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国运-20运输机的代号是什么？",
+  "options": [
+   "鲲鹏",
+   "威龙",
+   "鹘鹰",
+   "翼龙"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "运-20代号\"鲲鹏\"，是中国自主研发的大型军用运输机，2013年首飞。",
+  "tags": [
+   "国防科技",
+   "运输机"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0051",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "歼-20的代号是什么？",
+  "options": [
+   "威龙",
+   "鲲鹏",
+   "鹘鹰",
+   "枭龙"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "歼-20代号\"威龙\"，是中国第五代隐身战斗机。",
+  "tags": [
+   "国防科技",
+   "战斗机"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0052",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国人民解放军空军成立于哪一年？",
+  "options": [
+   "1949年",
+   "1950年",
+   "1955年",
+   "1960年"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国人民解放军空军于1949年11月11日正式成立。",
+  "tags": [
+   "军事常识",
+   "空军"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0053",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国\"北斗\"系统的全球短报文服务每次可发送多少个汉字？",
+  "options": [
+   "50个",
+   "100个",
+   "1000个",
+   "5000个"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "北斗三号全球短报文通信服务每次可发送1000个汉字，是北斗系统的特色功能之一。",
+  "tags": [
+   "国防科技",
+   "北斗导航"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0054",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上第一颗人造卫星由哪个国家发射？",
+  "options": [
+   "美国",
+   "苏联",
+   "中国",
+   "英国"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "苏联于1957年10月4日发射了人类第一颗人造卫星\"斯普特尼克1号\"。",
+  "tags": [
+   "军事历史",
+   "航天"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0055",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国\"东风\"系列战略导弹属于哪个军种？",
+  "options": [
+   "陆军",
+   "海军",
+   "空军",
+   "火箭军"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "东风系列战略导弹属于中国人民解放军火箭军，是中国的核心战略威慑力量。",
+  "tags": [
+   "国防科技",
+   "导弹"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0056",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是中国自主研发的军用飞机型号？",
+  "options": [
+   "歼-20",
+   "直-20",
+   "运-20",
+   "F-22"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "歼-20、直-20和运-20都是中国自主研发的军用飞机；F-22是美国战斗机。",
+  "tags": [
+   "国防科技",
+   "军用飞机"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0057",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是中国参与的国际维和行动？",
+  "options": [
+   "联合国南苏丹维和",
+   "联合国马里维和",
+   "联合国黎巴嫩维和",
+   "北约阿富汗行动"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中国参加了联合国在南苏丹、马里和黎巴嫩的维和行动；中国不参与北约阿富汗行动。",
+  "tags": [
+   "军事常识",
+   "国际维和"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0058",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于中国的核力量组成部分？",
+  "options": [
+   "陆基洲际导弹",
+   "潜射弹道导弹",
+   "战略轰炸机",
+   "航空母舰"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中国核力量包括陆基（东风系列）、海基（巨浪系列）和空基（轰-6系列）三位一体核力量；航母不属于核力量。",
+  "tags": [
+   "国防科技",
+   "核力量"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0059",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "中国的国防政策是防御性的，承诺不首先使用核武器。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国奉行防御性国防政策，并承诺在任何时候、任何情况下都不首先使用核武器。",
+  "tags": [
+   "军事常识",
+   "国防政策"
+  ]
+ },
+ {
+  "id": "q_s7_gold_0060",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "电磁弹射技术比蒸汽弹射技术效率更高。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "电磁弹射系统比蒸汽弹射效率更高、维护更简单，是航母弹射器的发展方向。",
+  "tags": [
+   "国防科技",
+   "航母技术"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0001",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"MPA\"宏观审慎评估体系中，MPA的全称是什么？",
+  "options": [
+   "宏观审慎评估体系",
+   "货币政策评估体系",
+   "市场风险评估体系",
+   "金融稳定评估体系"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "MPA全称Macro Prudential Assessment，即宏观审慎评估体系，由中国人民银行实施。",
+  "tags": [
+   "货币政策",
+   "金融监管"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0002",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "宁德时代（CATL）主要从事什么业务？",
+  "options": [
+   "智能手机制造",
+   "动力电池研发",
+   "芯片设计",
+   "软件开发"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "宁德时代是全球最大的动力电池制造商，2011年由曾毓群创立。",
+  "tags": [
+   "著名公司",
+   "新能源"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0003",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种金融衍生品赋予买方在未来以约定价格买入资产的权利？",
+  "options": [
+   "看涨期权",
+   "看跌期权",
+   "远期合约",
+   "期货合约"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "看涨期权（Call Option）赋予买方在未来以约定价格买入标的资产的权利，但不负有必须买入的义务。",
+  "tags": [
+   "金融衍生品",
+   "期权"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0004",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国的\"MLF\"是什么的缩写？",
+  "options": [
+   "中期借贷便利",
+   "货币政策工具",
+   "市场流动性基金",
+   "长期融资机制"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "MLF全称Medium-term Lending Facility（中期借贷便利），是央行提供中期基础货币的货币政策工具。",
+  "tags": [
+   "货币政策",
+   "金融工具"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0005",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "小米公司于哪年上市？",
+  "options": [
+   "2016年",
+   "2018年",
+   "2020年",
+   "2022年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "小米集团于2018年7月9日在港交所主板上市，发行价17港元。",
+  "tags": [
+   "著名公司",
+   "小米"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0006",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"REITs\"是什么的缩写？",
+  "options": [
+   "不动产投资信托基金",
+   "区域经济投资系统",
+   "房地产评估指数",
+   "风险管理交易系统"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "REITs全称Real Estate Investment Trusts（不动产投资信托基金），是通过发行收益凭证汇集资金投资不动产的金融产品。",
+  "tags": [
+   "金融产品",
+   "REITs"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0007",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"沪港通\"于哪一年正式启动？",
+  "options": [
+   "2012年",
+   "2014年",
+   "2016年",
+   "2018年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "沪港通于2014年11月17日正式启动，连接上交所和港交所，允许两地投资者互相买卖对方市场股票。",
+  "tags": [
+   "股票",
+   "互联互通"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0008",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "腾讯控股在哪个交易所上市？",
+  "options": [
+   "上交所",
+   "深交所",
+   "港交所",
+   "纳斯达克"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "腾讯控股于2004年6月在香港联合交易所（港交所）上市，股票代码0700.HK。",
+  "tags": [
+   "著名公司",
+   "腾讯"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0009",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国的\"数字人民币\"属于什么类型的货币？",
+  "options": [
+   "加密货币",
+   "法定数字货币",
+   "电子钱包",
+   "虚拟货币"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "数字人民币（e-CNY）是中国人民银行发行的法定数字货币，与纸币硬币等价。",
+  "tags": [
+   "数字货币",
+   "金融科技"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0010",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "比亚迪公司最初从事什么业务？",
+  "options": [
+   "汽车制造",
+   "电池制造",
+   "手机组装",
+   "软件开发"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "比亚迪由王传福于1995年创立，最初从事镍镉电池制造，后进入汽车行业。",
+  "tags": [
+   "著名公司",
+   "比亚迪"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0011",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于央行调节经济的货币政策？",
+  "options": [
+   "调整存款准备金率",
+   "调整再贴现率",
+   "增减政府基建支出",
+   "公开市场操作"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "准备金率、再贴现率、公开市场操作是央行三大货币政策工具；政府基建支出属于财政政策（政府行为）。",
+  "tags": [
+   "金融",
+   "宏观调控"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0012",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国\"BATJ\"互联网巨头的创始人？",
+  "options": [
+   "李彦宏",
+   "马云",
+   "马化腾",
+   "刘强东"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "BATJ分别指百度（李彦宏）、阿里巴巴（马云）、腾讯（马化腾）、京东（刘强东）。",
+  "tags": [
+   "著名公司",
+   "互联网"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0013",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于股票基本面分析的指标？",
+  "options": [
+   "市盈率",
+   "市净率",
+   "净资产收益率",
+   "KDJ指标"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "市盈率、市净率和净资产收益率是基本面分析指标；KDJ是技术分析指标。",
+  "tags": [
+   "股票",
+   "基本面分析"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0014",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些国家使用欧元作为法定货币？",
+  "options": [
+   "德国",
+   "法国",
+   "英国",
+   "意大利"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "德国、法国和意大利使用欧元；英国使用英镑，未加入欧元区。",
+  "tags": [
+   "货币",
+   "国际金融"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0015",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国互联网的\"四大门户\"不包括下列哪个网站？",
+  "options": [
+   "新浪",
+   "搜狐",
+   "网易",
+   "豆瓣"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "中国四大门户网站指新浪、搜狐、网易和腾讯网，豆瓣是社交分享平台。",
+  "tags": [
+   "互联网发展史",
+   "门户网站"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0016",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "TensorFlow由哪家公司开发？",
+  "options": [
+   "Facebook",
+   "Google",
+   "Microsoft",
+   "Amazon"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "TensorFlow由Google Brain团队开发，于2015年开源，是最流行的深度学习框架之一。",
+  "tags": [
+   "人工智能",
+   "深度学习"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0017",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以太坊的创始人是？",
+  "options": [
+   "中本聪",
+   "Vitalik Buterin",
+   "Gavin Wood",
+   "Charlie Lee"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "以太坊由俄裔加拿大程序员Vitalik Buterin（V神）于2013年提出，2015年正式上线。",
+  "tags": [
+   "区块链",
+   "以太坊"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0018",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个是GPT-4的主要特征？",
+  "options": [
+   "只能处理文本",
+   "多模态能力",
+   "开源免费",
+   "完全离线运行"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "GPT-4具备多模态能力，可以处理文本和图像输入，是OpenAI发布的大语言模型。",
+  "tags": [
+   "人工智能",
+   "大语言模型"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0019",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "PyTorch由哪家公司开发？",
+  "options": [
+   "Google",
+   "Facebook（Meta）",
+   "Microsoft",
+   "Amazon"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "PyTorch由Facebook（现Meta）AI Research团队开发，于2016年开源。",
+  "tags": [
+   "人工智能",
+   "深度学习"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0020",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"龙芯\"CPU由哪个机构研发？",
+  "options": [
+   "中科院计算所",
+   "华为",
+   "清华大学",
+   "龙芯中科"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "龙芯CPU由中国科学院计算技术研究所研发，后成立龙芯中科进行产业化。",
+  "tags": [
+   "芯片",
+   "自主技术"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0021",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "IPv6地址长度为多少位？",
+  "options": [
+   "32位",
+   "64位",
+   "128位",
+   "256位"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "IPv6地址长度为128位，相比IPv4的32位，地址空间大幅扩展。",
+  "tags": [
+   "互联网基础",
+   "网络协议"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0022",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "华为\"鸿蒙\"系统的分布式架构最大特点是什么？",
+  "options": [
+   "只能在手机运行",
+   "多设备协同",
+   "不支持第三方应用",
+   "完全闭源"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "鸿蒙OS的分布式架构可实现手机、平板、电视等多设备协同，是一套面向全场景的操作系统。",
+  "tags": [
+   "操作系统",
+   "鸿蒙"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0023",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国的\"文心一言\"由哪家公司开发？",
+  "options": [
+   "阿里巴巴",
+   "腾讯",
+   "百度",
+   "华为"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "文心一言（ERNIE Bot）是百度开发的大语言模型，2023年3月发布。",
+  "tags": [
+   "人工智能",
+   "大语言模型"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0024",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "区块链共识机制\"PoW\"的全称是什么？",
+  "options": [
+   "权益证明",
+   "工作量证明",
+   "委托权益证明",
+   "权威证明"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "PoW全称Proof of Work（工作量证明），是比特币等区块链使用的共识机制。",
+  "tags": [
+   "区块链",
+   "共识机制"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0025",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是大语言模型（LLM）？",
+  "options": [
+   "GPT-4",
+   "BERT",
+   "LaMDA",
+   "MySQL"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "GPT-4、BERT和LaMDA都是大语言模型；MySQL是关系型数据库。",
+  "tags": [
+   "人工智能",
+   "大语言模型"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0026",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是区块链的共识机制？",
+  "options": [
+   "PoW",
+   "PoS",
+   "DPoS",
+   "TCP"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "PoW、PoS和DPoS是区块链共识机制；TCP是网络协议。",
+  "tags": [
+   "区块链",
+   "共识机制"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0027",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国自主研发的芯片？",
+  "options": [
+   "龙芯",
+   "飞腾",
+   "鲲鹏",
+   "酷睿"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "龙芯、飞腾和鲲鹏都是中国自主研发的芯片系列；酷睿（Core）是Intel的产品。",
+  "tags": [
+   "芯片",
+   "自主技术"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0028",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是5G的三大应用场景？",
+  "options": [
+   "eMBB",
+   "URLLC",
+   "mMTC",
+   "NB-IoT"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "5G三大应用场景：eMBB（增强移动宽带）、URLLC（超低时延通信）、mMTC（海量机器通信）；NB-IoT是4G时代的物联网技术。",
+  "tags": [
+   "通信技术",
+   "5G"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0029",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是开源深度学习框架？",
+  "options": [
+   "TensorFlow",
+   "PyTorch",
+   "飞桨PaddlePaddle",
+   "ChatGPT"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "TensorFlow、PyTorch和飞桨都是开源深度学习框架；ChatGPT是商业产品不是框架。",
+  "tags": [
+   "人工智能",
+   "深度学习"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0030",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "复兴号动车组相比和谐号的重大改进之一是？",
+  "options": [
+   "速度降低",
+   "完全自主知识产权",
+   "只能用于货运",
+   "不兼容现有铁路"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "复兴号具有完全自主知识产权，在安全性、经济性和舒适性方面均有提升。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0031",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国高铁\"走出去\"的第一个海外项目是？",
+  "options": [
+   "雅万高铁",
+   "中老铁路",
+   "匈塞铁路",
+   "肯尼亚蒙内铁路"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "雅万高铁是中国高铁\"走出去\"的第一个项目，连接印尼雅加达和万隆，2023年通车。",
+  "tags": [
+   "高铁",
+   "国际工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0032",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "C919使用的发动机型号最初是哪款？",
+  "options": [
+   "CFM LEAP-1C",
+   "GE90",
+   "Trent 800",
+   "PW4000"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "C919最初使用CFM国际公司的LEAP-1C发动机，后续将换装国产长江CJ-1000A发动机。",
+  "tags": [
+   "飞机",
+   "航空发动机"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0033",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "世界最长的公路隧道是？",
+  "options": [
+   "瑞士圣哥达基线隧道",
+   "挪威洛达尔隧道",
+   "日本青函隧道",
+   "英法海峡隧道"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "挪威洛达尔公路隧道全长24.5公里，是世界最长的公路隧道。圣哥达是铁路隧道。",
+  "tags": [
+   "超级工程",
+   "隧道工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0034",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国南水北调工程的东线起点是？",
+  "options": [
+   "丹江口水库",
+   "扬州江都抽水站",
+   "三峡水库",
+   "小浪底水库"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "南水北调东线工程从扬州江都抽水站引长江水，利用京杭大运河及其平行河道输水。",
+  "tags": [
+   "超级工程",
+   "水利工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0035",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是中国商飞的产品型号？",
+  "options": [
+   "ARJ21",
+   "C919",
+   "CR929",
+   "运-20"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "ARJ21、C919和CR929都是中国商飞的产品；运-20是西安飞机工业集团研制的军用运输机。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0036",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"天鲲号\"是什么类型的工程船？",
+  "options": [
+   "科考船",
+   "重型自航绞吸挖泥船",
+   "LNG运输船",
+   "破冰船"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"天鲲号\"是中国自主研发建造的亚洲最大重型自航绞吸式挖泥船，用于填海造陆工程。",
+  "tags": [
+   "船舶",
+   "工程船"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0037",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国空间站\"天和核心舱\"于哪年发射？",
+  "options": [
+   "2019年",
+   "2020年",
+   "2021年",
+   "2022年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "天和核心舱于2021年4月29日由长征五号B遥二火箭发射，标志着中国空间站建造正式开始。",
+  "tags": [
+   "超级工程",
+   "航天工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0038",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "京沪高铁全长约多少公里？",
+  "options": [
+   "1118公里",
+   "1318公里",
+   "1518公里",
+   "1718公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "京沪高铁全长1318公里，于2011年通车，连接北京和上海。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0039",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"港珠澳大桥\"的海底沉管隧道全长约多少公里？",
+  "options": [
+   "3公里",
+   "6.7公里",
+   "10公里",
+   "15公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "港珠澳大桥海底沉管隧道全长约6.7公里，是世界最长的公路沉管隧道。",
+  "tags": [
+   "桥梁建筑",
+   "隧道工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0040",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于中国\"新基建\"七大领域中与交通相关的项目？",
+  "options": [
+   "城际高速铁路",
+   "城市轨道交通",
+   "新能源汽车充电桩",
+   "火力发电站"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "城际高铁、城市轨道交通和新能源充电桩属于新基建交通领域；火力发电站不属于新基建范畴。",
+  "tags": [
+   "交通工程",
+   "新基建"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0041",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国的超级跨海工程？",
+  "options": [
+   "港珠澳大桥",
+   "杭州湾跨海大桥",
+   "深中通道",
+   "金门大桥"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "港珠澳大桥、杭州湾跨海大桥和深中通道都是中国的跨海工程；金门大桥在美国旧金山。",
+  "tags": [
+   "桥梁建筑",
+   "超级工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0042",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国自主研制的航空器？",
+  "options": [
+   "C919",
+   "歼-20",
+   "直-20",
+   "F-22"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "C919、歼-20和直-20都是中国自主研制的航空器；F-22是美国洛克希德·马丁公司的战斗机。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0043",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于中国\"八纵八横\"高铁网中的横向通道？",
+  "options": [
+   "京兰通道",
+   "陆桥通道",
+   "沪昆通道",
+   "沿海通道"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "京兰通道、陆桥通道和沪昆通道是横向通道；沿海通道是纵向通道。",
+  "tags": [
+   "高铁",
+   "交通规划"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0044",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "古代丝绸之路上的\"安息\"国位于今天的哪个国家？",
+  "options": [
+   "伊拉克",
+   "伊朗",
+   "阿富汗",
+   "巴基斯坦"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "安息（Parthia）是古代伊朗地区的国家，位于今天伊朗东北部，是丝绸之路上的重要中转站。",
+  "tags": [
+   "丝绸之路",
+   "历史地理"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0045",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "郑和下西洋时使用的指南针技术最早发明于哪个朝代？",
+  "options": [
+   "汉朝",
+   "唐朝",
+   "宋朝",
+   "元朝"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "指南针用于航海的记录最早见于北宋时期，沈括《梦溪笔谈》中记述了指南针的制法。",
+  "tags": [
+   "郑和下西洋",
+   "科技史"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0046",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "古代海上丝绸之路在宋代最重要的港口是？",
+  "options": [
+   "广州",
+   "泉州",
+   "宁波",
+   "扬州"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "泉州在南宋至元代成为\"东方第一大港\"，是海上丝绸之路最重要的贸易港口。",
+  "tags": [
+   "丝绸之路",
+   "海上贸易"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0047",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "利玛窦与徐光启合译的数学著作是？",
+  "options": [
+   "《几何原本》",
+   "《天文略论》",
+   "《代数学》",
+   "《算术入门》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "利玛窦与徐光启合译了古希腊数学家欧几里得的《几何原本》前六卷。",
+  "tags": [
+   "中外交流",
+   "西学东渐"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0048",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "麦哲伦船队完成人类首次环球航行是在哪一年？",
+  "options": [
+   "1492年",
+   "1519年",
+   "1522年",
+   "1543年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "麦哲伦船队于1519年出发，1522年完成环球航行，证明了地球是圆的。麦哲伦本人于1521年在菲律宾遇难。",
+  "tags": [
+   "大航海时代",
+   "地理大发现"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0049",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "古代丝绸之路上的\"大月氏\"后来建立了哪个著名帝国？",
+  "options": [
+   "贵霜帝国",
+   "孔雀帝国",
+   "萨珊帝国",
+   "帖木儿帝国"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "大月氏西迁后在中亚建立贵霜帝国（Kushan Empire），是丝绸之路上的重要政权。",
+  "tags": [
+   "丝绸之路",
+   "古代帝国"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0050",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "唐代\"市舶司\"最早设立于哪个城市？",
+  "options": [
+   "长安",
+   "广州",
+   "泉州",
+   "扬州"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "唐玄宗开元年间（约714年）在广州设立了中国历史上第一个市舶司，管理海外贸易。",
+  "tags": [
+   "丝绸之路",
+   "唐代贸易"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0051",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "郑和船队使用的\"牵星术\"是什么技术？",
+  "options": [
+   "造船技术",
+   "天文导航技术",
+   "火药武器",
+   "地图绘制"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "牵星术是利用观测星辰高度来确定船舶方位的天文导航技术，郑和船队使用此技术穿越印度洋。",
+  "tags": [
+   "郑和下西洋",
+   "航海技术"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0052",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"一带一路\"倡议提出的具体场合是？",
+  "options": [
+   "G20峰会",
+   "APEC会议",
+   "中亚和东南亚访问",
+   "联合国大会"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "2013年习近平分别在哈萨克斯坦纳扎尔巴耶夫大学（\"一带\"）和印尼国会（\"一路\"）演讲中提出。",
+  "tags": [
+   "一带一路",
+   "国际合作"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0053",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是郑和下西洋的目的？",
+  "options": [
+   "宣扬国威",
+   "开展朝贡贸易",
+   "寻找建文帝",
+   "殖民扩张"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "郑和下西洋的目的包括宣扬国威、开展朝贡贸易和寻找建文帝；殖民扩张不是郑和的目的。",
+  "tags": [
+   "郑和下西洋",
+   "航海目的"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0054",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是\"一带一路\"的\"五通\"内容？",
+  "options": [
+   "政策沟通",
+   "设施联通",
+   "贸易畅通",
+   "军事同盟"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"五通\"指政策沟通、设施联通、贸易畅通、资金融通、民心相通；军事同盟不在其中。",
+  "tags": [
+   "一带一路",
+   "五通"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0055",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些探险家的大航海活动发生在15-16世纪？",
+  "options": [
+   "哥伦布",
+   "达·伽马",
+   "麦哲伦",
+   "库克船长"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "哥伦布1492年首航、达·伽马1497年抵印度、麦哲伦1519年环球航行都在15-16世纪；库克船长是18世纪探险家。",
+  "tags": [
+   "大航海",
+   "探险"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0056",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是丝绸之路促进的文化交流成果？",
+  "options": [
+   "佛教传入中国",
+   "伊斯兰教传入中国",
+   "中国造纸术西传",
+   "蒸汽机传入中国"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "佛教和伊斯兰教通过丝绸之路传入中国，中国造纸术也沿丝绸之路西传；蒸汽机是近代产物。",
+  "tags": [
+   "丝绸之路",
+   "文化交流"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0057",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"东风-17\"导弹是什么类型的武器？",
+  "options": [
+   "巡航导弹",
+   "高超音速弹道导弹",
+   "防空导弹",
+   "反潜导弹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "东风-17是中国研发的高超音速弹道导弹，使用乘波体弹头，具备高机动性，2019年首次公开展示。",
+  "tags": [
+   "国防科技",
+   "导弹"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0058",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国直-20直升机的代号是？",
+  "options": [
+   "神雕",
+   "威龙",
+   "鹘鹰",
+   "黑鹰"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "直-20代号\"神雕\"是中国自主研发的中型通用直升机，2013年首飞。",
+  "tags": [
+   "国防科技",
+   "直升机"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0059",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"红旗-9\"属于哪种类型的导弹？",
+  "options": [
+   "弹道导弹",
+   "防空导弹",
+   "反舰导弹",
+   "巡航导弹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "红旗-9是中国自主研发的中远程防空导弹系统，对标美国\"爱国者\"和俄罗斯S-300。",
+  "tags": [
+   "国防科技",
+   "防空导弹"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0060",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国海军\"055型\"驱逐舰的标准排水量约为多少吨？",
+  "options": [
+   "5000吨",
+   "8000吨",
+   "10000吨",
+   "12000吨"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "055型驱逐舰标准排水量约10000吨，满载排水量约13000吨，是中国最大的驱逐舰。",
+  "tags": [
+   "国防科技",
+   "海军装备"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0061",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国第一次核试验的方式是？",
+  "options": [
+   "空投",
+   "塔爆",
+   "地下",
+   "水下"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1964年10月16日中国第一颗原子弹采用塔爆方式在罗布泊试验场爆炸成功。",
+  "tags": [
+   "军事历史",
+   "核试验"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0062",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"鹰击-21\"是什么类型的导弹？",
+  "options": [
+   "防空导弹",
+   "反舰弹道导弹",
+   "反坦克导弹",
+   "空空导弹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "鹰击-21是中国研发的超音速反舰弹道导弹，可从水面舰艇和轰炸机发射。",
+  "tags": [
+   "国防科技",
+   "反舰导弹"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0063",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"歼-35\"是什么类型的飞机？",
+  "options": [
+   "轰炸机",
+   "舰载隐身战斗机",
+   "运输机",
+   "教练机"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "歼-35是中国自主研发的舰载隐身战斗机，将搭载于福建舰等航母。",
+  "tags": [
+   "国防科技",
+   "战斗机"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0064",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国人民解放军战略支援部队成立于哪一年？",
+  "options": [
+   "2014年",
+   "2015年",
+   "2016年",
+   "2018年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "战略支援部队于2015年12月31日成立，2024年撤销，改组为信息支援部队等。",
+  "tags": [
+   "军事常识",
+   "军种改革"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0065",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国第一枚洲际弹道导弹\"东风-5\"于哪年全程试射成功？",
+  "options": [
+   "1975年",
+   "1978年",
+   "1980年",
+   "1982年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1980年5月18日东风-5洲际弹道导弹全程飞行试验成功，射程超过9000公里。",
+  "tags": [
+   "国防科技",
+   "导弹"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0066",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国\"轰-6N\"轰炸机的新增能力是什么？",
+  "options": [
+   "空中加油",
+   "隐形能力",
+   "垂直起降",
+   "超音速巡航"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "轰-6N是轰-6系列的改进型，新增了空中受油能力，延长了作战半径。",
+  "tags": [
+   "国防科技",
+   "轰炸机"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0067",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于中国人民解放军的新军种或独立兵种？",
+  "options": [
+   "火箭军",
+   "战略支援部队",
+   "信息支援部队",
+   "陆军航空兵"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "火箭军、战略支援部队和信息支援部队都是新设军种/兵种；陆军航空兵属于陆军。",
+  "tags": [
+   "军事常识",
+   "军改"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0068",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国第五代战斗机歼-20的技术特征？",
+  "options": [
+   "隐身设计",
+   "超音速巡航能力",
+   "先进航电系统",
+   "垂直起降"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "歼-20具有隐身设计、超音速巡航和先进航电系统，但不具备垂直起降能力。",
+  "tags": [
+   "国防科技",
+   "战斗机"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0069",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国新一代海军主战装备？",
+  "options": [
+   "055型驱逐舰",
+   "075型两栖攻击舰",
+   "福建舰航母",
+   "M1A2坦克"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "055型、075型和福建舰都是中国新一代海军装备；M1A2是美国坦克。",
+  "tags": [
+   "国防科技",
+   "海军装备"
+  ]
+ },
+ {
+  "id": "q_s7_platinum_0070",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是现代战争的新形态？",
+  "options": [
+   "网络战",
+   "电子战",
+   "无人机集群作战",
+   "骑兵冲锋"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "网络战、电子战和无人机集群作战是现代战争新形态；骑兵冲锋是传统战争形态。",
+  "tags": [
+   "国防科技",
+   "现代战争"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0001",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"结构性货币政策工具\"中，碳减排支持工具的实施时间是？",
+  "options": [
+   "2019年",
+   "2020年",
+   "2021年",
+   "2022年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "碳减排支持工具于2021年11月由央行推出，支持清洁能源、节能环保等领域。",
+  "tags": [
+   "货币政策",
+   "绿色金融"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0002",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"SWIFT\"系统的全称是什么？",
+  "options": [
+   "环球同业银行金融电讯协会",
+   "世界银行间金融电信系统",
+   "全球资金转移网络",
+   "国际支付清算系统"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "SWIFT全称Society for Worldwide Interbank Financial Telecommunication，是国际银行间信息传输系统。",
+  "tags": [
+   "国际金融",
+   "支付系统"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0003",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国A股全面实行注册制的正式时间是？",
+  "options": [
+   "2021年",
+   "2022年",
+   "2023年",
+   "2024年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "2023年2月1日中国证监会宣布全面实行股票发行注册制改革。",
+  "tags": [
+   "股票",
+   "注册制"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0004",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"蒙代尔-弗莱明模型\"主要研究什么？",
+  "options": [
+   "股票定价",
+   "开放经济下的宏观经济政策",
+   "企业融资",
+   "国际贸易"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蒙代尔-弗莱明模型研究开放经济条件下货币政策和财政政策的效果，是国际经济学的重要理论。",
+  "tags": [
+   "经济学理论",
+   "国际金融"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0005",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"沪伦通\"连接的是上交所和哪个交易所？",
+  "options": [
+   "伦敦证券交易所",
+   "纽约证券交易所",
+   "东京证券交易所",
+   "法兰克福交易所"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "沪伦通连接上交所和伦敦证券交易所，2019年启动，允许两地上市公司发行GDR/CDR。",
+  "tags": [
+   "股票",
+   "互联互通"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0006",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"Black-Scholes模型\"用于什么？",
+  "options": [
+   "股票定价",
+   "期权定价",
+   "债券定价",
+   "基金估值"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Black-Scholes模型由Fischer Black和Myron Scholes于1973年提出，用于欧式期权定价。",
+  "tags": [
+   "金融衍生品",
+   "期权定价"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0007",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"京东方\"在哪个领域全球领先？",
+  "options": [
+   "半导体芯片",
+   "显示面板",
+   "动力电池",
+   "通信设备"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "京东方（BOE）是全球最大的半导体显示面板制造商，在LCD面板领域市占率全球第一。",
+  "tags": [
+   "著名公司",
+   "显示面板"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0008",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是人民币国际化的里程碑事件？",
+  "options": [
+   "2016年加入SDR货币篮子",
+   "推出CIPS系统",
+   "签署双边本币互换协议",
+   "加入欧元区"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "人民币加入SDR、推出CIPS和签署双边本币互换协议都是人民币国际化的里程碑；人民币不加入欧元区。",
+  "tags": [
+   "货币国际化",
+   "人民币"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0009",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于巴塞尔协议III对银行监管的要求？",
+  "options": [
+   "提高资本充足率",
+   "引入杠杆率监管",
+   "建立流动性覆盖率",
+   "取消所有监管"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "巴塞尔协议III要求提高资本充足率、引入杠杆率监管和建立流动性覆盖率；\"取消所有监管\"显然不对。",
+  "tags": [
+   "金融监管",
+   "巴塞尔协议"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0010",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是\"金融科技\"（FinTech）的典型应用？",
+  "options": [
+   "移动支付",
+   "智能投顾",
+   "区块链跨境汇款",
+   "传统银行柜台"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "移动支付、智能投顾和区块链跨境汇款是金融科技应用；传统银行柜台不属于金融科技。",
+  "tags": [
+   "金融科技",
+   "FinTech"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0011",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是影响汇率的因素？",
+  "options": [
+   "利率",
+   "通货膨胀",
+   "国际贸易收支",
+   "天气变化"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "利率、通胀和国际贸易收支都会影响汇率；天气变化不是直接影响汇率的因素。",
+  "tags": [
+   "国际金融",
+   "汇率"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0012",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国跨境电商平台？",
+  "options": [
+   "速卖通AliExpress",
+   "SHEIN",
+   "Temu",
+   "亚马逊"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "速卖通、SHEIN和Temu都是中国跨境电商平台；亚马逊是美国公司。",
+  "tags": [
+   "电子商务",
+   "跨境电商"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0013",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"九章\"量子计算原型机处理什么问题展示了量子优越性？",
+  "options": [
+   "大数分解",
+   "玻色采样",
+   "搜索排序",
+   "图像识别"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"九章\"量子计算原型机于2020年由中科大潘建伟团队发布，通过玻色采样问题展示量子优越性。",
+  "tags": [
+   "前沿科技",
+   "量子计算"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0014",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "Transformer架构由哪家公司在2017年提出？",
+  "options": [
+   "OpenAI",
+   "Google",
+   "Facebook",
+   "DeepMind"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Transformer架构由Google团队在2017年论文《Attention Is All You Need》中提出。",
+  "tags": [
+   "人工智能",
+   "深度学习"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0015",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中本聪的比特币白皮书标题是？",
+  "options": [
+   "《比特币：一种点对点电子现金系统》",
+   "《区块链：信任的机器》",
+   "《加密货币原理》",
+   "《去中心化金融》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中本聪于2008年发表比特币白皮书《Bitcoin: A Peer-to-Peer Electronic Cash System》。",
+  "tags": [
+   "区块链",
+   "比特币"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0016",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"科大讯飞\"主要聚焦什么技术领域？",
+  "options": [
+   "计算机视觉",
+   "智能语音",
+   "自动驾驶",
+   "芯片设计"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "科大讯飞是中国领先的智能语音与人工智能企业，成立于1999年。",
+  "tags": [
+   "人工智能",
+   "语音技术"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0017",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "Web3.0的核心理念是？",
+  "options": [
+   "中心化控制",
+   "去中心化",
+   "静态网页",
+   "桌面应用"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Web3.0以去中心化为核心，基于区块链技术，强调用户数据主权和价值互联网。",
+  "tags": [
+   "互联网发展史",
+   "Web3.0"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0018",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "GPT模型中\"G\"\"P\"\"T\"分别代表什么？",
+  "options": [
+   "Generative Pre-trained Transformer",
+   "Global Processing Technology",
+   "General Purpose Text",
+   "Graph Processing Tool"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "GPT全称Generative Pre-trained Transformer，即生成式预训练变换器模型。",
+  "tags": [
+   "人工智能",
+   "大语言模型"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0019",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以太坊从PoW转向PoS共识机制发生在哪一年？",
+  "options": [
+   "2020年",
+   "2021年",
+   "2022年",
+   "2023年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "以太坊于2022年9月15日完成\"合并\"（The Merge），从工作量证明（PoW）转向权益证明（PoS）。",
+  "tags": [
+   "区块链",
+   "以太坊"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0020",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "机器学习中，下列哪些属于模型评估的常用指标？",
+  "options": [
+   "准确率",
+   "精确率与召回率",
+   "训练集损失一定下降",
+   "F1分数"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "准确率、精确率、召回率、F1分数是常用评估指标；训练集损失下降只说明模型在拟合训练数据，不是评估指标，且过拟合时训练损失降但泛化变差。",
+  "tags": [
+   "机器学习",
+   "评估指标"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0021",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是比特币减半周期相关的正确描述？",
+  "options": [
+   "约每4年减半一次",
+   "减半后区块奖励减半",
+   "2024年4月完成第四次减半",
+   "减半后总供应量增加"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "比特币约每210000个区块（约4年）减半一次，2024年4月完成第四次减半；减半不增加总供应量，总量恒定2100万枚。",
+  "tags": [
+   "区块链",
+   "比特币"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0022",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国自主开发的人工智能芯片？",
+  "options": [
+   "华为昇腾",
+   "寒武纪",
+   "地平线",
+   "英伟达H100"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "华为昇腾、寒武纪和地平线都是中国自主研发的AI芯片；英伟达H100是美国产品。",
+  "tags": [
+   "芯片",
+   "人工智能"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0023",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于AIGC（人工智能生成内容）的应用？",
+  "options": [
+   "AI绘画",
+   "AI文本生成",
+   "AI视频生成",
+   "传统数据库查询"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "AI绘画、AI文本生成和AI视频生成都属于AIGC应用；传统数据库查询不属于AIGC。",
+  "tags": [
+   "人工智能",
+   "AIGC"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0024",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是元宇宙的关键技术？",
+  "options": [
+   "VR/AR",
+   "区块链",
+   "数字孪生",
+   "蒸汽机"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "VR/AR、区块链和数字孪生是元宇宙的关键技术；蒸汽机是第一次工业革命的产物。",
+  "tags": [
+   "前沿科技",
+   "元宇宙"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0025",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"磁浮交通\"600公里时速试验样车由哪个机构研发？",
+  "options": [
+   "中车四方",
+   "中科院电工所",
+   "中车株洲",
+   "铁道科学研究院"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中车四方股份公司于2021年成功下线时速600公里高速磁浮交通系统。",
+  "tags": [
+   "交通工程",
+   "磁浮列车"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0026",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"白鹤滩水电站\"的单机容量是多少万千瓦？",
+  "options": [
+   "50万千瓦",
+   "80万千瓦",
+   "100万千瓦",
+   "120万千瓦"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "白鹤滩水电站安装了全球首批百万千瓦水轮发电机组，单机容量100万千瓦，是世界之最。",
+  "tags": [
+   "超级工程",
+   "水利工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0027",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"CR450\"动车组的目标运营时速是多少？",
+  "options": [
+   "350公里",
+   "400公里",
+   "450公里",
+   "500公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "CR450动车组目标运营时速400公里，试验时速将达450公里，预计未来投入运营。",
+  "tags": [
+   "高铁",
+   "交通工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0028",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "世界上最大的单体航站楼是哪个机场的航站楼？",
+  "options": [
+   "迪拜国际机场",
+   "北京大兴国际机场",
+   "新加坡樟宜机场",
+   "伊斯坦布尔机场"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "北京大兴国际机场航站楼面积达78万平方米，是世界上最大的单体航站楼，2019年投入使用。",
+  "tags": [
+   "航空工程",
+   "机场建设"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0029",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"深中通道\"的海底隧道是哪种类型？",
+  "options": [
+   "沉管隧道",
+   "盾构隧道",
+   "钻爆隧道",
+   "明挖隧道"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "深中通道海底隧道采用钢壳混凝土沉管隧道结构，是世界首次大规模使用此技术的工程。",
+  "tags": [
+   "桥梁建筑",
+   "隧道工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0030",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"洋山深水港\"四期是全球最大的什么类型码头？",
+  "options": [
+   "散货码头",
+   "自动化集装箱码头",
+   "油码头",
+   "客运码头"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "洋山深水港四期是全球规模最大的自动化集装箱码头，2017年开港，采用全自动化无人操作。",
+  "tags": [
+   "港口",
+   "航运工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0031",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"墨脱水电站\"规划装机容量预计达到多少？",
+  "options": [
+   "3000万千瓦",
+   "4000万千瓦",
+   "6000万千瓦",
+   "8000万千瓦"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "墨脱水电站规划装机容量约6000万千瓦，若建成将超过三峡成为世界最大水电站。",
+  "tags": [
+   "超级工程",
+   "水利工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0032",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于中国\"八纵八横\"高铁网中的纵向通道？",
+  "options": [
+   "京沪通道",
+   "京哈-京港澳通道",
+   "沿海通道",
+   "陆桥通道"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "京沪通道、京哈-京港澳通道和沿海通道是纵向通道；陆桥通道是横向通道。",
+  "tags": [
+   "高铁",
+   "交通规划"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0033",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国在航天领域的重大工程？",
+  "options": [
+   "嫦娥探月工程",
+   "天问火星探测",
+   "北斗导航系统",
+   "GPS导航系统"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "嫦娥探月、天问火星探测和北斗导航都是中国航天工程；GPS是美国导航系统。",
+  "tags": [
+   "超级工程",
+   "航天工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0034",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国自主建造的大型船舶？",
+  "options": [
+   "\"雪龙2\"号破冰船",
+   "\"天鲲号\"挖泥船",
+   "福建舰航母",
+   "泰坦尼克号"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"雪龙2\"号、\"天鲲号\"和福建舰都是中国自主建造的船舶；泰坦尼克号是英国建造的。",
+  "tags": [
+   "船舶",
+   "造船工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0035",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国超级水利工程？",
+  "options": [
+   "三峡工程",
+   "白鹤滩水电站",
+   "南水北调",
+   "胡佛大坝"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "三峡工程、白鹤滩水电站和南水北调都是中国超级水利工程；胡佛大坝在美国。",
+  "tags": [
+   "超级工程",
+   "水利工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0036",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是C919大飞机的关键系统供应商？",
+  "options": [
+   "CFM（发动机）",
+   "霍尼韦尔（航电）",
+   "派克（液压）",
+   "SpaceX（火箭）"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "CFM提供发动机、霍尼韦尔提供航电、派克提供液压系统，都是C919供应商；SpaceX与C919无关。",
+  "tags": [
+   "飞机",
+   "航空工程"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0037",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "古代丝绸之路上的\"粟特文\"主要用于什么？",
+  "options": [
+   "军事文书",
+   "商业贸易记录",
+   "宗教祭祀",
+   "文学作品"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "粟特文是丝绸之路上通用的商业文字，粟特商人广泛用于贸易记录和通信。",
+  "tags": [
+   "丝绸之路",
+   "文化交流"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0038",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "郑和船队在航海中使用的\"过洋牵星图\"记录了什么？",
+  "options": [
+   "海洋生物",
+   "星辰方位导航",
+   "海上风俗",
+   "海洋气象"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"过洋牵星图\"记录了各航段观测的星辰高度和方位，是郑和船队天文导航的图表。",
+  "tags": [
+   "郑和下西洋",
+   "航海技术"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0039",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"海上丝绸之路\"南海段最重要的考古发现是哪艘沉船？",
+  "options": [
+   "南海一号",
+   "华光礁一号",
+   "南澳一号",
+   "以上都是"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "南海一号、华光礁一号和南澳一号都是南海海上丝绸之路的重要沉船考古发现。",
+  "tags": [
+   "丝绸之路",
+   "考古发现"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0040",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"一带一路\"倡议下的\"丝路基金\"成立时间是？",
+  "options": [
+   "2013年",
+   "2014年",
+   "2015年",
+   "2017年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "丝路基金于2014年12月成立，由外汇储备、中投、进出口银行、国开行共同出资。",
+  "tags": [
+   "一带一路",
+   "丝路基金"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0041",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "古代丝绸之路上\"坎儿井\"灌溉技术最有可能起源于哪里？",
+  "options": [
+   "中国中原",
+   "波斯（伊朗）",
+   "印度",
+   "阿拉伯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "坎儿井灌溉技术据考证起源于古波斯，后沿丝绸之路传入中国新疆吐鲁番地区。",
+  "tags": [
+   "丝绸之路",
+   "科技传播"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0042",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "达·伽马开辟从欧洲到印度的航线是在哪一年？",
+  "options": [
+   "1488年",
+   "1492年",
+   "1497年",
+   "1500年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "达·伽马于1497年7月从里斯本出发，1498年5月抵达印度卡利卡特，开辟了欧印航线。",
+  "tags": [
+   "大航海时代",
+   "地理大发现"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0043",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "明朝海禁政策正式解除是在哪个事件之后？",
+  "options": [
+   "郑和下西洋",
+   "倭寇之乱平息",
+   "隆庆帝开关",
+   "鸦片战争"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1567年明穆宗隆庆帝宣布解除海禁（\"隆庆开关\"），允许民间海外贸易。",
+  "tags": [
+   "中外交流",
+   "海禁政策"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0044",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是古代丝绸之路上的重要中转城市？",
+  "options": [
+   "敦煌",
+   "撒马尔罕",
+   "君士坦丁堡",
+   "纽约"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "敦煌、撒马尔罕和君士坦丁堡（今伊斯坦布尔）都是丝绸之路上的重要中转城市；纽约不在此列。",
+  "tags": [
+   "丝绸之路",
+   "历史地理"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0045",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是郑和下西洋携带的代表性物品？",
+  "options": [
+   "丝绸",
+   "瓷器",
+   "茶叶",
+   "智能手机"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "郑和船队携带丝绸、瓷器和茶叶等中国特色商品用于贸易和赏赐；智能手机是现代产品。",
+  "tags": [
+   "郑和下西洋",
+   "贸易商品"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0046",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是\"一带一路\"的建设原则？",
+  "options": [
+   "共商",
+   "共建",
+   "共享",
+   "单方面主导"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"一带一路\"遵循\"共商、共建、共享\"原则，不是单方面主导。",
+  "tags": [
+   "一带一路",
+   "建设原则"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0047",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是大航海时代对世界的影响？",
+  "options": [
+   "全球化贸易开始",
+   "物种大交换",
+   "殖民主义兴起",
+   "互联网普及"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "大航海时代开启了全球化贸易、物种大交换和殖民主义；互联网普及是20-21世纪的事。",
+  "tags": [
+   "大航海时代",
+   "历史影响"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0048",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是丝绸之路促进的科技文化交流？",
+  "options": [
+   "中国四大发明西传",
+   "佛教传入中国",
+   "阿拉伯医学传入",
+   "互联网技术传播"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "造纸术等四大发明西传、佛教传入和阿拉伯医学传入都通过丝绸之路；互联网是现代技术。",
+  "tags": [
+   "丝绸之路",
+   "科技交流"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0049",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"东风-26\"导弹的别称是什么？",
+  "options": [
+   "东风快递",
+   "关岛杀手",
+   "航母杀手",
+   "冲绳特快"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "东风-26被称为\"关岛杀手\"，因为其射程可覆盖关岛，是中远程弹道导弹。",
+  "tags": [
+   "国防科技",
+   "导弹"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0050",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"094型\"核潜艇搭载的是哪种导弹？",
+  "options": [
+   "巨浪-1",
+   "巨浪-2",
+   "巨浪-3",
+   "鹰击-83"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "094型战略核潜艇搭载巨浪-2型潜射弹道导弹，是中国海基核威慑的核心。",
+  "tags": [
+   "国防科技",
+   "核潜艇"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0051",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"攻击-11\"无人机的最大特点是什么？",
+  "options": [
+   "有人驾驶",
+   "飞翼式隐身布局",
+   "螺旋桨动力",
+   "非隐身设计"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "攻击-11（利剑改进型）采用飞翼式隐身布局设计，类似于美国X-47B，是无人隐身作战飞机。",
+  "tags": [
+   "国防科技",
+   "无人机"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0052",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"福建舰\"的电磁弹射系统相比美军福特级的主要区别是？",
+  "options": [
+   "功率更大",
+   "使用交流电",
+   "使用中压直流电系统",
+   "使用蒸汽弹射"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "福建舰采用中压直流电综合电力系统，相比福特级的中压交流电系统，效率更高、更先进。",
+  "tags": [
+   "国防科技",
+   "航母技术"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0053",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"巨浪-3\"是什么类型的导弹？",
+  "options": [
+   "地地弹道导弹",
+   "潜射弹道导弹",
+   "防空导弹",
+   "巡航导弹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巨浪-3是中国新一代潜射洲际弹道导弹，射程超过12000公里，搭载于096型核潜艇。",
+  "tags": [
+   "国防科技",
+   "潜射导弹"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0054",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"利剑\"无人机是什么类型？",
+  "options": [
+   "侦察无人机",
+   "隐身无人战斗机",
+   "运输无人机",
+   "靶机"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"利剑\"（攻击-11的前身）是中国研发的隐身无人作战飞机，2013年首飞。",
+  "tags": [
+   "国防科技",
+   "无人机"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0055",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国\"长剑-100\"巡航导弹的射程约为？",
+  "options": [
+   "500公里",
+   "1000公里",
+   "2000公里",
+   "3000公里"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "长剑-100（又称东风-100）是超音速巡航导弹，射程约2000公里。",
+  "tags": [
+   "国防科技",
+   "巡航导弹"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0056",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国\"反介入/区域拒止\"（A2/AD）能力的关键武器？",
+  "options": [
+   "东风-21D反舰弹道导弹",
+   "东风-26导弹",
+   "鹰击-12反舰导弹",
+   "F-35战斗机"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "东风-21D、东风-26和鹰击-12都是中国A2/AD体系的关键武器；F-35是美国战斗机。",
+  "tags": [
+   "国防科技",
+   "反介入"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0057",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国新一代主战装备？",
+  "options": [
+   "99A主战坦克",
+   "15式轻型坦克",
+   "055型驱逐舰",
+   "M1A2坦克"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "99A坦克、15式轻坦和055型驱逐舰都是中国新一代主战装备；M1A2是美国主战坦克。",
+  "tags": [
+   "国防科技",
+   "陆军装备"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0058",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于中国太空军事能力的体现？",
+  "options": [
+   "反卫星导弹试验",
+   "北斗军用定位",
+   "卫星侦察",
+   "陆军步兵冲锋"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "反卫星试验、北斗军用定位和卫星侦察是太空军事能力；步兵冲锋不属于太空军事能力。",
+  "tags": [
+   "国防科技",
+   "太空战"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0059",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国核威慑\"三位一体\"的组成部分？",
+  "options": [
+   "陆基洲际导弹",
+   "战略核潜艇",
+   "战略轰炸机",
+   "航空母舰战斗群"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "三位一体核力量包括陆基导弹、海基核潜艇和空基轰炸机；航母不属于核威慑力量。",
+  "tags": [
+   "国防科技",
+   "核威慑"
+  ]
+ },
+ {
+  "id": "q_s7_diamond_0060",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于现代信息化战争，下列说法正确的有？",
+  "options": [
+   "信息化战争以夺取制信息权为核心",
+   "精确制导武器成为主角",
+   "网络战、电子战成为重要作战样式",
+   "信息化战争不再依赖后勤保障"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "信息化战争核心是制信息权，精确打击和网络电子对抗是主要样式；但后勤保障依然重要，且更重要。",
+  "tags": [
+   "军事",
+   "信息化战争"
+  ]
+ },
+ {
+  "id": "q_s7_king_0001",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"M2\"增速与名义GDP增速的差值在经济学中通常用于衡量什么？",
+  "options": [
+   "贸易顺差",
+   "货币超发程度",
+   "财政赤字",
+   "资本外流"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "M2增速与名义GDP增速之差常被用来衡量货币超发程度，差值为正且较大时通常意味着流动性过剩。",
+  "tags": [
+   "货币政策",
+   "宏观经济学"
+  ]
+ },
+ {
+  "id": "q_s7_king_0002",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"巴菲特指标\"（Buffett Indicator）使用什么比值来衡量股市估值？",
+  "options": [
+   "市盈率与利率之比",
+   "股市总市值与GDP之比",
+   "股价与净资产之比",
+   "股价与利润之比"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴菲特指标用股市总市值与GDP的比值衡量股市整体估值水平，比值过高表示股市可能被高估。",
+  "tags": [
+   "投资理念",
+   "股市估值"
+  ]
+ },
+ {
+  "id": "q_s7_king_0003",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"特里芬难题\"（Triffin Dilemma）主要描述什么矛盾？",
+  "options": [
+   "美元作为国际储备货币的信心与流动性矛盾",
+   "贸易自由与保护主义矛盾",
+   "通胀与失业矛盾",
+   "资本管制与开放矛盾"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "特里芬难题指以美元为核心的国际货币体系中，美国需通过贸易逆差提供全球流动性，但长期逆差会削弱美元信心。",
+  "tags": [
+   "国际金融",
+   "货币体系"
+  ]
+ },
+ {
+  "id": "q_s7_king_0004",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"布雷顿森林体系\"确立了什么为中心的国际货币体系？",
+  "options": [
+   "英镑",
+   "美元",
+   "黄金",
+   "特别提款权"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1944年布雷顿森林体系确立了以美元为中心的国际货币体系，美元与黄金挂钩，各国货币与美元挂钩。",
+  "tags": [
+   "国际金融",
+   "货币体系"
+  ]
+ },
+ {
+  "id": "q_s7_king_0005",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"SHEIN\"的商业模式核心是什么？",
+  "options": [
+   "高端定制",
+   "柔性供应链快时尚",
+   "社交拼团",
+   "会员制电商"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "SHEIN以柔性供应链和快时尚模式著称，通过数字化小批量生产实现快速上新和低成本。",
+  "tags": [
+   "品牌故事",
+   "跨境电商"
+  ]
+ },
+ {
+  "id": "q_s7_king_0006",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国金融对外开放的举措？",
+  "options": [
+   "沪港通",
+   "深港通",
+   "沪伦通",
+   "关闭所有外资银行"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "沪港通、深港通和沪伦通都是金融开放举措；关闭外资银行与开放方向相反。",
+  "tags": [
+   "金融开放",
+   "互联互通"
+  ]
+ },
+ {
+  "id": "q_s7_king_0007",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是\"量化宽松\"（QE）政策的影响？",
+  "options": [
+   "降低长期利率",
+   "推高资产价格",
+   "增加基础货币",
+   "减少货币供应量"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "QE通过购买资产降低长期利率、推高资产价格、增加基础货币；\"减少货币供应量\"与QE效果相反。",
+  "tags": [
+   "货币政策",
+   "量化宽松"
+  ]
+ },
+ {
+  "id": "q_s7_king_0008",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国\"专精特新\"企业的特征？",
+  "options": [
+   "专业化",
+   "精细化",
+   "特色化",
+   "垄断化"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"专精特新\"指专业化、精细化、特色化和新颖化；\"垄断化\"不是专精特新企业的特征。",
+  "tags": [
+   "经济政策",
+   "专精特新"
+  ]
+ },
+ {
+  "id": "q_s7_king_0009",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是\"数字人民币\"的特征？",
+  "options": [
+   "央行发行",
+   "法定货币",
+   "双层运营体系",
+   "去中心化"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "数字人民币由央行发行、是法定货币、采用双层运营体系；\"去中心化\"是加密货币特征，数字人民币是中心化的。",
+  "tags": [
+   "数字货币",
+   "金融科技"
+  ]
+ },
+ {
+  "id": "q_s7_king_0010",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"九章二号\"量子计算原型机在什么方面取得了突破？",
+  "options": [
+   "大数分解",
+   "玻色采样和量子随机行走",
+   "图像识别",
+   "语音处理"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "九章二号于2021年发布，在玻色采样和量子随机行走等问题上实现了量子计算优越性。",
+  "tags": [
+   "前沿科技",
+   "量子计算"
+  ]
+ },
+ {
+  "id": "q_s7_king_0011",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "LLaMA大语言模型由哪家公司开发？",
+  "options": [
+   "OpenAI",
+   "Google",
+   "Meta",
+   "Microsoft"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "LLaMA由Meta于2023年发布，是开源大语言模型的代表。",
+  "tags": [
+   "人工智能",
+   "大语言模型"
+  ]
+ },
+ {
+  "id": "q_s7_king_0012",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "以太坊\"上海升级\"（Shapella）允许了什么操作？",
+  "options": [
+   "质押ETH提取",
+   "智能合约部署",
+   "链上交易加速",
+   "Gas费用降低"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2023年4月的上海升级（Shapella）允许验证者提取此前质押的ETH及相关收益，是合并后的重要升级。",
+  "tags": [
+   "区块链",
+   "以太坊"
+  ]
+ },
+ {
+  "id": "q_s7_king_0013",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"祖冲之号\"量子计算机使用的是什么类型的量子比特？",
+  "options": [
+   "超导量子比特",
+   "光量子比特",
+   "离子阱",
+   "拓扑量子比特"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"祖冲之号\"由中科大团队研发，使用超导量子比特，2021年实现了62比特的量子计算优越性。",
+  "tags": [
+   "前沿科技",
+   "量子计算"
+  ]
+ },
+ {
+  "id": "q_s7_king_0014",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是GPT-4相比GPT-3.5的重大改进？",
+  "options": [
+   "多模态输入",
+   "更长的上下文窗口",
+   "更好的推理能力",
+   "完全离线运行"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "GPT-4增加了图像输入（多模态）、更长的上下文和更强的推理；GPT-4仍需联网使用。",
+  "tags": [
+   "人工智能",
+   "大语言模型"
+  ]
+ },
+ {
+  "id": "q_s7_king_0015",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是区块链Layer2扩容方案？",
+  "options": [
+   "Rollup",
+   "状态通道",
+   "侧链",
+   "增加区块大小"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "Rollup、状态通道和侧链都是Layer2扩容方案；\"增加区块大小\"属于Layer1（主链）扩容。",
+  "tags": [
+   "区块链",
+   "扩容方案"
+  ]
+ },
+ {
+  "id": "q_s7_king_0016",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国互联网\"出海\"成功的应用？",
+  "options": [
+   "TikTok",
+   "SHEIN",
+   "Temu",
+   "百度贴吧"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "TikTok、SHEIN和Temu是中国互联网出海的成功案例；百度贴吧主要面向中国市场。",
+  "tags": [
+   "知名App",
+   "互联网出海"
+  ]
+ },
+ {
+  "id": "q_s7_king_0017",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是\"AI大模型\"训练的关键要素？",
+  "options": [
+   "算力",
+   "数据",
+   "算法",
+   "手工编程规则"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "AI大模型训练依赖算力、数据和算法三要素；手工编程规则是传统编程方式，不是大模型训练要素。",
+  "tags": [
+   "人工智能",
+   "大模型"
+  ]
+ },
+ {
+  "id": "q_s7_king_0018",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"穿江越海\"盾构机\"深海号\"的最大掘进直径是多少？",
+  "options": [
+   "12米",
+   "14米",
+   "16米",
+   "18米"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "\"深海号\"盾构机直径达16米级，是中国自主研发的超大直径盾构机，用于深江铁路珠江口隧道工程。",
+  "tags": [
+   "交通工程",
+   "盾构机"
+  ]
+ },
+ {
+  "id": "q_s7_king_0019",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"墨脱公路\"全线贯通解决了哪个县不通公路的历史？",
+  "options": [
+   "墨脱县",
+   "定日县",
+   "察隅县",
+   "波密县"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "墨脱县是中国最后一个通公路的县，2013年墨脱公路全线贯通，结束了\"高原孤岛\"的历史。",
+  "tags": [
+   "交通工程",
+   "公路建设"
+  ]
+ },
+ {
+  "id": "q_s7_king_0020",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"鹊桥二号\"中继卫星的主要任务是什么？",
+  "options": [
+   "导航定位",
+   "为嫦娥六号提供中继通信",
+   "气象监测",
+   "通信广播"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "鹊桥二号中继卫星于2024年发射，为嫦娥六号月球背面采样任务提供中继通信支持。",
+  "tags": [
+   "超级工程",
+   "航天工程"
+  ]
+ },
+ {
+  "id": "q_s7_king_0021",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "世界最大集装箱船的载箱量在2024年已超过多少TEU？",
+  "options": [
+   "15000",
+   "20000",
+   "24000",
+   "30000"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "2024年世界最大集装箱船载箱量已超过24000TEU，由中国船舶集团建造。",
+  "tags": [
+   "船舶",
+   "航运工程"
+  ]
+ },
+ {
+  "id": "q_s7_king_0022",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是磁浮列车的技术类型？",
+  "options": [
+   "常导磁浮",
+   "超导磁浮",
+   "高温超导磁浮",
+   "气垫悬浮"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "常导磁浮、超导磁浮和高温超导磁浮是磁浮列车的主要类型；气垫悬浮不属于磁浮技术。",
+  "tags": [
+   "交通工程",
+   "磁浮列车"
+  ]
+ },
+ {
+  "id": "q_s7_king_0023",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国高铁技术的核心竞争力？",
+  "options": [
+   "轨道技术",
+   "列车控制系统",
+   "牵引传动",
+   "卫星遥感"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "轨道技术、列车控制系统和牵引传动是高铁核心竞争技术；卫星遥感不属于高铁技术范畴。",
+  "tags": [
+   "高铁",
+   "核心技术"
+  ]
+ },
+ {
+  "id": "q_s7_king_0024",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国空间站的实验舱？",
+  "options": [
+   "问天实验舱",
+   "梦天实验舱",
+   "巡天望远镜",
+   "天和核心舱"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "问天和梦天是实验舱，巡天望远镜是伴随空间站飞行的望远镜；天和核心舱不是实验舱而是核心舱。",
+  "tags": [
+   "超级工程",
+   "航天工程"
+  ]
+ },
+ {
+  "id": "q_s7_king_0025",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是\"低空经济\"的主要应用场景？",
+  "options": [
+   "无人机物流",
+   "空中出租车",
+   "低空旅游",
+   "高铁运输"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "无人机物流、空中出租车和低空旅游是低空经济的应用场景；高铁运输不属于低空经济。",
+  "tags": [
+   "交通工程",
+   "低空经济"
+  ]
+ },
+ {
+  "id": "q_s7_king_0026",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "郑和船队的宝船据考证最可能采用的推进方式是？",
+  "options": [
+   "蒸汽动力",
+   "风帆推进",
+   "核动力",
+   "人力划桨"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "郑和宝船采用传统风帆推进，利用季风航行，是当时世界最先进的帆船技术。",
+  "tags": [
+   "郑和下西洋",
+   "造船技术"
+  ]
+ },
+ {
+  "id": "q_s7_king_0027",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"一带一路\"中\"六大经济走廊\"不包括下列哪个？",
+  "options": [
+   "中蒙俄经济走廊",
+   "新亚欧大陆桥",
+   "中国-中南半岛经济走廊",
+   "跨太平洋经济走廊"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "六大经济走廊包括中蒙俄、新亚欧大陆桥、中国-中亚-西亚、中国-中南半岛、中巴和孟中印缅经济走廊，不包括跨太平洋经济走廊。",
+  "tags": [
+   "一带一路",
+   "经济走廊"
+  ]
+ },
+ {
+  "id": "q_s7_king_0028",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "古代丝绸之路上的\"坎儿井\"灌溉技术最有可能起源于哪里？",
+  "options": [
+   "中国中原",
+   "波斯（伊朗）",
+   "印度",
+   "阿拉伯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "坎儿井灌溉技术据考证起源于古波斯，后沿丝绸之路传入中国新疆吐鲁番地区。",
+  "tags": [
+   "丝绸之路",
+   "科技传播"
+  ]
+ },
+ {
+  "id": "q_s7_king_0029",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "玄奘西行取经的目的地是哪座城市？",
+  "options": [
+   "巴格达",
+   "那烂陀寺",
+   "麦加",
+   "君士坦丁堡"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "玄奘于629年出发前往印度那烂陀寺取经，645年返回长安，带回大量佛经。",
+  "tags": [
+   "中外交流",
+   "唐代"
+  ]
+ },
+ {
+  "id": "q_s7_king_0030",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "通过丝绸之路传入中国的事物包括？",
+  "options": [
+   "佛教",
+   "葡萄和苜蓿",
+   "玉米和红薯",
+   "胡琴类乐器"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "佛教、葡萄、苜蓿、胡琴经丝路传入；玉米和红薯是明代经海路从美洲传入的，与丝路无关。",
+  "tags": [
+   "丝绸之路",
+   "交流"
+  ]
+ },
+ {
+  "id": "q_s7_king_0031",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是\"一带一路\"取得的标志性成果？",
+  "options": [
+   "中老铁路通车",
+   "雅万高铁运营",
+   "中巴经济走廊建设",
+   "马歇尔计划"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中老铁路、雅万高铁和中巴经济走廊都是一带一路标志性成果；马歇尔计划是二战后美国的欧洲援助计划。",
+  "tags": [
+   "一带一路",
+   "建设成果"
+  ]
+ },
+ {
+  "id": "q_s7_king_0032",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是郑和下西洋的历史意义？",
+  "options": [
+   "促进中外交流",
+   "展示中国航海技术",
+   "开展和平贸易",
+   "建立海外殖民地"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "郑和下西洋促进了中外交流、展示了航海技术并开展和平贸易；郑和未建立海外殖民地。",
+  "tags": [
+   "郑和下西洋",
+   "历史意义"
+  ]
+ },
+ {
+  "id": "q_s7_king_0033",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是古代丝绸之路上的重要贸易商品？",
+  "options": [
+   "丝绸",
+   "瓷器",
+   "茶叶",
+   "智能手机"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "丝绸、瓷器和茶叶是古代丝绸之路上的主要贸易商品；智能手机是现代产品。",
+  "tags": [
+   "丝绸之路",
+   "贸易商品"
+  ]
+ },
+ {
+  "id": "q_s7_king_0034",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"鹰击-21\"高超音速导弹的马赫数约为？",
+  "options": [
+   "3马赫",
+   "6马赫",
+   "10马赫以上",
+   "15马赫以上"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "鹰击-21导弹飞行速度据公开报道可达6马赫以上，末端突防速度可能超过10马赫。",
+  "tags": [
+   "国防科技",
+   "高超音速"
+  ]
+ },
+ {
+  "id": "q_s7_king_0035",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"天宫\"空间站的轨道高度约为多少？",
+  "options": [
+   "200公里",
+   "340-400公里",
+   "500公里",
+   "1000公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "中国空间站运行在约340-400公里的近地轨道上，与ISS国际空间站轨道高度相近。",
+  "tags": [
+   "国防科技",
+   "航天"
+  ]
+ },
+ {
+  "id": "q_s7_king_0036",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"电磁炮\"试验首次公开报道是在哪艘舰艇上？",
+  "options": [
+   "936号登陆舰",
+   "055型驱逐舰",
+   "辽宁舰",
+   "071型船坞登陆舰"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "072III型936号坦克登陆舰（海洋山号）被报道搭载电磁炮进行海上试验。",
+  "tags": [
+   "国防科技",
+   "电磁武器"
+  ]
+ },
+ {
+  "id": "q_s7_king_0037",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国\"052D型\"驱逐舰使用的相控阵雷达是？",
+  "options": [
+   "SPY-1",
+   "346A型",
+   "宙斯盾系统",
+   "桑普森"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "052D型驱逐舰配备346A型有源相控阵雷达，是中国自主研发的舰载雷达系统。",
+  "tags": [
+   "国防科技",
+   "海军装备"
+  ]
+ },
+ {
+  "id": "q_s7_king_0038",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些属于中国\"信息化战争\"的特征？",
+  "options": [
+   "体系对抗",
+   "信息主导",
+   "精确打击",
+   "人海战术"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "信息化战争强调体系对抗、信息主导和精确打击；人海战术属于传统机械化战争形态。",
+  "tags": [
+   "国防科技",
+   "信息化战争"
+  ]
+ },
+ {
+  "id": "q_s7_king_0039",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国新一代海军主战舰艇？",
+  "options": [
+   "055型驱逐舰",
+   "052D型驱逐舰",
+   "075型两栖攻击舰",
+   "辽宁号航母（苏制改装）"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "055型、052D型和075型都是中国自主研发的新一代舰艇；辽宁舰基于苏联瓦良格号改装。",
+  "tags": [
+   "国防科技",
+   "海军装备"
+  ]
+ },
+ {
+  "id": "q_s7_king_0040",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国\"国防和军队改革\"的重要内容？",
+  "options": [
+   "军委管总",
+   "战区主战",
+   "军种主建",
+   "地方自治"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "2016年军改确立\"军委管总、战区主战、军种主建\"新格局；\"地方自治\"不属于军队改革内容。",
+  "tags": [
+   "军事常识",
+   "军改"
+  ]
+ }
+]

@@ -1,0 +1,6686 @@
+[
+ {
+  "id": "q_s5_bronze_0001",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "奥运会五环代表什么？",
+  "options": [
+   "五大洲",
+   "五种运动",
+   "五个创始人",
+   "五种颜色"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "奥运五环代表五大洲的团结，蓝黄黑绿红五色连同白底共含所有国旗颜色。",
+  "tags": [
+   "奥运",
+   "体育"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0002",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "足球世界杯每几年举办一届？",
+  "options": [
+   "2年",
+   "3年",
+   "4年",
+   "5年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "国际足联世界杯每四年举办一届，与奥运会交替进行。",
+  "tags": [
+   "世界杯",
+   "足球"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0003",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "篮球比赛每队场上有几名球员？",
+  "options": [
+   "4名",
+   "5名",
+   "6名",
+   "7名"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "标准篮球比赛每队场上5名球员，分别司职控球后卫、得分后卫、小前锋、大前锋和中锋。",
+  "tags": [
+   "篮球",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0004",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "钢琴有多少个琴键？",
+  "options": [
+   "76个",
+   "88个",
+   "96个",
+   "108个"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "标准钢琴有88个琴键，包括52个白键和36个黑键。",
+  "tags": [
+   "钢琴",
+   "乐器"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0005",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "《蒙娜丽莎》的作者是谁？",
+  "options": [
+   "梵高",
+   "毕加索",
+   "达·芬奇",
+   "米开朗基罗"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《蒙娜丽莎》是意大利文艺复兴巨匠列奥纳多·达·芬奇的油画杰作，现藏于巴黎卢浮宫。",
+  "tags": [
+   "名画",
+   "文艺复兴"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0006",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "电影《泰坦尼克号》的导演是？",
+  "options": [
+   "斯皮尔伯格",
+   "詹姆斯·卡梅隆",
+   "乔治·卢卡斯",
+   "彼得·杰克逊"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《泰坦尼克号》（1997）由詹姆斯·卡梅隆执导，曾长期保持全球票房冠军。",
+  "tags": [
+   "电影",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0007",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "鸦片战争爆发于哪一年？",
+  "options": [
+   "1839年",
+   "1840年",
+   "1842年",
+   "1856年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1840年6月英国舰队封锁珠江口，第一次鸦片战争正式爆发，标志着中国近代史的开端。",
+  "tags": [
+   "鸦片战争",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0008",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "辛亥革命爆发于哪一年？",
+  "options": [
+   "1898年",
+   "1911年",
+   "1919年",
+   "1921年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1911年10月10日武昌起义爆发，标志着辛亥革命开始，最终推翻了清朝统治。",
+  "tags": [
+   "辛亥革命",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0009",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国第一个不平等条约是？",
+  "options": [
+   "《马关条约》",
+   "《北京条约》",
+   "《南京条约》",
+   "《辛丑条约》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1842年签订的《南京条约》是中国近代史上第一个不平等条约，割让香港岛并开放五口通商。",
+  "tags": [
+   "不平等条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0010",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "我国消费者权益保护日是每年的哪一天？",
+  "options": [
+   "3月15日",
+   "5月1日",
+   "9月15日",
+   "12月4日"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "每年3月15日是国际消费者权益日，中国自1987年起开展相关宣传活动。",
+  "tags": [
+   "消费者权益",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0011",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "我国交通法规规定，红灯亮时车辆应该怎样？",
+  "options": [
+   "加速通过",
+   "停车等待",
+   "减速慢行",
+   "鸣笛通过"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "根据《道路交通安全法》，红灯亮时禁止车辆通行，必须在停止线外停车等待绿灯。",
+  "tags": [
+   "交通法规",
+   "安全"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0012",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "拨打急救电话120时，首先应该说什么？",
+  "options": [
+   "自己的姓名",
+   "病人的症状和位置",
+   "挂电话等待",
+   "询问费用"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "拨打120时应首先说明病人的症状和准确位置，以便急救中心迅速派车。",
+  "tags": [
+   "急救",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0013",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "鸡蛋放在冰箱里冷藏，一般可以保存多少天？",
+  "options": [
+   "3-5天",
+   "7-10天",
+   "15-20天",
+   "30天以上"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "在冰箱冷藏条件下（约4℃），鸡蛋一般可保存15-20天，超过后品质会下降。",
+  "tags": [
+   "烹饪",
+   "保鲜"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0014",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "奥运会五环的颜色是蓝、黄、黑、绿、红。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "奥运五环从左到右颜色依次为蓝、黄、黑、绿、红，代表五大洲。",
+  "tags": [
+   "奥运",
+   "体育"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0015",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "贝多芬是德国作曲家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "路德维希·凡·贝多芬（1770-1827）出生于德国波恩，是古典主义到浪漫主义过渡时期的伟大作曲家。",
+  "tags": [
+   "古典音乐",
+   "作曲家"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0016",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "乒乓球被称为中国的\"国球\"。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "乒乓球在中国极为普及，中国乒乓球队长期称霸世界乒坛，因此被誉为\"国球\"。",
+  "tags": [
+   "乒乓球",
+   "体育"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0017",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "动画电影《千与千寻》的导演是宫崎骏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《千与千寻》（2001）由宫崎骏执导，曾获奥斯卡最佳动画长片奖。",
+  "tags": [
+   "动画",
+   "宫崎骏"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0018",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "判断：动画片《葫芦兄弟》中，七个葫芦娃各自的头顶都有一个葫芦。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《葫芦兄弟》中每个葫芦娃头顶都有颜色各异的葫芦，本领各异，如大娃力大无穷、三娃铜头铁臂等。",
+  "tags": [
+   "电视剧",
+   "经典"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0019",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "莫扎特是奥地利作曲家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "沃尔夫冈·阿马德乌斯·莫扎特（1756-1791）出生于萨尔茨堡，是奥地利古典主义音乐大师。",
+  "tags": [
+   "古典音乐",
+   "作曲家"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0020",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "NBA是美国的职业篮球联赛。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "NBA（National Basketball Association）是北美的职业篮球联赛，总部位于美国纽约。",
+  "tags": [
+   "篮球",
+   "NBA"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0021",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "《向日葵》是梵高的代表作之一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "荷兰后印象派画家文森特·梵高创作了多幅《向日葵》系列油画，是其标志性作品。",
+  "tags": [
+   "名画",
+   "梵高"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0022",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "林则徐在虎门销毁的是鸦片。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1839年6月林则徐在广东虎门海滩当众销毁收缴的鸦片，史称\"虎门销烟\"。",
+  "tags": [
+   "虎门销烟",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0023",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中华人民共和国成立于1949年10月1日。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1949年10月1日毛泽东在天安门城楼宣告中华人民共和国中央人民政府成立。",
+  "tags": [
+   "新中国",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0024",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "戊戌变法发生在清朝光绪年间。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1898年（农历戊戌年）光绪皇帝支持下康有为、梁启超等人推行维新变法，历时103天后失败。",
+  "tags": [
+   "戊戌变法",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0025",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "五四运动发生在1919年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1919年5月4日北京学生上街游行，抗议巴黎和会上中国外交的失败，五四运动爆发。",
+  "tags": [
+   "五四运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0026",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "遇到火灾时应拨打119报警。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "119是中国大陆的火警电话，遇到火灾时应立即拨打并说明起火地点和火势情况。",
+  "tags": [
+   "消防",
+   "急救"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0027",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "驾驶机动车必须系安全带。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "根据《道路交通安全法》，驾驶人和前排乘员必须按规定使用安全带，违者将受处罚。",
+  "tags": [
+   "交通法规",
+   "安全"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0028",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "炒菜时油锅起火可以用水浇灭。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "油锅起火时用水浇灭会导致油花飞溅、火势扩大，正确做法是盖上锅盖隔绝空气或使用灭火毯。",
+  "tags": [
+   "消防安全",
+   "急救"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0029",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "购买商品后有权索要发票。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "根据《消费者权益保护法》，消费者购买商品或接受服务时有权要求经营者出具发票等购货凭证。",
+  "tags": [
+   "消费者权益",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s5_bronze_0030",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "菠菜含铁量丰富，适合贫血人群多食。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "菠菜含铁量并不算很高，且其草酸含量高会影响铁的吸收，补铁应选择动物肝脏、红肉等。",
+  "tags": [
+   "营养",
+   "烹饪"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0001",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "2008年北京奥运会的开幕日期是？",
+  "options": [
+   "8月8日",
+   "8月15日",
+   "9月1日",
+   "7月28日"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2008年8月8日晚8时北京奥运会开幕式在国家体育场（鸟巢）举行。",
+  "tags": [
+   "奥运",
+   "北京"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0002",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "足球比赛中一张红牌意味着什么？",
+  "options": [
+   "警告",
+   "罚下场",
+   "换人",
+   "暂停"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "足球比赛中球员被出示红牌将被罚出场，且不能由替补球员替换，球队少一人作战。",
+  "tags": [
+   "足球",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0003",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "NBA历史上总得分最高的球员是？",
+  "options": [
+   "迈克尔·乔丹",
+   "科比·布莱恩特",
+   "卡里姆·阿卜杜勒-贾巴尔",
+   "勒布朗·詹姆斯"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "勒布朗·詹姆斯于2023年超越贾巴尔成为NBA历史总得分王。",
+  "tags": [
+   "NBA",
+   "篮球"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0004",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "交响乐团中\"乐器之王\"是指？",
+  "options": [
+   "小提琴",
+   "钢琴",
+   "管风琴",
+   "大提琴"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "钢琴因其音域宽广、表现力丰富而被称为\"乐器之王\"，小提琴则被称为\"乐器王后\"。",
+  "tags": [
+   "钢琴",
+   "乐器"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0005",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "《最后的晚餐》是哪位画家的作品？",
+  "options": [
+   "拉斐尔",
+   "达·芬奇",
+   "米开朗基罗",
+   "提香"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《最后的晚餐》是达·芬奇创作的壁画，描绘耶稣与十二门徒最后晚餐的场景，位于米兰圣玛利亚感恩教堂。",
+  "tags": [
+   "名画",
+   "文艺复兴"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0006",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "新海诚的动画电影《你的名字。》中，男女主角交换的是什么？",
+  "options": [
+   "记忆",
+   "身体",
+   "名字",
+   "命运"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《你的名字。》讲述东京少年泷与乡下少女三叶莫名互换身体、跨越时空寻找彼此的故事。",
+  "tags": [
+   "动画",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0007",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "电影《流浪地球》讲述人类带着什么逃离太阳系？",
+  "options": [
+   "地球本身",
+   "空间站",
+   "月球",
+   "火星基地"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《流浪地球》设定太阳即将膨胀吞没地球，人类在地球表面建上万座行星发动机，推着地球逃离太阳系寻找新家园。",
+  "tags": [
+   "科幻电影",
+   "中国"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0008",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "网球四大满贯中在红土赛场举行的是？",
+  "options": [
+   "澳网",
+   "法网",
+   "温网",
+   "美网"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "法国网球公开赛在巴黎罗兰·加洛斯红土球场举行，是四大满贯中唯一的红土赛事。",
+  "tags": [
+   "网球",
+   "大满贯"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0009",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "甲午战争后，日本马关的谈判中被迫签约的中方代表是？",
+  "options": [
+   "李鸿章",
+   "左宗棠",
+   "张之洞",
+   "曾国藩"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1895年李鸿章赴日谈判签订《马关条约》，期间遇刺中弹仍坚持谈判，条约割让台湾、澎湖。",
+  "tags": [
+   "马关条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0010",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"五四运动\"的直接导火索是什么？",
+  "options": [
+   "巴黎和会外交失败",
+   "九一八事变",
+   "辛亥革命失败",
+   "戊戌变法失败"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1919年巴黎和会上中国作为战胜国却被将山东权益转让给日本，消息传回国内引发了五四运动。",
+  "tags": [
+   "五四运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0011",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国同盟会的创立者是？",
+  "options": [
+   "康有为",
+   "梁启超",
+   "孙中山",
+   "黄兴"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1905年孙中山在日本东京创立中国同盟会，提出\"驱除鞑虏，恢复中华，创立民国，平均地权\"的革命纲领。",
+  "tags": [
+   "同盟会",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0012",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "抗日战争中\"卢沟桥事变\"发生在哪一年？",
+  "options": [
+   "1931年",
+   "1935年",
+   "1937年",
+   "1945年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1937年7月7日日军在北平卢沟桥制造事端，全面侵华战争由此开始，中国开始全面抗战。",
+  "tags": [
+   "抗日战争",
+   "七七事变"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0013",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国改革开放政策的提出者是？",
+  "options": [
+   "毛泽东",
+   "邓小平",
+   "江泽民",
+   "胡锦涛"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1978年邓小平在中共十一届三中全会上提出改革开放的伟大决策，开启了中国现代化建设的新时期。",
+  "tags": [
+   "改革开放",
+   "邓小平"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0014",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "根据我国《道路交通安全法》，饮酒后驾驶机动车暂扣驾驶证的期限是？",
+  "options": [
+   "1个月",
+   "3个月",
+   "6个月",
+   "12个月"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "饮酒后驾驶机动车的，处暂扣6个月机动车驾驶证，并处一千元以上两千元以下罚款。",
+  "tags": [
+   "交通法规",
+   "酒驾"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0015",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "我国《民法典》规定，男性法定结婚年龄不得早于多少周岁？",
+  "options": [
+   "20周岁",
+   "22周岁",
+   "25周岁",
+   "28周岁"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《民法典》第1047条规定，结婚年龄男不得早于22周岁，女不得早于20周岁。",
+  "tags": [
+   "民法典",
+   "婚姻"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0016",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "成人心肺复苏时，胸外按压的深度应为多少？",
+  "options": [
+   "1-2厘米",
+   "2-3厘米",
+   "5-6厘米",
+   "10厘米以上"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "现行指南建议成人按压深度5-6厘米，频率100-120次/分，保证胸廓充分回弹。",
+  "tags": [
+   "急救",
+   "心肺复苏"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0017",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "以下哪种食物的蛋白质含量最高？",
+  "options": [
+   "米饭",
+   "鸡蛋",
+   "牛奶",
+   "牛肉"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "每100克牛肉含蛋白质约20-25克，高于鸡蛋（约13克）、牛奶（约3克）和米饭（约7克）。",
+  "tags": [
+   "营养",
+   "蛋白质"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0018",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "我国《劳动法》规定，劳动者每日工作时间不超过多少小时？",
+  "options": [
+   "6小时",
+   "8小时",
+   "10小时",
+   "12小时"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《劳动法》第36条规定国家实行劳动者每日工作时间不超过8小时、平均每周不超过44小时的工时制度。",
+  "tags": [
+   "劳动法",
+   "权益"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0019",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "贝多芬的《命运交响曲》是他的第几交响曲？",
+  "options": [
+   "第三",
+   "第五",
+   "第六",
+   "第九"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "贝多芬第五交响曲（c小调）开头著名的\"命运敲门\"动机使其被称为\"命运交响曲\"。",
+  "tags": [
+   "古典音乐",
+   "贝多芬"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0020",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "电影《盗梦空间》中，主角团队进入他人梦境的核心任务是？",
+  "options": [
+   "植入意念",
+   "偷取情报",
+   "治疗失眠",
+   "寻找记忆"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《盗梦空间》中“盗梦”是表面业务，核心情节是为能源大亨之子植入“解散公司”的意念。",
+  "tags": [
+   "电影",
+   "诺兰"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0021",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "以下哪种乐器属于弦乐器？",
+  "options": [
+   "长笛",
+   "小号",
+   "小提琴",
+   "定音鼓"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "小提琴属于弓弦乐器，通过弓摩擦琴弦发声；长笛属木管，小号属铜管，定音鼓属打击乐器。",
+  "tags": [
+   "乐器",
+   "管弦乐"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0022",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "F1赛车比赛的\"F1\"全称是什么？",
+  "options": [
+   "First Race",
+   "Formula One",
+   "Fast 1",
+   "Future Race"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "F1全称Formula One（一级方程式），是国际汽联（FIA）主办的最高级别单座赛车锦标赛。",
+  "tags": [
+   "赛车",
+   "F1"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0023",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "洋务运动的代表口号是？",
+  "options": [
+   "师夷长技以自强",
+   "中学为体西学为用",
+   "驱除鞑虏恢复中华",
+   "外争主权内除国贼"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "洋务运动的核心指导思想是\"中学为体，西学为用\"，即以中国传统的政教制度为本，学习西方的科学技术。",
+  "tags": [
+   "洋务运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0024",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"九一八事变\"发生在哪一年？",
+  "options": [
+   "1928年",
+   "1931年",
+   "1935年",
+   "1937年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1931年9月18日日本关东军炸毁南满铁路并嫁祸中国军队，以此为借口侵占中国东北，开始了局部抗战。",
+  "tags": [
+   "九一八",
+   "抗日战争"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0025",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "我国《刑法》规定，已满多少周岁的人犯罪应当负刑事责任？",
+  "options": [
+   "12周岁",
+   "14周岁",
+   "16周岁",
+   "18周岁"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《刑法》第17条规定，已满16周岁的人犯罪应当负刑事责任；已满14周岁不满16周岁的人犯特定严重罪行也应负责。",
+  "tags": [
+   "刑法",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0026",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "以下哪种维生素能促进人体对钙的吸收？",
+  "options": [
+   "维生素A",
+   "维生素B",
+   "维生素C",
+   "维生素D"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "维生素D能促进肠道对钙和磷的吸收，缺乏维生素D会导致佝偻病和骨软化症。",
+  "tags": [
+   "维生素",
+   "营养"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0027",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "足球比赛中，守门员可以用手接本方球员的回传球。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "根据足球规则，守门员不能用手接本方球员故意用脚踢的回传球，否则将被判间接任意球。",
+  "tags": [
+   "足球",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0028",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "莫扎特创作了《命运交响曲》。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《命运交响曲》是贝多芬的作品（第五交响曲），莫扎特的代表作包括《费加罗的婚礼》《魔笛》等。",
+  "tags": [
+   "古典音乐",
+   "贝多芬"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0029",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "判断：电影《阿凡达》中潘多拉星球的纳美人身高约3米、皮肤蓝色。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "纳美人身高约3米，蓝皮肤、大眼睛，辫子可与灵魂树连接从而与自然沟通。",
+  "tags": [
+   "电影",
+   "卡梅隆"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0030",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "\"印象派\"得名于莫奈的画作《日出·印象》。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1874年莫奈的《日出·印象》展出后被评论家嘲讽为\"印象派\"，该名称遂成为这一流派的正式名称。",
+  "tags": [
+   "印象派",
+   "莫奈"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0031",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "马拉松全程的距离是42.195公里。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马拉松全程标准距离为42.195公里（26英里385码），源自古希腊马拉松战役传信兵的故事。",
+  "tags": [
+   "马拉松",
+   "田径"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0032",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "吉卜力工作室的创始人是宫崎骏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "吉卜力工作室由宫崎骏、高畑勋和德间书店于1985年共同创立，不能说仅由宫崎骏一人创立。",
+  "tags": [
+   "动画",
+   "吉卜力"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0033",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "南京大屠杀发生在1937年12月。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1937年12月13日日军攻陷南京后进行了长达六周的大屠杀，超过30万中国平民和战俘遇难。",
+  "tags": [
+   "南京大屠杀",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0034",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "《辛丑条约》签订于1901年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1901年（农历辛丑年）八国联军侵华后清政府与11国签订《辛丑条约》，赔款4.5亿两白银。",
+  "tags": [
+   "辛丑条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0035",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "长征途中遵义会议确立了毛泽东在党和红军中的领导地位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1935年1月遵义会议批判了博古、李德的军事错误，增选毛泽东为政治局常委，事实上确立了毛泽东的领导地位。",
+  "tags": [
+   "遵义会议",
+   "长征"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0036",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "醉酒驾驶机动车构成犯罪的，将依法追究刑事责任。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《刑法》第133条之一规定，醉酒驾驶机动车构成危险驾驶罪，处拘役并处罚金。",
+  "tags": [
+   "醉驾",
+   "刑法"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0037",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "消费者在网购时享有\"七天无理由退货\"的权利。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《消费者权益保护法》第25条规定，网购等远程购物方式消费者有权自收到商品之日起七日内无理由退货。",
+  "tags": [
+   "消费者权益",
+   "网购"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0038",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "海姆立克急救法主要用于救治气道异物梗阻。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "海姆立克急救法通过腹部冲击使膈肌上抬排出气道异物，是救治气道异物梗阻（噎食）的有效方法。",
+  "tags": [
+   "急救",
+   "海姆立克"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0039",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "食品保质期和保存期是同一个概念。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "保质期指在规定条件下保持品质的期限，保存期指在规定条件下可食用的最终期限，两者含义不同。",
+  "tags": [
+   "食品安全",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_silver_0040",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "运动前应当进行充分的热身活动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "运动前热身可以提高肌肉温度和弹性、增加关节活动范围，有效预防运动损伤。",
+  "tags": [
+   "运动健康",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0001",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "奥运会马拉松项目的标准距离是多少？",
+  "options": [
+   "40公里",
+   "41.195公里",
+   "42.195公里",
+   "43.195公里"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "马拉松全程标准距离为42.195公里，1908年伦敦奥运会后正式确立此距离。",
+  "tags": [
+   "马拉松",
+   "奥运"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0002",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界杯足球赛中，获得冠军次数最多的国家是？",
+  "options": [
+   "阿根廷",
+   "德国",
+   "意大利",
+   "巴西"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "巴西国家男子足球队共获得5次世界杯冠军（1958、1962、1970、1994、2002），是夺冠次数最多的国家。",
+  "tags": [
+   "世界杯",
+   "足球"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0003",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"交响乐之父\"是指哪位作曲家？",
+  "options": [
+   "巴赫",
+   "海顿",
+   "莫扎特",
+   "贝多芬"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "约瑟夫·海顿创作了104部交响曲，确立了古典交响曲的四乐章结构，被誉为\"交响乐之父\"。",
+  "tags": [
+   "古典音乐",
+   "海顿"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0004",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《思想者》雕塑的作者是？",
+  "options": [
+   "米开朗基罗",
+   "罗丹",
+   "贝尼尼",
+   "多纳泰罗"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《思想者》是法国雕塑家奥古斯特·罗丹的代表作，最初是《地狱之门》的一部分，后独立成为青铜雕塑。",
+  "tags": [
+   "雕塑",
+   "罗丹"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0005",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "电影《霸王别姬》获得的是哪个国际电影节的最高奖项？",
+  "options": [
+   "威尼斯金狮奖",
+   "戛纳金棕榈奖",
+   "柏林金熊奖",
+   "奥斯卡最佳影片"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《霸王别姬》（1993）由陈凯歌执导，获得第46届戛纳电影节金棕榈奖，是华语电影的最高荣誉之一。",
+  "tags": [
+   "电影",
+   "戛纳"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0006",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "周杰伦的歌曲《双截棍》《青花瓷》分别收录于哪些专辑？",
+  "options": [
+   "《范特西》《依然范特西》",
+   "《八度空间》《十一月的萧邦》",
+   "《叶惠美》《我很忙》",
+   "《范特西》《我很忙》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《双截棍》收录于2001年《范特西》，《青花瓷》收录于2007年《我很忙》（中国风代表作）。",
+  "tags": [
+   "音乐",
+   "周杰伦"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0007",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "乒乓球比赛中\"大满贯\"指的是获得哪三大赛事的冠军？",
+  "options": [
+   "奥运会、亚运会、全运会",
+   "奥运会、世锦赛、世界杯",
+   "世锦赛、世界杯、亚运会",
+   "奥运会、亚锦赛、全运会"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "乒乓球大满贯指获得奥运会、世界锦标赛和世界杯三大赛事的单打冠军，如邓亚萍、马龙等。",
+  "tags": [
+   "乒乓球",
+   "大满贯"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0008",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪部电影不是张艺谋导演的？",
+  "options": [
+   "《红高粱》",
+   "《活着》",
+   "《英雄》",
+   "《让子弹飞》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《让子弹飞》的导演是姜文，《红高粱》《活着》《英雄》均为张艺谋执导。",
+  "tags": [
+   "电影",
+   "张艺谋"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0009",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国国歌《义勇军进行曲》的作曲者是？",
+  "options": [
+   "冼星海",
+   "聂耳",
+   "光未然",
+   "贺绿汀"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《义勇军进行曲》由田汉作词、聂耳作曲，创作于1935年，1949年被定为中华人民共和国国歌。",
+  "tags": [
+   "国歌",
+   "聂耳"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0010",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪个角色不属于漫威电影宇宙中的超级英雄？",
+  "options": [
+   "钢铁侠",
+   "蜘蛛侠",
+   "超人",
+   "美国队长"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "超人是DC漫画的角色，而非漫威的角色。钢铁侠、蜘蛛侠、美国队长均为漫威旗下超级英雄。",
+  "tags": [
+   "漫威",
+   "超级英雄"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0011",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "NBA中\"飞人\"是哪位球星的绰号？",
+  "options": [
+   "科比·布莱恩特",
+   "迈克尔·乔丹",
+   "勒布朗·詹姆斯",
+   "沙奎尔·奥尼尔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "迈克尔·乔丹因其惊人的弹跳和滞空能力被称为\"飞人\"（Air Jordan），他带领公牛队六夺NBA总冠军。",
+  "tags": [
+   "NBA",
+   "乔丹"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0012",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"乐圣\"是对哪位音乐家的尊称？",
+  "options": [
+   "莫扎特",
+   "巴赫",
+   "贝多芬",
+   "舒伯特"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "贝多芬因其伟大的音乐成就和不屈的精神被誉为\"乐圣\"，他在失聪后仍创作了《第九交响曲》等杰作。",
+  "tags": [
+   "古典音乐",
+   "贝多芬"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0013",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "太平天国运动的领袖是？",
+  "options": [
+   "孙中山",
+   "洪秀全",
+   "康有为",
+   "袁世凯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "洪秀全于1851年在广西金田村发动起义，建立太平天国，定都天京（南京），1864年失败。",
+  "tags": [
+   "太平天国",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0014",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"戊戌六君子\"中不包括以下哪位？",
+  "options": [
+   "谭嗣同",
+   "康有为",
+   "林旭",
+   "杨深秀"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "戊戌六君子为谭嗣同、林旭、杨锐、刘光第、杨深秀、康广仁。康有为在政变前逃离北京，未被杀害。",
+  "tags": [
+   "戊戌变法",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0015",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"西安事变\"的发动者是？",
+  "options": [
+   "蒋介石",
+   "张学良和杨虎城",
+   "毛泽东",
+   "汪精卫"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1936年12月12日，张学良、杨虎城在西安扣留蒋介石，逼其联共抗日，史称\"西安事变\"。",
+  "tags": [
+   "西安事变",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0016",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国共产党第一次全国代表大会召开于哪一年？",
+  "options": [
+   "1919年",
+   "1920年",
+   "1921年",
+   "1922年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1921年7月中共一大在上海（后转移至嘉兴南湖）召开，标志着中国共产党的正式成立。",
+  "tags": [
+   "中共一大",
+   "党史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0017",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "《辛丑条约》规定清政府赔款多少两白银？",
+  "options": [
+   "2亿两",
+   "3亿两",
+   "4.5亿两",
+   "5亿两"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《辛丑条约》（1901）规定清政府向各国赔款白银4.5亿两，分39年还清，本息合计约9.8亿两。",
+  "tags": [
+   "辛丑条约",
+   "赔款"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0018",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"中体西用\"是哪个运动的指导思想？",
+  "options": [
+   "戊戌变法",
+   "洋务运动",
+   "辛亥革命",
+   "新文化运动"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"中学为体，西学为用\"是洋务运动的指导思想，主张在维护封建制度的前提下学习西方的科学技术。",
+  "tags": [
+   "洋务运动",
+   "思想"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0019",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "抗日战争中平型关大捷的指挥者是？",
+  "options": [
+   "彭德怀",
+   "林彪",
+   "朱德",
+   "刘伯承"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1937年9月林彪率领八路军115师在山西平型关伏击日军，取得抗战以来中国军队的第一个大胜仗。",
+  "tags": [
+   "平型关",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0020",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "改革开放后设立的第一个经济特区是？",
+  "options": [
+   "珠海",
+   "汕头",
+   "深圳",
+   "厦门"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1980年深圳成为中国第一个经济特区，从一个渔村发展成为国际化大都市，被称为\"深圳速度\"。",
+  "tags": [
+   "经济特区",
+   "改革开放"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0021",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "根据我国《民法典》，向人民法院请求保护民事权利的普通诉讼时效期间为几年？",
+  "options": [
+   "1年",
+   "2年",
+   "3年",
+   "5年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《民法典》第188条规定，普通诉讼时效期间为3年，自权利人知道或应当知道权利受到损害之日起计算。",
+  "tags": [
+   "民法典",
+   "诉讼时效"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0022",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "根据《道路交通安全法》，醉酒驾驶机动车的，除追究刑事责任外还会？",
+  "options": [
+   "吊销驾照且5年内不得重考",
+   "仅罚款",
+   "拘留15天了事",
+   "扣12分即可"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "醉驾构成危险驾驶罪：吊销驾照、5年内不得重考，还要承担刑事责任。",
+  "tags": [
+   "驾驶证",
+   "交通法规"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0023",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "成人单人心肺复苏时，胸外按压与人工呼吸的比例是？",
+  "options": [
+   "15:2",
+   "30:2",
+   "30:1",
+   "15:1"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2020年AHA指南建议成人CPR按压通气比为30:2，即30次按压后进行2次人工呼吸。",
+  "tags": [
+   "急救",
+   "心肺复苏"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0024",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "根据《道路交通安全法》，机动车在高速公路上行驶最低车速不得低于每小时多少公里？",
+  "options": [
+   "40公里",
+   "60公里",
+   "80公里",
+   "100公里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "高速公路最低车速不得低于每小时60公里，最高车速不得超过每小时120公里。",
+  "tags": [
+   "交通法规",
+   "高速公路"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0025",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种烹饪方式温度最低、最不易产生有害物质？",
+  "options": [
+   "煎炸",
+   "炭烤",
+   "蒸",
+   "爆炒"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "蒸的加热温度约100℃，远低于煎炸烤炒，几乎不产生苯并芘、杂环胺等有害物。",
+  "tags": [
+   "烹饪",
+   "健康"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0026",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "我国《刑法》规定的主刑不包括以下哪项？",
+  "options": [
+   "管制",
+   "拘役",
+   "罚金",
+   "有期徒刑"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《刑法》第33条规定主刑为管制、拘役、有期徒刑、无期徒刑、死刑；罚金属于附加刑。",
+  "tags": [
+   "刑法",
+   "刑罚"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0027",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪种食物不含胆固醇？",
+  "options": [
+   "鸡蛋",
+   "猪肝",
+   "豆腐",
+   "虾"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "胆固醇只存在于动物性食物中，豆腐是植物性食品（大豆制品），不含胆固醇。",
+  "tags": [
+   "营养",
+   "胆固醇"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0028",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "根据《民法典》，下列哪项不属于夫妻共同财产？",
+  "options": [
+   "婚后工资",
+   "婚后奖金",
+   "婚前个人存款",
+   "婚后经营收益"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《民法典》第1063条规定，婚前个人财产属于个人财产，不因婚姻关系的延续而转化为夫妻共同财产。",
+  "tags": [
+   "民法典",
+   "财产"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0029",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "电影《肖申克的救赎》改编自哪位作家的小说？",
+  "options": [
+   "约翰·格里森姆",
+   "斯蒂芬·金",
+   "汤姆·克兰西",
+   "迈克尔·克莱顿"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《肖申克的救赎》改编自斯蒂芬·金的中篇小说《丽塔·海华丝与肖申克的救赎》，收录于《四季奇谭》。",
+  "tags": [
+   "电影",
+   "文学改编"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0030",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国第一个获得奥运会金牌的运动员是？",
+  "options": [
+   "李宁",
+   "许海峰",
+   "刘翔",
+   "邓亚萍"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1984年洛杉矶奥运会上，许海峰在男子手枪慢射项目中夺冠，成为中国奥运史上首位金牌获得者。",
+  "tags": [
+   "奥运",
+   "许海峰"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0031",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪个不是交响乐团的标准声部？",
+  "options": [
+   "弦乐声部",
+   "木管声部",
+   "铜管声部",
+   "电子声部"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "交响乐团的标准四大声部为弦乐、木管、铜管和打击乐声部，电子声部不属于标准配置。",
+  "tags": [
+   "交响乐",
+   "乐器"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0032",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪部动漫不是日本作品？",
+  "options": [
+   "《火影忍者》",
+   "《海贼王》",
+   "《喜羊羊与灰太狼》",
+   "《名侦探柯南》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《喜羊羊与灰太狼》是中国广东原创动力制作的动画，其余三部均为日本动漫。",
+  "tags": [
+   "动漫",
+   "中国动画"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0033",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"百 日维新\"中共推行了多少天？",
+  "options": [
+   "33天",
+   "73天",
+   "103天",
+   "153天"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "戊戌变法从1898年6月11日光绪帝颁布\"明定国是诏\"开始，到9月21日慈禧政变终止，历时103天。",
+  "tags": [
+   "戊戌变法",
+   "百日维新"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0034",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"九一八事变\"后日本在中国东北建立的傀儡政权是？",
+  "options": [
+   "汪伪政权",
+   "伪满洲国",
+   "华北自治政府",
+   "蒙疆联合自治政府"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1932年日本扶植溥仪在长春建立伪满洲国，作为中国东北的傀儡政权，至1945年日本投降后覆灭。",
+  "tags": [
+   "九一八",
+   "伪满洲国"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0035",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"一二·九运动\"发生在哪一年？",
+  "options": [
+   "1931年",
+   "1933年",
+   "1935年",
+   "1937年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1935年12月9日北平学生发起抗日救国示威游行，反对华北自治，推动了抗日民族统一战线的形成。",
+  "tags": [
+   "一二九运动",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0036",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "抗战胜利后国共谈判的\"重庆谈判\"中双方签署的文件是？",
+  "options": [
+   "《双十协定》",
+   "《停战协定》",
+   "《政协决议》",
+   "《和平建国纲领》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1945年重庆谈判中，国共双方于10月10日签署《双十协定》（即《政府与中共代表会谈纪要》）。",
+  "tags": [
+   "重庆谈判",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0037",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "根据《消费者权益保护法》，经营者提供商品有欺诈行为的应增加赔偿金额为消费者购买商品价款的多少倍？",
+  "options": [
+   "1倍",
+   "2倍",
+   "3倍",
+   "5倍"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《消费者权益保护法》第55条规定，经营者有欺诈行为的应增加赔偿商品价款3倍的金额（即\"退一赔三\"）。",
+  "tags": [
+   "消费者权益",
+   "赔偿"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0038",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪种做法在发生地震时是正确的？",
+  "options": [
+   "立即乘坐电梯下楼",
+   "躲在窗户旁边",
+   "躲在坚固家具下方或承重墙角落",
+   "跳楼逃生"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "地震时应迅速躲在坚固家具下方或承重墙角落保护头部，切勿乘坐电梯或跳楼逃生。",
+  "tags": [
+   "地震",
+   "安全"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0039",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "我国规定小型载客汽车在高速公路上行驶最高车速不得超过每小时多少公里？",
+  "options": [
+   "100公里",
+   "110公里",
+   "120公里",
+   "140公里"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《道路交通安全法》规定，高速公路小型载客汽车最高车速不得超过每小时120公里。",
+  "tags": [
+   "交通法规",
+   "限速"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0040",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "根据《劳动法》，法定节假日安排劳动者工作的，加班工资不低于工资的多少？",
+  "options": [
+   "150%",
+   "200%",
+   "300%",
+   "100%"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "工作日加班150%、休息日200%、法定节假日300%，且节假日加班不能以调休代替加班费。",
+  "tags": [
+   "劳动法",
+   "加班"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0041",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是夏季奥运会的比赛项目？",
+  "options": [
+   "游泳",
+   "花样滑冰",
+   "田径",
+   "滑雪"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explanation": "游泳和田径是夏季奥运会项目；花样滑冰和滑雪是冬季奥运会项目。",
+  "tags": [
+   "奥运",
+   "体育项目"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0042",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些动画电影是新海诚执导的？",
+  "options": [
+   "《你的名字。》",
+   "《天气之子》",
+   "《千与千寻》",
+   "《铃芽之旅》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《你的名字。》《天气之子》《铃芽之旅》是新海诚“灾难三部曲”；《千与千寻》是宫崎骏执导。",
+  "tags": [
+   "宫崎骏",
+   "动画"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0043",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于交响乐团的弦乐器？",
+  "options": [
+   "小提琴",
+   "大提琴",
+   "长笛",
+   "双簧管"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "小提琴和大提琴属于弦乐器；长笛和双簧管属于木管乐器。",
+  "tags": [
+   "交响乐",
+   "乐器"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0044",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是中国近代史上的不平等条约？",
+  "options": [
+   "《南京条约》",
+   "《马关条约》",
+   "《尼布楚条约》",
+   "《辛丑条约》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《南京条约》《马关条约》《辛丑条约》均为不平等条约；《尼布楚条约》（1689）是清与俄国签订的平等条约。",
+  "tags": [
+   "不平等条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0045",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于\"洋务运动\"，下列说法正确的有？",
+  "options": [
+   "代表人物有李鸿章、张之洞",
+   "口号是\"师夷长技以自强\"",
+   "创办了江南制造总局",
+   "最终使中国实现了近代化"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "洋务运动由李鸿章、张之洞等人推动，创办江南制造总局等企业，但甲午战败标志运动破产，未能实现近代化。",
+  "tags": [
+   "洋务运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0046",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些事件发生在抗日战争期间？",
+  "options": [
+   "平型关大捷",
+   "百团大战",
+   "台儿庄战役",
+   "渡江战役"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "平型关大捷（1937）、百团大战（1940）、台儿庄战役（1938）均发生在抗战期间；渡江战役（1949）发生在解放战争时期。",
+  "tags": [
+   "抗日战争",
+   "战役"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0047",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "根据《消费者权益保护法》，下列哪些是消费者的权利？",
+  "options": [
+   "知情权",
+   "自主选择权",
+   "公平交易权",
+   "无偿退换所有商品权"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "消费者享有知情、选择、公平交易、安全、求偿等权利；7天无理由退货仅限网购等特定场景，不是所有商品。",
+  "tags": [
+   "消费者权益",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0048",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "家庭安全用电，下列哪些做法正确？",
+  "options": [
+   "不超负荷使用插排",
+   "先断电再移动电器",
+   "湿手拔插头也安全",
+   "雷雨天减少用电"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "超负荷插排易起火，移动电器应先断电；湿手操作有触电风险。",
+  "tags": [
+   "用电安全",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0049",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "高层建筑发生火灾时，下列哪些做法正确？",
+  "options": [
+   "用湿毛巾捂口鼻低姿撤离",
+   "走楼梯不乘电梯",
+   "开门前先摸门把手判断温度",
+   "盲目跳楼逃生"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "火灾逃生要点：湿毛巾捂口鼻、低姿沿疏散楼梯撤离、门把手烫说明外面有火不能开门；盲目跳楼极其危险。",
+  "tags": [
+   "消防",
+   "逃生"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0050",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些矿物质属于人体必需的常量元素？",
+  "options": [
+   "钙",
+   "铁",
+   "钾",
+   "镁"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "钙、钾、镁是常量元素（日需>100mg）；铁是微量元素。常量元素共7种：钙磷钾硫钠氯镁。",
+  "tags": [
+   "营养",
+   "微量元素"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0051",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是冬季奥运会项目？",
+  "options": [
+   "高山滑雪",
+   "冰壶",
+   "短道速滑",
+   "冲浪"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "高山滑雪、冰壶、短道速滑均为冬奥会项目；冲浪是夏季运动项目。",
+  "tags": [
+   "冬奥",
+   "体育"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0052",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是贝多芬的作品？",
+  "options": [
+   "《命运交响曲》",
+   "《月光奏鸣曲》",
+   "《欢乐颂》",
+   "《费加罗的婚礼》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《命运交响曲》（第五交响曲）、《月光奏鸣曲》、《欢乐颂》（第九交响曲终乐章）均为贝多芬作品；《费加罗的婚礼》是莫扎特的歌剧。",
+  "tags": [
+   "古典音乐",
+   "贝多芬"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0053",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "关于\"辛亥革命\"，下列说法正确的有？",
+  "options": [
+   "爆发于1911年",
+   "标志性事件是武昌起义",
+   "推翻了清朝统治",
+   "建立了稳固的资产阶级共和国"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1911年武昌起义引发辛亥革命，推翻清朝结束帝制，但革命果实被袁世凯窃取，未建立稳固的共和国。",
+  "tags": [
+   "辛亥革命",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0054",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "电影《寄生虫》获得了奥斯卡最佳影片奖。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "韩国电影《寄生虫》（2019）在第92届奥斯卡上获得最佳影片奖，是非英语电影首次获此殊荣。",
+  "tags": [
+   "电影",
+   "奥斯卡"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0055",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "足球的越位规则只适用于进攻方球员。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "越位规则适用于进攻方球员在对方半场接球时，如果比球和倒数第二名防守球员更靠近球门线则越位。",
+  "tags": [
+   "足球",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0056",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "北洋水师在甲午中日战争中全军覆没。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北洋水师在甲午战争威海卫战役中全军覆没，标志着洋务运动的破产和中国海权的丧失。",
+  "tags": [
+   "甲午战争",
+   "北洋水师"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0057",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "\"新文化运动\"的主要阵地是《新青年》杂志。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1915年陈独秀创办《青年杂志》（后改名《新青年》），新文化运动以该杂志为主要阵地，倡导民主与科学。",
+  "tags": [
+   "新文化运动",
+   "新青年"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0058",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "食品保质期内的食品一定是绝对安全的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "保质期指在规定储存条件下的品质保证期限，如果储存不当即使在保质期内也可能变质。",
+  "tags": [
+   "食品安全",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0059",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "根据我国法律，酒后驾驶机动车和醉酒驾驶机动车的法律后果相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "酒后驾驶（血液酒精含量20-80mg/100ml）属行政违法，暂扣驾照；醉酒驾驶（≥80mg/100ml）构成危险驾驶罪，追究刑事责任。",
+  "tags": [
+   "交通法规",
+   "酒驾"
+  ]
+ },
+ {
+  "id": "q_s5_gold_0060",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "使用AED（自动体外除颤器）时，应先确保患者胸部干燥。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "使用AED前应擦干患者胸部水分，确保电极片贴合良好，避免电流通过水层影响除颤效果。",
+  "tags": [
+   "急救",
+   "AED"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0001",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "奥运五环从左到右的颜色顺序是？",
+  "options": [
+   "蓝黄黑绿红",
+   "蓝黑红黄绿",
+   "黄蓝绿黑红",
+   "红绿黑黄蓝"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "奥运五环从左至右依次为蓝、黄、黑、绿、红五色，代表五大洲的团结。",
+  "tags": [
+   "奥运",
+   "五环"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0002",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "2022年卡塔尔世界杯足球赛的冠军是？",
+  "options": [
+   "法国",
+   "阿根廷",
+   "巴西",
+   "克罗地亚"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "阿根廷在2022年卡塔尔世界杯决赛中通过点球大战击败法国，时隔36年再次夺冠，梅西首次捧起大力神杯。",
+  "tags": [
+   "世界杯",
+   "足球"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0003",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "NBA历史上单场得分纪录是多少分？",
+  "options": [
+   "81分",
+   "100分",
+   "73分",
+   "78分"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1962年3月2日威尔特·张伯伦在费城勇士队对阵尼克斯的比赛中独得100分，至今无人打破。",
+  "tags": [
+   "NBA",
+   "纪录"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0004",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "巴赫的《十二平均律钢琴曲集》被誉为钢琴音乐中的什么地位？",
+  "options": [
+   "钢琴圣经",
+   "钢琴百科",
+   "钢琴字典",
+   "钢琴指南"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巴赫的《十二平均律钢琴曲集》包含24首前奏曲与赋格，覆盖所有大小调，被誉 为\"钢琴音乐的旧约圣经\"。",
+  "tags": [
+   "古典音乐",
+   "巴赫"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0005",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"后印象派\"三位代表画家是塞尚、高更和？",
+  "options": [
+   "莫奈",
+   "雷诺阿",
+   "梵高",
+   "德加"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "后印象派三大代表画家为塞尚（现代艺术之父）、高更和梵高，他们影响了20世纪现代艺术的发展。",
+  "tags": [
+   "绘画",
+   "后印象派"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0006",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电影《教父》中，迈克尔·柯里昂的扮演者是？",
+  "options": [
+   "阿尔·帕西诺",
+   "马龙·白兰度",
+   "罗伯特·德尼罗",
+   "詹姆斯·凯恩"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "阿尔·帕西诺饰演小儿子迈克尔，从战争英雄一步步成为新一代教父；白兰度演的是老教父维托。",
+  "tags": [
+   "电影",
+   "教父"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0007",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国男子足球队历史上唯一一次打入世界杯决赛圈是在哪一年？",
+  "options": [
+   "1998年",
+   "2002年",
+   "2006年",
+   "2010年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2002年韩日世界杯是中国男子足球队历史上唯一一次打入世界杯决赛圈，小组赛三战皆负未进一球。",
+  "tags": [
+   "足球",
+   "世界杯"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0008",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"百老汇\"音乐剧的代表作品不包括以下哪部？",
+  "options": [
+   "《猫》",
+   "《歌剧魅影》",
+   "《悲惨世界》",
+   "《千与千寻》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《猫》《歌剧魅影》《悲惨世界》均为经典百老汇音乐剧；《千与千寻》是宫崎骏的动画电影。",
+  "tags": [
+   "音乐剧",
+   "百老汇"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0009",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "网球\"四大满贯\"赛事中历史最悠久的是？",
+  "options": [
+   "澳网",
+   "法网",
+   "温网",
+   "美网"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "温布尔登网球锦标赛始于1877年，是四大满贯中历史最悠久的赛事，也是唯一在草地球场举行的大满贯。",
+  "tags": [
+   "网球",
+   "大满贯"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0010",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪位是\"印象派\"的代表画家？",
+  "options": [
+   "毕加索",
+   "莫奈",
+   "达利",
+   "安格尔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "克劳德·莫奈是印象派的创始人和代表人物，代表作《日出·印象》为印象派命名来源。毕加索属立体派，达利属超现实主义。",
+  "tags": [
+   "印象派",
+   "莫奈"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0011",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "刘翔在2004年雅典奥运会上获得金牌的项目是？",
+  "options": [
+   "100米短跑",
+   "110米栏",
+   "200米短跑",
+   "400米栏"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2004年雅典奥运会刘翔以12.91秒的成绩获得男子110米栏金牌，平了当时的世界纪录。",
+  "tags": [
+   "刘翔",
+   "田径"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0012",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"第六代导演\"的代表人物不包括以下哪位？",
+  "options": [
+   "贾樟柯",
+   "王小帅",
+   "张艺谋",
+   "娄烨"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "张艺谋属于\"第五代导演\"，贾樟柯、王小帅、娄烨为第六代导演代表人物。",
+  "tags": [
+   "电影",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0013",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪部动漫作品的作者是尾田荣一郎？",
+  "options": [
+   "《火影忍者》",
+   "《海贼王》",
+   "《进击的巨人》",
+   "《龙珠》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《海贼王》（ONE PIECE）由尾田荣一郎创作，1997年开始连载，是日本漫画史上销量最高的作品。",
+  "tags": [
+   "动漫",
+   "海贼王"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0014",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "2016年里约奥运会中国女排的主教练是？",
+  "options": [
+   "陈忠和",
+   "郎平",
+   "蔡斌",
+   "俞觉敏"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "郎平率领中国女排在2016年里约奥运会上夺得金牌，这是中国女排时隔12年再获奥运冠军。",
+  "tags": [
+   "排球",
+   "女排"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0015",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"中法战争\"的结果是清政府与法国签订了什么条约？",
+  "options": [
+   "《南京条约》",
+   "《天津条约》",
+   "《中法新约》",
+   "《马关条约》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1885年中法战争后双方签订《中法新约》，清政府承认法国对越南的保护权，开放中越边境通商。",
+  "tags": [
+   "中法战争",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0016",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"甲午中日战争\"中北洋水师覆灭的战役是？",
+  "options": [
+   "黄海海战",
+   "丰岛海战",
+   "威海卫战役",
+   "平壤战役"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1895年威海卫战役中日军围攻威海卫，北洋水师提督丁汝昌自杀，剩余舰船被俘或沉没，北洋水师全军覆没。",
+  "tags": [
+   "甲午战争",
+   "北洋水师"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0017",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"戊戌变法\"的直接推动者（帝党核心）是？",
+  "options": [
+   "康有为、梁启超",
+   "李鸿章、张之洞",
+   "孙中山、黄兴",
+   "袁世凯、段祺瑞"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "康有为、梁启超是戊戌变法的核心推动者，通过公车上书等方式推动光绪皇帝实行变法。",
+  "tags": [
+   "戊戌变法",
+   "康梁"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0018",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "1924年国共第一次合作的政治基础是？",
+  "options": [
+   "三民主义",
+   "新三民主义",
+   "共产主义",
+   "新民主主义"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "孙中山在国民党一大上重新解释了三民主义（联俄、联共、扶助农工），即新三民主义，成为国共合作的政治基础。",
+  "tags": [
+   "国共合作",
+   "三民主义"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0019",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "红军长征出发的起点是？",
+  "options": [
+   "井冈山",
+   "瑞金",
+   "延安",
+   "遵义"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1934年10月中央红军从江西瑞金出发开始长征，历经约25000里，于1935年10月到达陕北吴起镇。",
+  "tags": [
+   "长征",
+   "瑞金"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0020",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"七君子事件\"中被捕的\"七君子\"不包括以下哪位？",
+  "options": [
+   "沈钧儒",
+   "邹韬奋",
+   "章太炎",
+   "史良"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1936年\"七君子\"为沈钧儒、邹韬奋、李公朴、沙千里、史良、王造时、章乃器；章太炎已于1936年6月病逝，不在其中。",
+  "tags": [
+   "七君子",
+   "抗日"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0021",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "抗战时期国民政府的战时首都是？",
+  "options": [
+   "北京",
+   "南京",
+   "重庆",
+   "武汉"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1937年11月国民政府迁都重庆，重庆成为抗战时期的陪都，直至1946年还都南京。",
+  "tags": [
+   "抗战",
+   "重庆"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0022",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "新中国恢复在联合国合法席位是在哪一年？",
+  "options": [
+   "1949年",
+   "1971年",
+   "1972年",
+   "1979年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1971年10月25日第26届联大通过2758号决议，恢复中华人民共和国在联合国的一切合法权利。",
+  "tags": [
+   "联合国",
+   "外交"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0023",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"中美建交\"正式实现于哪一年？",
+  "options": [
+   "1972年",
+   "1978年",
+   "1979年",
+   "1982年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1979年1月1日中美正式建立外交关系，美国承认中华人民共和国政府是中国唯一合法政府。",
+  "tags": [
+   "中美关系",
+   "外交"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0024",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"一·二八事变\"中抗击日军的中国军队是？",
+  "options": [
+   "第十九路军",
+   "第二十九军",
+   "第八路军",
+   "第五军"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1932年1月28日日军进攻上海，蔡廷锴、蒋光鼐率领第十九路军奋起抵抗，给予日军沉重打击。",
+  "tags": [
+   "一二八事变",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0025",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "根据《民法典》，下列哪种合同条款有效？",
+  "options": [
+   "造成对方人身损害的免责条款",
+   "因故意造成对方财产损失的免责条款",
+   "格式条款排除对方主要权利",
+   "依法约定的违约金条款"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《民法典》第506条：造成对方人身损害、因故意或重大过失造成财产损失的免责条款无效；格式条款不合理免除己方责任也无效。",
+  "tags": [
+   "民法典",
+   "合同"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0026",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "根据《道路交通安全法》，下列哪种违法行为一次记12分？",
+  "options": [
+   "超速20%",
+   "闯红灯",
+   "饮酒后驾驶机动车",
+   "违法停车"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "饮酒后驾驶机动车一次记12分，是交通违法中最严重的记分处罚之一。",
+  "tags": [
+   "交通法规",
+   "记分"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0027",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪种急救方法适用于气道异物梗阻？",
+  "options": [
+   "心肺复苏",
+   "海姆立克急救法",
+   "人工呼吸",
+   "胸外按压"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "海姆立克急救法通过腹部冲击产生气流冲出气道异物，是救治气道异物梗阻（噎食）的首选方法。",
+  "tags": [
+   "急救",
+   "海姆立克"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0028",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "根据我国《刑法》，已满14周岁不满16周岁的人犯下列哪类罪应当负刑事责任？",
+  "options": [
+   "盗窃",
+   "故意杀人",
+   "诈骗",
+   "交通肇事"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《刑法》第17条规定，已满14不满16周岁的人只对故意杀人等8种严重犯罪（故意杀人、强奸、抢劫等）负刑事责任。",
+  "tags": [
+   "刑法",
+   "刑事责任"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0029",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "根据《道路交通安全法》，驾驶机动车时使用手机将面临什么处罚？",
+  "options": [
+   "记2分并罚款",
+   "仅口头警告",
+   "记3分并罚款",
+   "吊销驾驶证"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "驾驶时拨打接听手持电话等妨碍安全驾驶的行为，记3分并处20-200元罚款；现行记分规则为记3分。",
+  "tags": [
+   "交通法规",
+   "处罚"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0030",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪种食品添加剂的主要作用是防腐？",
+  "options": [
+   "胭脂红",
+   "苯甲酸钠",
+   "阿斯巴甜",
+   "卡拉胶"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "苯甲酸钠是常用防腐剂；胭脂红是色素，阿斯巴甜是甜味剂，卡拉胶是增稠剂。",
+  "tags": [
+   "食品添加剂",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0031",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪部电影获得了首届（1929）奥斯卡最佳影片奖？",
+  "options": [
+   "《翼》",
+   "《日出》",
+   "《爵士歌手》",
+   "《铁翼雄风》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1927年默片《翼》（Wings）获得首届奥斯卡最佳影片奖，也是唯一一部默片最佳影片（直到2012年《艺术家》）。",
+  "tags": [
+   "奥斯卡",
+   "电影史"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0032",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国第一枚冬奥会金牌的获得者是？",
+  "options": [
+   "武大靖",
+   "杨扬",
+   "王濛",
+   "周洋"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "2002年盐湖城冬奥会上杨扬获得短道速滑女子500米金牌，实现了中国冬奥金牌零的突破。",
+  "tags": [
+   "冬奥",
+   "杨扬"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0033",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"立体主义\"的代表画家是？",
+  "options": [
+   "马蒂斯",
+   "毕加索",
+   "蒙克",
+   "康定斯基"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴勃罗·毕加索与乔治·布拉克共同创立了立体主义，代表作有《亚维农的少女》《格尔尼卡》等。",
+  "tags": [
+   "立体主义",
+   "毕加索"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0034",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"摇滚乐之王\"是指？",
+  "options": [
+   "猫王埃尔维斯·普雷斯利",
+   "迈克尔·杰克逊",
+   "鲍勃·迪伦",
+   "披头士"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "埃尔维斯·普雷斯利（Elvis Presley）因其对摇滚乐的巨大贡献被称为\"摇滚乐之王\"（The King of Rock and Roll）。",
+  "tags": [
+   "摇滚乐",
+   "猫王"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0035",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪部电影改编自J.R.R.托尔金的小说？",
+  "options": [
+   "《哈利·波特》",
+   "《指环王》",
+   "《纳尼亚传奇》",
+   "《冰与火之歌》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《指环王》（The Lord of the Rings）改编自托尔金的同名奇幻小说，由彼得·杰克逊执导的三部曲于2001-2003年上映。",
+  "tags": [
+   "电影",
+   "奇幻"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0036",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国第一个获得网球大满贯单打冠军的球员是？",
+  "options": [
+   "李娜",
+   "郑洁",
+   "彭帅",
+   "晏紫"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2011年李娜获得法网女单冠军，成为亚洲首位大满贯单打冠军；2014年再获澳网冠军。",
+  "tags": [
+   "网球",
+   "李娜"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0037",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"音乐之父\"巴赫是哪国人？",
+  "options": [
+   "奥地利",
+   "德国",
+   "意大利",
+   "法国"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "约翰·塞巴斯蒂安·巴赫（1685-1750）出生于德国艾森纳赫，是巴洛克音乐时期最伟大的作曲家。",
+  "tags": [
+   "古典音乐",
+   "巴赫"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0038",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪部作品是柴可夫斯基创作的？",
+  "options": [
+   "《图画展览会》",
+   "《天鹅湖》",
+   "《舍赫拉查达》",
+   "《火鸟》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《天鹅湖》是柴可夫斯基创作的三大芭蕾舞剧之一（另两部为《胡桃夹子》和《睡美人》）。",
+  "tags": [
+   "古典音乐",
+   "柴可夫斯基"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0039",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "电视剧《琅琊榜》中，梅长苏的真实身份是？",
+  "options": [
+   "林殊",
+   "萧景琰",
+   "誉王",
+   "蒙挚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "梅长苏即赤焰军少帅林殊，中毒换骨后以江左盟宗主身份重返帝都复仇平反。",
+  "tags": [
+   "电视剧",
+   "人民的名义"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0040",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪个综艺节目的模式是\"音乐竞演\"？",
+  "options": [
+   "《奔跑吧》",
+   "《我是歌手》",
+   "《极限挑战》",
+   "《爸爸去哪儿》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《我是歌手》是湖南卫视推出的音乐竞技类综艺节目，专业歌手进行竞演淘汰。",
+  "tags": [
+   "综艺",
+   "音乐"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0041",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"护国运动\"中反对袁世凯称帝的主要将领是？",
+  "options": [
+   "蔡锷",
+   "段祺瑞",
+   "冯国璋",
+   "张作霖"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1915年蔡锷在云南发动护国战争，反对袁世凯复辟帝制，迫使袁世凯取消帝制。",
+  "tags": [
+   "护国运动",
+   "蔡锷"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0042",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"二次革命\"反对的是谁？",
+  "options": [
+   "袁世凯",
+   "段祺瑞",
+   "张勋",
+   "曹锟"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1913年孙中山发动\"二次革命\"（赣宁之役），武装讨伐袁世凯刺杀宋教仁和违法善后大借款。",
+  "tags": [
+   "二次革命",
+   "袁世凯"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0043",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个条约开放了上海为通商口岸？",
+  "options": [
+   "《南京条约》",
+   "《天津条约》",
+   "《北京条约》",
+   "《马关条约》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1842年《南京条约》开放广州、厦门、福州、宁波、上海五处为通商口岸，上海由此开埠。",
+  "tags": [
+   "南京条约",
+   "通商口岸"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0044",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"百团大战\"的总指挥是？",
+  "options": [
+   "朱德",
+   "彭德怀",
+   "林彪",
+   "刘伯承"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1940年8月至12月彭德怀指挥八路军105个团约40万人在华北发起百团大战，破坏日军交通线。",
+  "tags": [
+   "百团大战",
+   "彭德怀"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0045",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"渡江战役\"中人民解放军占领南京的时间是？",
+  "options": [
+   "1948年11月",
+   "1949年4月",
+   "1949年5月",
+   "1949年10月"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1949年4月23日人民解放军攻占南京，标志着国民党政权在大陆统治的覆灭。",
+  "tags": [
+   "渡江战役",
+   "解放战争"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0046",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "根据《民法典》，下列哪种情形下婚姻有效？",
+  "options": [
+   "未到法定婚龄但双方自愿",
+   "表兄妹隐瞒关系登记结婚",
+   "重婚后与前配偶未离婚",
+   "双方达到法定婚龄且自愿登记"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "婚姻有效需双方达法定婚龄（男22女20）、自愿、无禁婚亲且无重婚；前三项均属无效或可撤销情形。",
+  "tags": [
+   "民法典",
+   "婚姻"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0047",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "我国《劳动法》规定的法定节假日不包括以下哪个？",
+  "options": [
+   "元旦",
+   "国庆节",
+   "重阳节",
+   "中秋节"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "重阳节不是法定节假日（部分省将其定为敬老节但不全国放假），元旦、国庆、中秋均为法定节假日。",
+  "tags": [
+   "劳动法",
+   "假期"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0048",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "成人安静状态下正常血压的范围是（收缩压/舒张压）？",
+  "options": [
+   "90-120/60-80mmHg",
+   "120-140/80-90mmHg",
+   "140-160/90-100mmHg",
+   "160-180/100-110mmHg"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "正常成人安静状态下血压为收缩压90-120mmHg、舒张压60-80mmHg，超过140/90mmHg可诊断为高血压。",
+  "tags": [
+   "健康",
+   "血压"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0049",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪种食物富含膳食纤维？",
+  "options": [
+   "白米饭",
+   "燕麦",
+   "鸡蛋",
+   "牛奶"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "燕麦富含膳食纤维（每100克约含10克），有助于促进肠道蠕动；白米饭、鸡蛋、牛奶膳食纤维含量极低。",
+  "tags": [
+   "营养",
+   "膳食纤维"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0050",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是冬季奥运会特有的比赛项目？",
+  "options": [
+   "花样滑冰",
+   "短道速滑",
+   "跳水",
+   "冰壶"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "花样滑冰、短道速滑、冰壶都是冰上项目；跳水是夏季奥运会项目。",
+  "tags": [
+   "冬奥",
+   "体育"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0051",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些电影由丹尼斯·维伦纽瓦执导？",
+  "options": [
+   "《银翼杀手2049》",
+   "《降临》",
+   "《奥本海默》",
+   "《沙丘》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "维伦纽瓦执导《银翼杀手2049》《降临》《沙丘》等；《奥本海默》是诺兰作品。",
+  "tags": [
+   "电影",
+   "诺兰"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0052",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是文艺复兴时期的艺术家？",
+  "options": [
+   "达·芬奇",
+   "米开朗基罗",
+   "拉斐尔",
+   "毕加索"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "达·芬奇、米开朗基罗、拉斐尔是\"文艺复兴三杰\"；毕加索是20世纪立体主义画家。",
+  "tags": [
+   "文艺复兴",
+   "艺术"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0053",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是中国传统民族乐器？",
+  "options": [
+   "二胡",
+   "古筝",
+   "小提琴",
+   "琵琶"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "二胡、古筝、琵琶是中国传统民族乐器；小提琴是西洋乐器。",
+  "tags": [
+   "乐器",
+   "民乐"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0054",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是周星驰主演或导演的电影？",
+  "options": [
+   "《功夫》",
+   "《大话西游》",
+   "《让子弹飞》",
+   "《少林足球》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "《功夫》《大话西游》《少林足球》由周星驰主演/导演；《让子弹飞》由姜文导演并主演。",
+  "tags": [
+   "电影",
+   "周星驰"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0055",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是迪士尼公主系列的角色？",
+  "options": [
+   "白雪公主",
+   "灰姑娘",
+   "花木兰",
+   "艾尔莎"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "白雪公主、灰姑娘、花木兰、艾尔莎（Elsa）均为迪士尼官方公主系列角色。",
+  "tags": [
+   "迪士尼",
+   "动漫"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0056",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是莫扎特的代表作？",
+  "options": [
+   "《费加罗的婚礼》",
+   "《魔笛》",
+   "《土耳其进行曲》",
+   "《命运交响曲》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《费加罗的婚礼》《魔笛》《土耳其进行曲》均为莫扎特作品；《命运交响曲》是贝多芬的作品。",
+  "tags": [
+   "古典音乐",
+   "莫扎特"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0057",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是奥斯卡最佳影片获奖影片？",
+  "options": [
+   "《寄生虫》",
+   "《泰坦尼克号》",
+   "《指环王：王者归来》",
+   "《流浪地球》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《寄生虫》（2020）、《泰坦尼克号》（1998）、《指环王：王者归来》（2004）均获奥斯卡最佳影片；《流浪地球》未获该奖。",
+  "tags": [
+   "奥斯卡",
+   "电影"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0058",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于足球世界杯的举办国？",
+  "options": [
+   "巴西",
+   "德国",
+   "南非",
+   "印度"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "巴西（2014）、德国（2006）、南非（2010）都举办过世界杯；印度未举办过男足世界杯。",
+  "tags": [
+   "世界杯",
+   "足球"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0059",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是宫崎骏动画电影中的经典角色？",
+  "options": [
+   "龙猫",
+   "千寻",
+   "波妞",
+   "哆啦A梦"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "龙猫（《龙猫》）、千寻（《千与千寻》）、波妞（《悬崖上的金鱼姬》）均为宫崎骏动画角色；哆啦A梦是藤子·F·不二雄的作品。",
+  "tags": [
+   "宫崎骏",
+   "动画"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0060",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于“公车上书”，下列说法正确的有？",
+  "options": [
+   "发生于1895年",
+   "康有为发起",
+   "反对签订《马关条约》",
+   "直接阻止了条约签订"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1895年《马关条约》签订消息传来，康有为联合千余举人上书光绪帝反对签约、要求变法，虽未阻止签约但拉开了维新运动序幕。",
+  "tags": [
+   "戊戌变法",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0061",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国近现代史上的重要条约？",
+  "options": [
+   "《南京条约》",
+   "《马关条约》",
+   "《辛丑条约》",
+   "《尼布楚条约》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《南京条约》（1842）、《马关条约》（1895）、《辛丑条约》（1901）均为近代不平等条约；《尼布楚条约》（1689）是清初中俄平等条约。",
+  "tags": [
+   "条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0062",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"长征\"，下列说法正确的有？",
+  "options": [
+   "始于1934年",
+   "遵义会议确立了毛泽东的领导地位",
+   "红军行程约25000里",
+   "长征结束后建立了延安革命根据地"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "长征始于1934年，行程约25000里，遵义会议确立毛泽东领导地位。长征结束到达陕北吴起镇，后以延安为中心建立根据地，但延安是根据地而非直接到达点。",
+  "tags": [
+   "长征",
+   "党史"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0063",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是抗日战争中的著名战役？",
+  "options": [
+   "平型关大捷",
+   "台儿庄战役",
+   "百团大战",
+   "淮海战役"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "平型关大捷、台儿庄战役、百团大战均为抗战时期战役；淮海战役是解放战争时期（1948）的战役。",
+  "tags": [
+   "抗战",
+   "战役"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0064",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "关于\"辛亥革命\"的意义，下列说法正确的有？",
+  "options": [
+   "推翻了清朝统治",
+   "结束了中国两千多年的封建帝制",
+   "建立了中华民国",
+   "彻底完成了反帝反封建任务"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "辛亥革命推翻清朝、结束帝制、建立民国，但革命果实被窃取，未彻底完成反帝反封建任务。",
+  "tags": [
+   "辛亥革命",
+   "意义"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0065",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "根据《民法典》，下列哪些情形下自然人丧失民事行为能力？",
+  "options": [
+   "被宣告为无民事行为能力人",
+   "被宣告为限制民事行为能力人",
+   "年满60周岁",
+   "未成年人均为无民事行为能力人"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "完全民事行为能力人可被法院宣告为无民事行为能力或限制民事行为能力；不满8周岁为无民事行为能力人，8-18周岁为限制民事行为能力人。年满60周岁不丧失行为能力。",
+  "tags": [
+   "民法典",
+   "民事行为能力"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0066",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于健康饮食的基本原则？",
+  "options": [
+   "食物多样化",
+   "少油少盐",
+   "多吃加工食品",
+   "定时定量"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "食物多样化、少油少盐、定时定量是健康饮食原则；多吃加工食品不健康。",
+  "tags": [
+   "营养",
+   "健康饮食"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0067",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "根据《道路交通安全法》，下列哪些行为属于交通违法行为？",
+  "options": [
+   "闯红灯",
+   "酒驾",
+   "超速行驶",
+   "系安全带"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "闯红灯、酒驾、超速行驶均属交通违法行为；系安全带是合法行为。",
+  "tags": [
+   "交通法规",
+   "违法"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0068",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是心肺复苏的正确步骤？",
+  "options": [
+   "检查意识和呼吸",
+   "拨打急救电话",
+   "胸外按压",
+   "人工呼吸"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "心肺复苏步骤：先检查意识和呼吸→拨打120→胸外按压（30次）→人工呼吸（2次），循环进行。",
+  "tags": [
+   "急救",
+   "心肺复苏"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0069",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "根据《消费者权益保护法》，消费者享有以下哪些权利？",
+  "options": [
+   "安全保障权",
+   "知悉真情权",
+   "自主选择权",
+   "拒绝支付权"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "消费者享有安全保障权、知情权、选择权等；拒绝支付权不是消费者的法定权利。",
+  "tags": [
+   "消费者权益",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s5_platinum_0070",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是糖尿病饮食管理的基本原则？",
+  "options": [
+   "控制总热量",
+   "少食多餐",
+   "多吃精制糖",
+   "选择低GI食物"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "糖尿病患者应控制总热量、少食多餐、选择低GI食物；多吃精制糖会加重病情。",
+  "tags": [
+   "糖尿病",
+   "营养"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0001",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "奥运会历史上因第二次世界大战取消的两届奥运会原定举办年份是？",
+  "options": [
+   "1940年和1944年",
+   "1916年和1940年",
+   "1944年和1948年",
+   "1916年和1944年"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1940年东京（后改赫尔辛基）奥运会和1944年伦敦奥运会因二战取消，是奥运史上仅有的两次取消。",
+  "tags": [
+   "奥运",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0002",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "篮球\"三角进攻\"战术的奠基人是？",
+  "options": [
+   "菲尔·杰克逊",
+   "泰克斯·温特",
+   "帕特·莱利",
+   "格雷格·波波维奇"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "泰克斯·温特设计了三角进攻战术，菲尔·杰克逊在公牛和湖人将其发扬光大，带领球队夺得多个总冠军。",
+  "tags": [
+   "篮球",
+   "战术"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0003",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"新维也纳乐派\"的三位代表作曲家是勋伯格、贝尔格和？",
+  "options": [
+   "马勒",
+   "韦伯恩",
+   "理查·施特劳斯",
+   "斯特拉文斯基"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"新维也纳乐派\"指勋伯格及其弟子贝尔格和韦伯恩，他们创立了十二音体系和序列音乐。",
+  "tags": [
+   "古典音乐",
+   "现代音乐"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0004",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《格尔尼卡》是毕加索为抗议哪一事件而创作的？",
+  "options": [
+   "第一次世界大战",
+   "西班牙内战中格尔尼卡镇遭轰炸",
+   "古巴导弹危机",
+   "越南战争"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1937年西班牙内战中纳粹德国轰炸了格尔尼卡镇，毕加索为此创作了巨幅反战油画《格尔尼卡》。",
+  "tags": [
+   "毕加索",
+   "名画"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0005",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "电影《公民凯恩》中\"玫瑰花蕾\"是指什么？",
+  "options": [
+   "一个人的名字",
+   "一个地名",
+   "童年雪橇上的字",
+   "一种花"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "\"玫瑰花蕾\"（Rosebud）是凯恩童年雪橇上的字，象征他失去的纯真和童年，是影史上最著名的谜题之一。",
+  "tags": [
+   "电影",
+   "经典"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0006",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "网球大满贯\"年度全满贯\"指在同一年内赢得四大满贯赛事，最后实现这一壮举的男子球员是？",
+  "options": [
+   "罗杰·费德勒",
+   "拉斐尔·纳达尔",
+   "诺瓦克·德约科维奇",
+   "唐纳德·布吉"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "唐纳德·布吉（1938）是最后一位实现年度全满贯的男子球员；德约科维奇在2021年接近但未能在美网完成。",
+  "tags": [
+   "网球",
+   "大满贯"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0007",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以下哪部不是库布里克执导的电影？",
+  "options": [
+   "《2001太空漫游》",
+   "《发条橙》",
+   "《辛德勒名单》",
+   "《闪灵》"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《辛德勒名单》由斯皮尔伯格执导；库布里克的代表作包括《2001太空漫游》《发条橙》《闪灵》等。",
+  "tags": [
+   "电影",
+   "库布里克"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0008",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"波普艺术\"的代表人物是？",
+  "options": [
+   "安迪·沃霍尔",
+   "杰克逊·波洛克",
+   "马克·罗斯科",
+   "弗朗西斯·培根"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "安迪·沃霍尔是波普艺术的代表人物，代表作《坎贝尔汤罐头》和《玛丽莲·梦露》运用了商业图像。",
+  "tags": [
+   "波普艺术",
+   "现代艺术"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0009",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "F1赛车中获得车手总冠军次数最多的是？",
+  "options": [
+   "埃尔顿·塞纳",
+   "迈克尔·舒马赫",
+   "刘易斯·汉密尔顿",
+   "阿兰·普罗斯特"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "刘易斯·汉密尔顿与舒马赫并列获得7次F1车手总冠军（截至2020赛季），汉密尔顿后来追平了舒马赫的纪录。",
+  "tags": [
+   "F1",
+   "赛车"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0010",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "《义勇军进行曲》出自哪部电影？",
+  "options": [
+   "《风云儿女》",
+   "《渔光曲》",
+   "《马路天使》",
+   "《一江春水向东流》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《义勇军进行曲》是1935年电影《风云儿女》的主题曲，由田汉作词、聂耳作曲。",
+  "tags": [
+   "国歌",
+   "电影"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0011",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以下哪位导演从未获得奥斯卡最佳导演奖？",
+  "options": [
+   "斯坦利·库布里克",
+   "史蒂文·斯皮尔伯格",
+   "克林特·伊斯特伍德",
+   "马丁·斯科塞斯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "库布里克虽获多项提名但从未获得奥斯卡最佳导演奖；斯皮尔伯格、伊斯特伍德、斯科塞斯均获此奖。",
+  "tags": [
+   "奥斯卡",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0012",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国乒乓球\"大满贯\"得主中第一位完成此成就的是？",
+  "options": [
+   "邓亚萍",
+   "刘国梁",
+   "孔令辉",
+   "王楠"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "邓亚萍是乒乓球史上首位女子大满贯得主（奥运会、世锦赛、世界杯单打冠军），也是中国第一位大满贯选手。",
+  "tags": [
+   "乒乓球",
+   "大满贯"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0013",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"法国新浪潮\"电影运动的标志性导演不包括以下哪位？",
+  "options": [
+   "让-吕克·戈达尔",
+   "弗朗索瓦·特吕弗",
+   "埃里克·侯麦",
+   "费德里科·费里尼"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "费里尼是意大利新现实主义大师，不属于法国新浪潮；戈达尔、特吕弗、侯麦均为法国新浪潮代表导演。",
+  "tags": [
+   "电影",
+   "新浪潮"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0014",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "交响曲《自新大陆》的作曲家是？",
+  "options": [
+   "斯美塔那",
+   "德沃夏克",
+   "西贝柳斯",
+   "格里格"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "安东宁·德沃夏克在美国任音乐学院院长期间创作了《第九交响曲（自新大陆）》，融合了波西米亚与美国音乐元素。",
+  "tags": [
+   "古典音乐",
+   "德沃夏克"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0015",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"门户开放\"政策最初由哪个国家提出？",
+  "options": [
+   "英国",
+   "美国",
+   "日本",
+   "法国"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1899年美国国务卿海约翰提出\"门户开放\"政策，要求列强在华利益均等、机会均等，维护美国在华商业利益。",
+  "tags": [
+   "门户开放",
+   "外交"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0016",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"东南互保\"发生在哪一重大历史事件期间？",
+  "options": [
+   "鸦片战争",
+   "甲午战争",
+   "义和团运动",
+   "辛亥革命"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "1900年义和团运动期间，东南各省督抚与列强达成\"东南互保\"协议，不执行清政府对列强宣战的诏令。",
+  "tags": [
+   "东南互保",
+   "义和团"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0017",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"《苏报》案\"中被捕的著名革命者是？",
+  "options": [
+   "邹容",
+   "章太炎",
+   "宋教仁",
+   "黄兴"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1903年章太炎在《苏报》发表反清文章被捕，邹容主动投案，《革命军》作者邹容后死于狱中。",
+  "tags": [
+   "苏报案",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0018",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "1946年政治协商会议（旧政协）召开的地点是？",
+  "options": [
+   "南京",
+   "重庆",
+   "延安",
+   "北平"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1946年1月政治协商会议在重庆召开，各方代表讨论建国方案，但内战很快爆发使协议未能实施。",
+  "tags": [
+   "政协",
+   "重庆"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0019",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"台湾民主国\"成立于哪一事件之后？",
+  "options": [
+   "鸦片战争",
+   "甲午战争",
+   "日俄战争",
+   "九一八事变"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1895年甲午战败、《马关条约》割让台湾后，台湾绅民成立\"台湾民主国\"抗日，仅存在150天。",
+  "tags": [
+   "台湾",
+   "甲午"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0020",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国近代\"实业救国\"的代表人物张謇创办的著名企业是？",
+  "options": [
+   "江南制造总局",
+   "大生纱厂",
+   "汉阳铁厂",
+   "轮船招商局"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "张謇是清末状元出身实业家，1899年在南通创办大生纱厂，践行\"实业救国\"理想。",
+  "tags": [
+   "实业救国",
+   "张謇"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0021",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"三三制\"政权建设原则是哪个时期提出的？",
+  "options": [
+   "土地革命时期",
+   "抗日战争时期",
+   "解放战争时期",
+   "建国初期"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1940年毛泽东提出抗日根据地政权建设中实行\"三三制\"：共产党员、非党左派进步分子、中间派各占三分之一。",
+  "tags": [
+   "三三制",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0022",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"中美上海公报\"发表于哪一年？",
+  "options": [
+   "1971年",
+   "1972年",
+   "1978年",
+   "1979年"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1972年尼克松访华期间中美发表《上海公报》，标志着中美关系正常化的开始。",
+  "tags": [
+   "中美关系",
+   "外交"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0023",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国第一条自建铁路京张铁路的总工程师是？",
+  "options": [
+   "詹天佑",
+   "茅以升",
+   "李四光",
+   "钱学森"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "詹天佑于1905-1909年主持修建京张铁路（北京-张家口），是中国人自主设计建造的第一条铁路。",
+  "tags": [
+   "京张铁路",
+   "詹天佑"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0024",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "根据《民法典》，继承开始后按照法定继承办理的，第一顺序继承人不包括？",
+  "options": [
+   "配偶",
+   "子女",
+   "父母",
+   "兄弟姐妹"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《民法典》第1127条规定第一顺序继承人为配偶、子女、父母；兄弟姐妹是第二顺序继承人。",
+  "tags": [
+   "民法典",
+   "继承"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0025",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "根据《刑法》，正当防卫明显超过必要限度造成重大损害的应当负刑事责任，但应当如何处罚？",
+  "options": [
+   "从轻处罚",
+   "减轻或免除处罚",
+   "不予追究",
+   "从重处罚"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《刑法》第20条规定防卫过当应当负刑事责任，但应当减轻或免除处罚。",
+  "tags": [
+   "刑法",
+   "正当防卫"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0026",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以下哪种食品在发芽后会产生有毒的龙葵素？",
+  "options": [
+   "红薯",
+   "土豆",
+   "花生",
+   "洋葱"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "土豆发芽或变绿后会产生大量龙葵素（茄碱），食用后可引起中毒，应避免食用发芽土豆。",
+  "tags": [
+   "食品安全",
+   "龙葵素"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0027",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "根据《道路交通安全法》，造成交通事故后逃逸尚不构成犯罪的，处多少日以下拘留？",
+  "options": [
+   "5日",
+   "10日",
+   "15日",
+   "20日"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《道路交通安全法》第99条规定，交通事故后逃逸尚不构成犯罪的，处15日以下拘留并处罚款。",
+  "tags": [
+   "交通法规",
+   "肇事逃逸"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0028",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "医学上，体温超过多少摄氏度通常被认为是发热？",
+  "options": [
+   "36.5℃",
+   "37.3℃",
+   "38.5℃",
+   "39.5℃"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "腋下温度超过37.3℃通常认定为发热；37.3-38℃为低热，38.1-39℃为中等发热，39.1-41℃为高热。正常体温36.0-37.2℃。",
+  "tags": [
+   "医学",
+   "体温"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0029",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以下哪种烹饪方式最适合保留蔬菜中的维生素C？",
+  "options": [
+   "大火爆炒",
+   "蒸",
+   "煮（弃汤）",
+   "油炸"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "大火快炒时间短，维生素C损失较少；蒸虽然也较好但时间长会损失；煮后弃汤会流失水溶性维生素C；油炸温度高破坏最多。",
+  "tags": [
+   "烹饪",
+   "营养"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0030",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "根据《消费者权益保护法》，经营者收集消费者个人信息应遵循什么原则？",
+  "options": [
+   "自愿、公平",
+   "合法、正当、必要",
+   "公开、透明",
+   "安全、保密"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《消费者权益保护法》第29条规定经营者收集使用消费者个人信息应遵循合法、正当、必要的原则。",
+  "tags": [
+   "消费者权益",
+   "隐私"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0031",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国女排在奥运会上获得金牌的年份不包括以下哪届？",
+  "options": [
+   "1984洛杉矶",
+   "2004雅典",
+   "2016里约",
+   "2020东京"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "中国女排在1984洛杉矶、2004雅典和2016里约奥运会上获得金牌，2020东京奥运会未能夺金。",
+  "tags": [
+   "排球",
+   "奥运"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0032",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "\"印象派\"绘画得名于莫奈的哪幅作品？",
+  "options": [
+   "《睡莲》",
+   "《日出·印象》",
+   "《撑伞的女人》",
+   "《干草堆》"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1874年莫奈的《日出·印象》展出，评论家路易·勒鲁瓦以\"印象派\"嘲讽该画派，该名称后被沿用。",
+  "tags": [
+   "印象派",
+   "莫奈"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0033",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以下哪位音乐家创作了《黄河大合唱》？",
+  "options": [
+   "聂耳",
+   "冼星海",
+   "光未然",
+   "马思聪"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《黄河大合唱》由光未然作词、冼星海作曲，创作于1939年延安，是抗战时期最著名的音乐作品之一。",
+  "tags": [
+   "古典音乐",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0034",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "以下哪部动画电影不是皮克斯制作的？",
+  "options": [
+   "《玩具总动员》",
+   "《飞屋环游记》",
+   "《寻梦环游记》",
+   "《冰雪奇缘》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "《冰雪奇缘》由迪士尼动画工作室制作；《玩具总动员》《飞屋环游记》《寻梦环游记》均为皮克斯作品。",
+  "tags": [
+   "动画",
+   "皮克斯"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0035",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "足球\"越位\"规则中，进攻球员在什么情况下不越位？",
+  "options": [
+   "比球更接近对方球门线",
+   "在本方半场",
+   "比倒数第二名防守球员更接近球门",
+   "未参与进攻"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "根据足球规则，球员在本方半场时不会越位，这是不越位的基本例外之一。",
+  "tags": [
+   "足球",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0036",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是奥运会田径比赛中的田赛项目？",
+  "options": [
+   "跳高",
+   "铅球",
+   "100米短跑",
+   "标枪"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "跳高、铅球、标枪属于田赛（以高度和距离计成绩）；100米短跑属于径赛。",
+  "tags": [
+   "田径",
+   "奥运"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0037",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是斯特拉文斯基的代表作？",
+  "options": [
+   "《春之祭》",
+   "《火鸟》",
+   "《彼得鲁什卡》",
+   "《天鹅湖》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《春之祭》《火鸟》《彼得鲁什卡》是斯特拉文斯基三大芭蕾舞剧；《天鹅湖》是柴可夫斯基的作品。",
+  "tags": [
+   "古典音乐",
+   "斯特拉文斯基"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0038",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些电影获得了戛纳金棕榈奖？",
+  "options": [
+   "《霸王别姬》",
+   "《寄生虫》",
+   "《低俗小说》",
+   "《流浪地球》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《霸王别姬》（1993）、《寄生虫》（2019）、《低俗小说》（1994）均获戛纳金棕榈奖；《流浪地球》未获此奖。",
+  "tags": [
+   "戛纳",
+   "电影"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0039",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是巴洛克时期的作曲家？",
+  "options": [
+   "巴赫",
+   "亨德尔",
+   "维瓦尔第",
+   "莫扎特"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "巴赫、亨德尔、维瓦尔第是巴洛克时期（约1600-1750）三大作曲家；莫扎特属于古典主义时期。",
+  "tags": [
+   "古典音乐",
+   "巴洛克"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0040",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于NBA历史上获得过\"三连冠\"的球队？",
+  "options": [
+   "芝加哥公牛",
+   "洛杉矶湖人",
+   "波士顿凯尔特人",
+   "底特律活塞"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "公牛（1991-93、1996-98）、湖人（明尼阿波利斯时期2000-02等）、凯尔特人（1959-66八连冠）都曾三连冠；活塞从未三连冠。",
+  "tags": [
+   "NBA",
+   "篮球"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0041",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是动画电影《寻梦环游记》（Coco）中的元素？",
+  "options": [
+   "亡灵节",
+   "吉他",
+   "墨西哥文化",
+   "冰雪魔法"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《寻梦环游记》以墨西哥亡灵节为背景，主角弹吉他追寻音乐梦；冰雪魔法是《冰雪奇缘》的元素。",
+  "tags": [
+   "动画",
+   "皮克斯"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0042",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是莎士比亚的四大悲剧？",
+  "options": [
+   "《哈姆雷特》",
+   "《奥赛罗》",
+   "《罗密欧与朱丽叶》",
+   "《麦克白》"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "莎士比亚四大悲剧为《哈姆雷特》《奥赛罗》《李尔王》《麦克白》；《罗密欧与朱丽叶》虽为悲剧但不在四大之列。",
+  "tags": [
+   "戏剧",
+   "莎士比亚"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0043",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是华语电影中的经典武打片？",
+  "options": [
+   "《精武门》",
+   "《黄飞鸿》",
+   "《卧虎藏龙》",
+   "《泰坦尼克号》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《精武门》《黄飞鸿》《卧虎藏龙》均为经典华语武打/武侠片；《泰坦尼克号》是美国爱情片。",
+  "tags": [
+   "电影",
+   "武侠"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0044",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是世界杯足球赛中被称为\"传统强队\"的国家？",
+  "options": [
+   "巴西",
+   "德国",
+   "阿根廷",
+   "中国"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "巴西（5次夺冠）、德国（4次）、阿根廷（3次）为传统足球强国；中国男足仅在2002年打入一次世界杯决赛圈。",
+  "tags": [
+   "世界杯",
+   "足球"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0045",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是歌剧《茶花女》中的元素？",
+  "options": [
+   "威尔第作曲",
+   "改编自小仲马小说",
+   "意大利语歌剧",
+   "莫扎特作曲"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《茶花女》由威尔第作曲，改编自小仲马同名小说，是意大利语歌剧；莫扎特与该剧无关。",
+  "tags": [
+   "歌剧",
+   "古典音乐"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0046",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于\"五四运动\"，下列说法正确的有？",
+  "options": [
+   "发生于1919年",
+   "直接导火索是巴黎和会外交失败",
+   "提出了\"外争主权，内除国贼\"口号",
+   "标志着中国新民主主义革命的开端"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "1919年五四运动因巴黎和会外交失败而爆发，提出\"外争主权，内除国贼\"口号，标志着新民主主义革命的开端。",
+  "tags": [
+   "五四运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0047",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于\"《辛丑条约》\"，下列说法正确的有？",
+  "options": [
+   "签订于1901年",
+   "赔款4.5亿两白银",
+   "划定东交民巷为使馆区",
+   "标志着中国完全沦为半殖民地半封建社会"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "《辛丑条约》（1901）赔款4.5亿两、划定北京东交民巷为使馆区，标志着中国完全沦为半殖民地半封建社会。",
+  "tags": [
+   "辛丑条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0048",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些人物是\"戊戌六君子\"之一？",
+  "options": [
+   "谭嗣同",
+   "康广仁",
+   "林旭",
+   "康有为"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "戊戌六君子为谭嗣同、林旭、杨锐、刘光第、杨深秀、康广仁；康有为在政变前逃离北京，未被杀害。",
+  "tags": [
+   "戊戌六君子",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0049",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于\"遵义会议\"，下列说法正确的有？",
+  "options": [
+   "召开于1935年",
+   "确立了毛泽东在党和红军中的领导地位",
+   "是长征途中的重要转折点",
+   "会议后红军继续向北进军"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "1935年1月遵义会议确立了毛泽东的领导地位，是党和红军生死攸关的转折点，会后红军继续北上。",
+  "tags": [
+   "遵义会议",
+   "长征"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0050",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于\"新文化运动\"，下列说法正确的有？",
+  "options": [
+   "以《新青年》为主要阵地",
+   "倡导民主与科学",
+   "反对文言文提倡白话文",
+   "完全否定了中国传统文化"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "新文化运动以《新青年》为阵地，倡导民主与科学，反对文言文提倡白话文，但后期对传统文化有一定批判并非完全否定。",
+  "tags": [
+   "新文化运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0051",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是抗战时期的重要战役？",
+  "options": [
+   "平型关大捷",
+   "台儿庄战役",
+   "百团大战",
+   "淞沪会战"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "平型关大捷（1937）、台儿庄战役（1938）、百团大战（1940）、淞沪会战（1937）均为抗战时期的重要战役。",
+  "tags": [
+   "抗战",
+   "战役"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0052",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于\"改革开放\"，下列说法正确的有？",
+  "options": [
+   "始于1978年十一届三中全会",
+   "设立了经济特区",
+   "实行家庭联产承包责任制",
+   "实行完全的市场经济"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "改革开放始于1978年，设立经济特区、实行家庭联产承包责任制；但中国实行的是社会主义市场经济而非完全的市场经济。",
+  "tags": [
+   "改革开放",
+   "经济"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0053",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "根据《民法典》，合同有效的要件包括？",
+  "options": [
+   "行为人具有相应民事行为能力",
+   "意思表示真实",
+   "不违反法律强制性规定",
+   "必须是书面形式"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "合同有效三要件：相应民事行为能力、意思表示真实、不违反法律强制性规定和公序良俗；口头合同同样有效。",
+  "tags": [
+   "民法典",
+   "合同"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0054",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于食品标签，下列说法正确的有？",
+  "options": [
+   "生产日期即制造日期",
+   "保质期指最佳食用期限",
+   "无糖食品绝对不含糖",
+   "配料表按含量降序排列"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "无糖国标要求含糖量≤0.5g/100g，不是绝对无糖。配料表按加入量递减排列。",
+  "tags": [
+   "食品营养",
+   "标签"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0055",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于\"黄金抢救4分钟\"内的正确急救做法？",
+  "options": [
+   "立即拨打120",
+   "检查意识和呼吸",
+   "开始胸外按压",
+   "等待救护车到达后再处理"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "心脏骤停后4分钟内是黄金抢救时间，应立即拨打120、检查意识和呼吸、开始胸外按压，不能等待救护车。",
+  "tags": [
+   "急救",
+   "心肺复苏"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0056",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "根据《劳动法》，下列哪些属于劳动者的权利？",
+  "options": [
+   "取得劳动报酬",
+   "休息休假",
+   "获得劳动安全卫生保护",
+   "自由选择不受约束"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "劳动者享有取得报酬、休息休假、获得安全卫生保护等权利；\"自由选择不受约束\"不是法定劳动权利。",
+  "tags": [
+   "劳动法",
+   "权利"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0057",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于健康饮食，下列说法正确的有？",
+  "options": [
+   "每天应摄入充足蔬菜水果",
+   "应控制食盐摄入量",
+   "反式脂肪酸对健康有益",
+   "全谷物食品有益健康"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "多吃蔬果、控盐、选择全谷物是健康饮食原则；反式脂肪酸对健康有害，应尽量避免。",
+  "tags": [
+   "营养",
+   "健康"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0058",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "根据《刑法》，下列哪些属于正当防卫的条件？",
+  "options": [
+   "存在不法侵害",
+   "不法侵害正在进行",
+   "针对不法侵害人本人",
+   "可以无限度防卫"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正当防卫须存在正在进行的不法侵害，且针对侵害人本人；防卫不能明显超过必要限度（无限防卫仅限严重暴力犯罪）。",
+  "tags": [
+   "刑法",
+   "正当防卫"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0059",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些行为违反《消费者权益保护法》？",
+  "options": [
+   "虚假宣传",
+   "销售假冒伪劣商品",
+   "拒绝提供购货凭证",
+   "明码标价销售"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "虚假宣传、销售假冒伪劣商品、拒绝提供购货凭证均违反消费者权益保护法；明码标价是合法行为。",
+  "tags": [
+   "消费者权益",
+   "法律"
+  ]
+ },
+ {
+  "id": "q_s5_diamond_0060",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "关于运动与能量消耗，下列说法正确的有？",
+  "options": [
+   "慢跑主要靠有氧代谢供能",
+   "短跑冲刺靠磷酸原系统供能",
+   "运动时间越长强度必然越大",
+   "减肥只需运动无需管饮食"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "慢跑属有氧运动靠有氧氧化系统；短距离冲刺靠磷酸原系统（ATP-CP）无氧供能。减肥需热量缺口，管住嘴迈开腿缺一不可。",
+  "tags": [
+   "运动健康",
+   "常识"
+  ]
+ },
+ {
+  "id": "q_s5_king_0001",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "奥运会历史上因冷战而遭到大规模抵制的奥运会是哪一届？",
+  "options": [
+   "1976年蒙特利尔",
+   "1980年莫斯科",
+   "1984年洛杉矶",
+   "1988年汉城"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1980年莫斯科奥运会因苏联入侵阿富汗遭到美国等西方国家抵制；作为报复苏联等东欧国家抵制了1984年洛杉矶奥运会。",
+  "tags": [
+   "奥运",
+   "冷战"
+  ]
+ },
+ {
+  "id": "q_s5_king_0002",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "足球\"全攻全守\"战术最早由哪个国家的球队发展？",
+  "options": [
+   "巴西",
+   "德国",
+   "荷兰",
+   "阿根廷"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "20世纪70年代荷兰阿贾克斯队和荷兰国家队在克鲁伊夫带领下发展了\"全攻全守\"（Total Football）战术。",
+  "tags": [
+   "足球",
+   "战术"
+  ]
+ },
+ {
+  "id": "q_s5_king_0003",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "歌剧《图兰朵》中著名的咏叹调\"今夜无人入睡\"（Nessun Dorma）由谁演唱？",
+  "options": [
+   "卡鲁索",
+   "帕瓦罗蒂",
+   "多明戈",
+   "卡雷拉斯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "《今夜无人入睡》是普契尼歌剧《图兰朵》中卡拉夫王子的咏叹调，帕瓦罗蒂的演唱使其广为传播。",
+  "tags": [
+   "歌剧",
+   "古典音乐"
+  ]
+ },
+ {
+  "id": "q_s5_king_0004",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"抽象表现主义\"的代表画家波洛克的独特绘画技法是？",
+  "options": [
+   "点彩法",
+   "滴洒法",
+   "厚涂法",
+   "拼贴法"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "杰克逊·波洛克以\"滴洒画法\"（drip painting）著称，将画布铺在地上用棍子和刷子滴洒颜料创作。",
+  "tags": [
+   "现代艺术",
+   "波洛克"
+  ]
+ },
+ {
+  "id": "q_s5_king_0005",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "电影《八部半》（8½）的导演是？",
+  "options": [
+   "费里尼",
+   "安东尼奥尼",
+   "维斯康蒂",
+   "德西卡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《八部半》（1963）是意大利导演费德里科·费里尼的代表作，讲述一位电影导演的创作困境，是现代主义电影的经典。",
+  "tags": [
+   "电影",
+   "费里尼"
+  ]
+ },
+ {
+  "id": "q_s5_king_0006",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国男子百米短跑选手苏炳添在东京奥运会上创造的亚洲纪录是？",
+  "options": [
+   "9秒83",
+   "9秒91",
+   "9秒99",
+   "10秒00"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2021年东京奥运会男子100米半决赛中苏炳添以9秒83创造亚洲纪录，成为首位闯入奥运百米决赛的亚洲选手。",
+  "tags": [
+   "田径",
+   "苏炳添"
+  ]
+ },
+ {
+  "id": "q_s5_king_0007",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "以下哪位作曲家没有为《迪亚贝利变奏曲》做出贡献？",
+  "options": [
+   "贝多芬",
+   "李斯特",
+   "舒伯特",
+   "肖邦"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "贝多芬创作了33首《迪亚贝利变奏曲》，李斯特、舒伯特等也受邀创作；肖邦未参与此项目。",
+  "tags": [
+   "古典音乐",
+   "变奏曲"
+  ]
+ },
+ {
+  "id": "q_s5_king_0008",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"东南互保\"中参与互保的清朝地方督抚不包括？",
+  "options": [
+   "刘坤一",
+   "张之洞",
+   "李鸿章",
+   "袁世凯"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "东南互保由刘坤一（两江总督）、张之洞（湖广总督）、李鸿章（两广总督）等参与；袁世凯时任山东巡抚，虽维持稳定但非东南互保主要参与者。",
+  "tags": [
+   "东南互保",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0009",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"皇姑屯事件\"中被炸死的人物是？",
+  "options": [
+   "张作霖",
+   "张学良",
+   "段祺瑞",
+   "吴佩孚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1928年6月日本关东军在沈阳皇姑屯炸死奉系军阀首领张作霖，企图制造东北混乱并借机占领东北。",
+  "tags": [
+   "皇姑屯",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0010",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是音乐术语？",
+  "options": [
+   "渐强",
+   "渐弱",
+   "高音谱号",
+   "低音谱号"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "渐强(crescendo)、渐弱(decrescendo)、高音谱号、低音谱号都是音乐术语。",
+  "tags": [
+   "中东路",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0011",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "抗战时期\"皖南事变\"发生后周恩来题写的著名挽词是？",
+  "options": [
+   "千古奇冤，江南一叶",
+   "为有牺牲多壮志",
+   "砍头不要紧，只要主义真",
+   "国破山河在"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1941年皖南事变后周恩来在《新华日报》上题写\"千古奇冤，江南一叶；同室操戈，相煎何急\"。",
+  "tags": [
+   "皖南事变",
+   "抗战"
+  ]
+ },
+ {
+  "id": "q_s5_king_0012",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国近代史上的\"总统\"袁世凯恢复帝制的年号是？",
+  "options": [
+   "洪宪",
+   "宣统",
+   "光复",
+   "维新"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1915年底袁世凯宣布恢复帝制，定1916年为\"洪宪\"元年，但护国运动迫使其在83天后取消帝制。",
+  "tags": [
+   "袁世凯",
+   "洪宪"
+  ]
+ },
+ {
+  "id": "q_s5_king_0013",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "\"中美三个联合公报\"不包括以下哪一份？",
+  "options": [
+   "《上海公报》",
+   "《建交公报》",
+   "《八一七公报》",
+   "《中美贸易协定》"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "中美三个联合公报指1972年《上海公报》、1979年《建交公报》和1982年《八一七公报》；《中美贸易协定》不属于联合公报。",
+  "tags": [
+   "中美关系",
+   "外交"
+  ]
+ },
+ {
+  "id": "q_s5_king_0014",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "根据《刑法》追诉时效，法定最高刑为10年以上有期徒刑的，追诉期为多少年？",
+  "options": [
+   "10年",
+   "15年",
+   "20年",
+   "25年"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "法定最高刑10年以上的，经过20年不再追诉；20年后认为必须追诉的须报最高人民检察院核准。",
+  "tags": [
+   "刑法",
+   "追诉时效"
+  ]
+ },
+ {
+  "id": "q_s5_king_0015",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些作品是贝多芬创作的？",
+  "options": [
+   "《命运交响曲》",
+   "《月光奏鸣曲》",
+   "《欢乐颂》",
+   "《天鹅湖》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《命运》《月光》《欢乐颂》是贝多芬作品；《天鹅湖》是柴可夫斯基的芭蕾舞剧。",
+  "tags": [
+   "民法典",
+   "物权"
+  ]
+ },
+ {
+  "id": "q_s5_king_0016",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "在道路上发生交通事故后，当事人故意破坏现场的，法律后果是？",
+  "options": [
+   "承担全部责任",
+   "不承担责任",
+   "责任减半",
+   "仅罚款"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "故意破坏、伪造现场或毁灭证据的，承担事故全部责任。",
+  "tags": [
+   "交通法规",
+   "责任"
+  ]
+ },
+ {
+  "id": "q_s5_king_0017",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "根据《民法典》，下列哪种遗嘱形式的效力最高（有数份遗嘱内容相抵触时）？",
+  "options": [
+   "公证遗嘱",
+   "自书遗嘱",
+   "最后一份合法有效的遗嘱",
+   "录音遗嘱"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《民法典》第1142条规定立有数份遗嘱内容相抵触的以最后的遗嘱为准，取消了公证遗嘱优先效力的规定。",
+  "tags": [
+   "民法典",
+   "遗嘱"
+  ]
+ },
+ {
+  "id": "q_s5_king_0018",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "室内燃气泄漏且有轻微异味时，第一步应该做什么？",
+  "options": [
+   "开窗通风",
+   "开灯查看",
+   "点火测试",
+   "在室内打电话"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "燃气泄漏严禁触动电器开关和明火（电火花引爆），应先轻开窗通风、关阀门，撤离后再打电话报修。",
+  "tags": [
+   "安全",
+   "燃气"
+  ]
+ },
+ {
+  "id": "q_s5_king_0019",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "根据《刑法》，特殊防卫（无限防卫权）适用于下列哪类犯罪？",
+  "options": [
+   "盗窃",
+   "诈骗",
+   "正在进行的行凶、杀人等严重危及人身安全的暴力犯罪",
+   "交通肇事"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "《刑法》第20条第3款规定对正在进行的行凶、杀人、抢劫、强奸、绑架等严重危及人身安全的暴力犯罪采取防卫行为，造成不法侵害人伤亡的不属于防卫过当。",
+  "tags": [
+   "刑法",
+   "正当防卫"
+  ]
+ },
+ {
+  "id": "q_s5_king_0020",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪种物质摄入过多会升高尿酸、诱发痛风？",
+  "options": [
+   "盐",
+   "糖",
+   "嘌呤",
+   "胆固醇"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "嘌呤代谢产生尿酸，尿酸过高结晶沉积关节诱发痛风；海鲜、动物内脏、啤酒等高嘌呤食物应控制。",
+  "tags": [
+   "营养",
+   "痛风"
+  ]
+ },
+ {
+  "id": "q_s5_king_0021",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "根据《民法典》，诉讼时效期间届满后，下列说法正确的是？",
+  "options": [
+   "债务人可以提出不履行义务的抗辩",
+   "债权人丧失实体权利",
+   "法院应主动驳回诉讼",
+   "合同自动解除"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《民法典》第192条规定诉讼时效届满后义务人可以提出不履行义务的抗辩，但债权人并不丧失实体权利。",
+  "tags": [
+   "民法典",
+   "诉讼时效"
+  ]
+ },
+ {
+  "id": "q_s5_king_0022",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于\"全攻全守\"足球战术，下列说法正确的有？",
+  "options": [
+   "起源于荷兰",
+   "代表人物是克鲁伊夫",
+   "强调球员位置的流动性",
+   "由巴西队首创"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "全攻全守起源于荷兰阿贾克斯队，克鲁伊夫是核心球员，强调球员位置互换和流动性；该战术不是巴西首创。",
+  "tags": [
+   "足球",
+   "战术"
+  ]
+ },
+ {
+  "id": "q_s5_king_0023",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是20世纪现代主义音乐流派？",
+  "options": [
+   "序列音乐",
+   "极简音乐",
+   "印象主义音乐",
+   "浪漫主义音乐"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "序列音乐（勋伯格）、极简音乐（莱许）、印象主义音乐（德彪西）均为20世纪现代音乐流派；浪漫主义音乐属于19世纪。",
+  "tags": [
+   "古典音乐",
+   "现代主义"
+  ]
+ },
+ {
+  "id": "q_s5_king_0024",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些国际电影节设有最高奖项？",
+  "options": [
+   "戛纳（金棕榈奖）",
+   "柏林（金熊奖）",
+   "威尼斯（金狮奖）",
+   "北京（百花奖）"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "欧洲三大电影节最高奖分别是戛纳金棕榈、柏林金熊、威尼斯金狮；百花奖是中国国内观众奖，不是国际电影节最高奖。",
+  "tags": [
+   "电影奖项",
+   "国际电影节"
+  ]
+ },
+ {
+  "id": "q_s5_king_0025",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于奥运会历史，下列说法正确的有？",
+  "options": [
+   "现代奥运会创始人是顾拜旦",
+   "第一届现代奥运会于1896年在雅典举行",
+   "奥运会因两次世界大战共取消三届",
+   "1980年莫斯科奥运会遭到大规模抵制"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "顾拜旦创立现代奥运会，首届1896年在雅典举行；两次世界大战取消两届（1940、1944）而非三届；1980年莫斯科奥运会遭西方抵制。",
+  "tags": [
+   "奥运",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0026",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是\"德国新电影运动\"的代表导演？",
+  "options": [
+   "维姆·文德斯",
+   "赖纳·维尔纳·法斯宾德",
+   "赫尔佐格",
+   "费里尼"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "文德斯、法斯宾德、赫尔佐格是德国新电影运动三大代表导演；费里尼是意大利导演。",
+  "tags": [
+   "电影",
+   "新电影运动"
+  ]
+ },
+ {
+  "id": "q_s5_king_0027",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于钢琴协奏曲，下列说法正确的有？",
+  "options": [
+   "肖邦创作了两部钢琴协奏曲",
+   "柴可夫斯基的第一钢琴协奏曲极为著名",
+   "贝多芬创作了五部钢琴协奏曲",
+   "莫扎特创作了27部钢琴协奏曲"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "肖邦创作了e小调和f小调两部钢琴协奏曲；柴可夫斯基第一钢琴协奏曲是经典之作；贝多芬五部钢琴协奏曲；莫扎特27部钢琴协奏曲均为音乐史上的重要作品。",
+  "tags": [
+   "古典音乐",
+   "协奏曲"
+  ]
+ },
+ {
+  "id": "q_s5_king_0028",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是日本动画电影导演？",
+  "options": [
+   "宫崎骏",
+   "新海诚",
+   "今敏",
+   "李安"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "宫崎骏、新海诚、今敏均为日本动画电影导演；李安是中国台湾出生的电影导演，以真人电影著称。",
+  "tags": [
+   "动画",
+   "导演"
+  ]
+ },
+ {
+  "id": "q_s5_king_0029",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于NBA选秀制度，下列说法正确的有？",
+  "options": [
+   "选秀顺序与球队常规赛战绩相关",
+   "战绩最差的球队获得高顺位选秀权的概率最高",
+   "选秀分为两轮",
+   "海外球员不能参加选秀"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "NBA选秀顺序与战绩挂钩（战绩差顺位高），分为两轮；海外球员可以参加选秀，如姚明（2002年状元）。",
+  "tags": [
+   "NBA",
+   "选秀"
+  ]
+ },
+ {
+  "id": "q_s5_king_0030",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于\"甲午中日战争\"，下列说法正确的有？",
+  "options": [
+   "爆发于1894年",
+   "北洋水师全军覆没",
+   "战后签订《马关条约》",
+   "战争结果是清朝胜利"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1894年甲午战争爆发，北洋水师覆灭，1895年签订《马关条约》；清朝战败而非胜利。",
+  "tags": [
+   "甲午战争",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0031",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "新文化运动高举的两面大旗是？",
+  "options": [
+   "民主与科学",
+   "自由与平等",
+   "改革与开放",
+   "独立与富强"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "新文化运动高举\"德先生\"(Democracy民主)和\"赛先生\"(Science科学)两面大旗，反对封建思想文化。",
+  "tags": [
+   "新文化运动",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0032",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于\"西安事变\"，下列说法正确的有？",
+  "options": [
+   "发生于1936年12月",
+   "由张学良和杨虎城发动",
+   "促成了国共第二次合作",
+   "事变后蒋介石被处决"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "1936年12月张学良杨虎城发动西安事变，促成了国共第二次合作和抗日民族统一战线；蒋介石被释放而非处决。",
+  "tags": [
+   "西安事变",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0033",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国改革开放的标志性起点是1978年哪次会议？",
+  "options": [
+   "中共八大",
+   "十一届三中全会",
+   "十三大",
+   "南方谈话"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1978年12月十一届三中全会确立\"以经济建设为中心\"、实行改革开放，是伟大历史转折点。",
+  "tags": [
+   "改革开放",
+   "现代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0034",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于\"太平天国运动\"，下列说法正确的有？",
+  "options": [
+   "洪秀全是领袖",
+   "定都天京（南京）",
+   "颁布了《天朝田亩制度》",
+   "最终推翻了清朝"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "洪秀全领导太平天国，定都天京，颁布《天朝田亩制度》；但太平天国1864年失败，未能推翻清朝。",
+  "tags": [
+   "太平天国",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0035",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些条约签订于晚清时期（1840-1912）？",
+  "options": [
+   "《南京条约》",
+   "《马关条约》",
+   "《辛丑条约》",
+   "《凡尔赛和约》"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "南京(1842)、马关(1895)、辛丑(1901)都是晚清不平等条约；《凡尔赛和约》1919年签订，此时清朝已亡。",
+  "tags": [
+   "条约",
+   "近代史"
+  ]
+ },
+ {
+  "id": "q_s5_king_0036",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "根据《民法典》，下列哪些属于行政强制措施的种类？",
+  "options": [
+   "限制人身自由",
+   "查封场所设施或财物",
+   "扣押财物",
+   "罚款"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "《行政强制法》第9条规定行政强制措施包括限制人身自由、查封扣押财物、冻结存款等；罚款属于行政处罚而非强制措施。",
+  "tags": [
+   "行政法",
+   "强制措施"
+  ]
+ },
+ {
+  "id": "q_s5_king_0037",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "根据《刑法》，关于\"正当防卫\"，下列说法正确的有？",
+  "options": [
+   "必须存在不法侵害",
+   "防卫行为不能明显超过必要限度",
+   "对严重暴力犯罪有无限防卫权",
+   "防卫过当一律追究刑事责任"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "正当防卫须存在不法侵害、不能明显超限；对严重暴力犯罪有特殊防卫权；防卫过当应减轻或免除处罚而非一律追责。",
+  "tags": [
+   "刑法",
+   "正当防卫"
+  ]
+ },
+ {
+  "id": "q_s5_king_0038",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于健康饮食与营养，下列说法正确的有？",
+  "options": [
+   "膳食纤维有助于肠道健康",
+   "反式脂肪酸应尽量避免",
+   "蛋白质是人体必需营养素",
+   "空腹运动一定比饭后运动效果好"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "膳食纤维有益肠道、反式脂肪应避免、蛋白质为必需营养素；空腹运动并不一定比饭后好，因人而异。",
+  "tags": [
+   "营养",
+   "健康"
+  ]
+ },
+ {
+  "id": "q_s5_king_0039",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "根据《消费者权益保护法》，关于消费者个人信息保护，下列说法正确的有？",
+  "options": [
+   "经营者收集信息应遵循合法正当必要原则",
+   "经营者不得泄露消费者个人信息",
+   "消费者有权拒绝经营者推送商业信息",
+   "经营者可以随意出售消费者信息"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "经营者收集信息应合法正当必要、不得泄露、消费者可拒绝推送；随意出售消费者信息是违法的。",
+  "tags": [
+   "消费者权益",
+   "隐私"
+  ]
+ },
+ {
+  "id": "q_s5_king_0040",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "关于急救知识，下列说法正确的有？",
+  "options": [
+   "心脏骤停后4分钟内是黄金抢救时间",
+   "海姆立克急救法适用于气道异物梗阻",
+   "AED可用于心脏骤停的急救",
+   "骨折时应立即将骨头推回原位"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "心脏骤停4分钟内是黄金时间、海姆立克法救治噎食、AED用于除颤均为正确；骨折不应自行推回，应固定后就医。",
+  "tags": [
+   "急救",
+   "常识"
+  ]
+ }
+]

@@ -1,0 +1,6677 @@
+[
+ {
+  "id": "q_s8_bronze_0001",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "汉字\"休\"是由哪两个部件组成的会意字？",
+  "options": [
+   "人与木",
+   "口与十",
+   "水与火",
+   "山与石"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"休\"是会意字，人靠在树旁休息，由\"人\"和\"木\"组成。",
+  "tags": [
+   "汉字",
+   "会意字"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0002",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "成语\"破釜沉舟\"的主人公是谁？",
+  "options": [
+   "项羽",
+   "刘邦",
+   "韩信",
+   "曹操"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "秦末巨鹿之战中，项羽命士兵砸破锅釜、凿沉船只，以示决不后退的决心。",
+  "tags": [
+   "成语",
+   "历史典故"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0003",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "汉字\"日\"是一个象形字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"日\"最早描绘太阳的形状，是典型的象形字。",
+  "tags": [
+   "汉字",
+   "象形字"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0004",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "英语习语\"break a leg\"常用于祝福演出成功。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"break a leg\"是戏剧界的祝福语，意为祝你好运。",
+  "tags": [
+   "英语",
+   "习语"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0005",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "英语中\"china\"小写时的原意就是指\"中国\"。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "\"china\"小写时意为瓷器，源于中国盛产瓷器，后引申为国名。",
+  "tags": [
+   "英语",
+   "词源"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0006",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "提出\"性善论\"的中国古代哲学家是谁？",
+  "options": [
+   "孟子",
+   "荀子",
+   "韩非子",
+   "墨子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "孟子主张人性本善，认为人天生具有恻隐、羞恶、辞让、是非\"四端\"。",
+  "tags": [
+   "儒家",
+   "人性论"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0007",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "\"我思故我在\"是哪位哲学家的名言？",
+  "options": [
+   "笛卡尔",
+   "康德",
+   "黑格尔",
+   "尼采"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "法国哲学家笛卡尔通过普遍怀疑得出\"我思故我在\"这一命题。",
+  "tags": [
+   "西方哲学",
+   "笛卡尔"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0008",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "苏格拉底是柏拉图的老师。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "苏格拉底是柏拉图的老师，柏拉图又是亚里士多德的老师，合称\"希腊三贤\"。",
+  "tags": [
+   "古希腊",
+   "哲学史"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0009",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "\"存在即合理\"是黑格尔提出的命题。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黑格尔在《法哲学原理》中提出\"凡是合乎理性的东西都是现实的\"。",
+  "tags": [
+   "黑格尔",
+   "德国古典哲学"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0010",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "\"酸葡萄效应\"出自《伊索寓言》中狐狸的故事。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "狐狸吃不到葡萄说葡萄酸，后引申为心理防御机制中的\"合理化\"。",
+  "tags": [
+   "心理学",
+   "寓言"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0011",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "复活节岛上的巨型石像位于哪个大洋？",
+  "options": [
+   "太平洋",
+   "大西洋",
+   "印度洋",
+   "北冰洋"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "复活节岛属于智利，位于南太平洋东部，岛上有近千座摩艾石像。",
+  "tags": [
+   "考古",
+   "太平洋"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0012",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "玛雅文明主要分布在哪个地区？",
+  "options": [
+   "中美洲",
+   "南美洲南部",
+   "北非",
+   "东南亚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "玛雅文明分布于今墨西哥南部、危地马拉、伯利兹等中美洲地区。",
+  "tags": [
+   "考古",
+   "玛雅"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0013",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "图坦卡蒙是古埃及的一位法老。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "图坦卡蒙是古埃及新王国时期第十八王朝法老，其陵墓于1922年被发现。",
+  "tags": [
+   "考古",
+   "埃及"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0014",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "百慕大三角的所有失踪事件都已被科学完全解释。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "百慕大三角仍有许多未解之谜，科学界对其原因尚无完全一致的结论。",
+  "tags": [
+   "未解之谜",
+   "百慕大"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0015",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "大熊猫的主要食物是什么？",
+  "options": [
+   "竹子",
+   "鱼肉",
+   "昆虫",
+   "果实"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "大熊猫虽属食肉目，但99%的食物是竹子。",
+  "tags": [
+   "珍稀动物",
+   "大熊猫"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0016",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "世界上现存最大的动物是？",
+  "options": [
+   "蓝鲸",
+   "非洲象",
+   "抹香鲸",
+   "霸王龙"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蓝鲸是已知地球上存在过的最大动物，体长可达30米以上。",
+  "tags": [
+   "动物之最",
+   "蓝鲸"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0017",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "北极熊的皮肤是黑色的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北极熊的毛是透明中空的，皮肤是黑色，有助于吸收太阳热量保暖。",
+  "tags": [
+   "北极动物",
+   "北极熊"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0018",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "蜂鸟是世界上已知最小的鸟。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "吸蜜蜂鸟仅重约2克，是世界上最小的鸟类。",
+  "tags": [
+   "鸟类",
+   "蜂鸟"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0019",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "国际象棋双方共有多少枚棋子？",
+  "options": [
+   "32枚",
+   "28枚",
+   "36枚",
+   "16枚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "国际象棋每方16枚棋子，双方共32枚。",
+  "tags": [
+   "国际象棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0020",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "标准围棋棋盘是几路？",
+  "options": [
+   "19路",
+   "15路",
+   "17路",
+   "21路"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "标准围棋棋盘为19乘19路，共361个交叉点。",
+  "tags": [
+   "围棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0021",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国象棋中\"炮\"吃子时必须隔一个棋子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国象棋中\"炮\"的吃法是隔一子（炮架）打对方的棋子。",
+  "tags": [
+   "象棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0022",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "五子棋中黑棋先行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五子棋中黑棋先手，白棋后手。",
+  "tags": [
+   "五子棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0023",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "下列哪项不属于中国古代\"四大发明\"？",
+  "options": [
+   "地动仪",
+   "造纸术",
+   "火药",
+   "指南针"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "四大发明是造纸术、印刷术、火药和指南针。地动仪由张衡发明，不属于四大发明。",
+  "tags": [
+   "四大发明",
+   "发明"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0024",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "\"文房四宝\"指的是？",
+  "options": [
+   "笔墨纸砚",
+   "琴棋书画",
+   "梅兰竹菊",
+   "诗词歌赋"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文房四宝指笔、墨、纸、砚四种书房用具。",
+  "tags": [
+   "传统文化",
+   "文房四宝"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0025",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "京剧的四大行当是生、旦、净、丑。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "京剧角色分为生、旦、净、丑四大行当。",
+  "tags": [
+   "京剧",
+   "戏曲"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0026",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "春节是农历正月初一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "春节即农历正月初一，是中国最重要的传统节日。",
+  "tags": [
+   "传统节日",
+   "春节"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0027",
+  "stage": "bronze",
+  "category": "science",
+  "type": "single",
+  "difficulty": 1,
+  "question": "太阳系中卫星数量最多的行星是？",
+  "options": [
+   "地球",
+   "火星",
+   "木星",
+   "金星"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "木星已确认卫星超过90颗，是太阳系卫星最多的行星；地球只有1颗天然卫星（月球）。",
+  "tags": [
+   "天文",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0028",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "光速比声速快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "光速约30万千米每秒，声速在空气中约340米每秒，光速远大于声速。",
+  "tags": [
+   "物理",
+   "光速"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0029",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "水的沸点在高山上比在海平面低。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "海拔越高气压越低，水的沸点随之降低。",
+  "tags": [
+   "物理",
+   "沸点"
+  ]
+ },
+ {
+  "id": "q_s8_bronze_0030",
+  "stage": "bronze",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "地球是太阳系中最大的行星。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "太阳系最大的行星是木星，地球排第五。",
+  "tags": [
+   "天文学",
+   "行星"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0001",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "汉字\"明\"属于哪种造字法？",
+  "options": [
+   "会意",
+   "形声",
+   "象形",
+   "指事"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"明\"由\"日\"和\"月\"组成，日月皆明，是会意字。",
+  "tags": [
+   "汉字",
+   "会意字"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0002",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个成语意思是\"比喻不主动努力而存万一的侥幸心理\"？",
+  "options": [
+   "守株待兔",
+   "亡羊补牢",
+   "刻舟求剑",
+   "掩耳盗铃"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "守株待兔比喻不主动努力，而存万一的侥幸心理，希望意外的成功。",
+  "tags": [
+   "成语",
+   "寓言"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0003",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"滥竽充数\"的故事发生在哪个诸侯国？",
+  "options": [
+   "齐国",
+   "楚国",
+   "赵国",
+   "魏国"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "南郭先生在齐宣王时混入吹竽队伍充数，后齐湣王要求独奏时逃走。",
+  "tags": [
+   "成语",
+   "典故"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0004",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上使用人数最多的语言是？",
+  "options": [
+   "汉语",
+   "英语",
+   "西班牙语",
+   "印地语"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "汉语是世界上母语使用人数最多的语言，约14亿人使用。",
+  "tags": [
+   "世界语言",
+   "汉语"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0005",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "英语中\"bite the bullet\"的引申含义是？",
+  "options": [
+   "咬牙忍受困难",
+   "咬人",
+   "吃子弹",
+   "退缩不前"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"bite the bullet\"意为勇敢面对困难或忍受不愉快的事情。",
+  "tags": [
+   "英语",
+   "习语"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0006",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "\"休\"\"明\"\"尘\"都是会意字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"休\"由人木、\"明\"由日月、\"尘\"由小土组成，均为会意字。",
+  "tags": [
+   "汉字",
+   "会意字"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0007",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "世界语是由波兰医生柴门霍夫创造的人工语言。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "柴门霍夫于1887年创造了世界语（Esperanto），旨在成为国际辅助语言。",
+  "tags": [
+   "世界语言",
+   "世界语"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0008",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "提出\"性恶论\"的中国古代哲学家是谁？",
+  "options": [
+   "荀子",
+   "孟子",
+   "告子",
+   "庄子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "荀子主张\"人之性恶，其善者伪也\"，认为人性本恶，需要后天教化。",
+  "tags": [
+   "儒家",
+   "人性论"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0009",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"未经审视的人生不值得过\"是谁的名言？",
+  "options": [
+   "苏格拉底",
+   "柏拉图",
+   "亚里士多德",
+   "伊壁鸠鲁"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "苏格拉底强调自我反省和审视，认为未经审视的人生不值得过。",
+  "tags": [
+   "古希腊",
+   "苏格拉底"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0010",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "心理学中的\"晕轮效应\"是指什么？",
+  "options": [
+   "以偏概全的认知偏差",
+   "记忆遗忘现象",
+   "从众心理",
+   "逆反心理"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "晕轮效应指人们对某人的某个特征产生好感后，会将其推广到其他方面。",
+  "tags": [
+   "心理学",
+   "认知偏差"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0011",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "提出\"需求层次理论\"的心理学家是？",
+  "options": [
+   "马斯洛",
+   "弗洛伊德",
+   "荣格",
+   "皮亚杰"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马斯洛提出需求层次理论，从生理需求到自我实现共五个层次。",
+  "tags": [
+   "心理学",
+   "马斯洛"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0012",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪位哲学家提出了\"理念论\"（理型论）？",
+  "options": [
+   "柏拉图",
+   "亚里士多德",
+   "德谟克利特",
+   "赫拉克利特"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "柏拉图认为现实世界是理念世界的影子，理念才是真正的实在。",
+  "tags": [
+   "古希腊",
+   "柏拉图"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0013",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "弗洛伊德将人格结构分为本我、自我和超我。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "弗洛伊德的人格结构理论将人格分为本我、自我和超我三个部分。",
+  "tags": [
+   "心理学",
+   "弗洛伊德"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0014",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "庄子和老子同属道家学派。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "老子是道家创始人，庄子继承并发展了老子的思想，合称老庄。",
+  "tags": [
+   "道家",
+   "老庄"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0015",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "吴哥窟位于哪个国家？",
+  "options": [
+   "柬埔寨",
+   "泰国",
+   "越南",
+   "缅甸"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "吴哥窟位于柬埔寨暹粒省，是世界上最大的宗教建筑群。",
+  "tags": [
+   "考古",
+   "吴哥窟"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0016",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "庞贝古城因哪种自然灾害被毁灭？",
+  "options": [
+   "火山爆发",
+   "地震",
+   "海啸",
+   "洪水"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "公元79年维苏威火山爆发，将罗马城市庞贝掩埋在火山灰下。",
+  "tags": [
+   "考古",
+   "庞贝"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0017",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "人类首次登月是在哪一年？",
+  "options": [
+   "1969年",
+   "1965年",
+   "1972年",
+   "1958年"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1969年7月20日，阿波罗11号的阿姆斯特朗成为首位踏上月球的人。",
+  "tags": [
+   "太空探索",
+   "登月"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0018",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "马里亚纳海沟最深处大约有多深？",
+  "options": [
+   "约11000米",
+   "约8000米",
+   "约5000米",
+   "约15000米"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马里亚纳海沟最深处挑战者深渊约10935米，是地球已知最深处。",
+  "tags": [
+   "深海",
+   "海沟"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0019",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "巨石阵位于英国境内。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巨石阵位于英格兰威尔特郡，约建于公元前2500年。",
+  "tags": [
+   "考古",
+   "巨石阵"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0020",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "亚特兰蒂斯的存在已被考古学证实。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "亚特兰蒂斯是柏拉图描述的理想国，至今未有确凿考古证据证明其存在。",
+  "tags": [
+   "未解之谜",
+   "亚特兰蒂斯"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0021",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种动物会换毛变色以适应季节？",
+  "options": [
+   "雪兔",
+   "熊猫",
+   "考拉",
+   "河马"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "雪兔夏天毛色为棕色，冬天变为白色以适应雪地环境。",
+  "tags": [
+   "动物适应",
+   "雪兔"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0022",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上飞行速度最快的鸟是？",
+  "options": [
+   "游隼",
+   "雨燕",
+   "军舰鸟",
+   "金雕"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "游隼俯冲时速度可达每小时390公里，是世界上飞行速度最快的鸟。",
+  "tags": [
+   "鸟类",
+   "游隼"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0023",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪种植物被称为沙漠之舟的食物？",
+  "options": [
+   "仙人掌",
+   "椰枣",
+   "梭梭",
+   "胡杨"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "仙人掌是沙漠中骆驼的重要食物和水源。",
+  "tags": [
+   "植物",
+   "仙人掌"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0024",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "蜜蜂的舞蹈主要用来传递什么信息？",
+  "options": [
+   "蜜源方位",
+   "求偶信号",
+   "领地宣示",
+   "危险警告"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蜜蜂通过8字舞和摇摆舞传递蜜源的距离和方向信息。",
+  "tags": [
+   "昆虫",
+   "蜜蜂"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0025",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "考拉每天要睡约20小时。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "考拉因桉树叶营养低且含毒素，需长时间睡眠来消化，每天约睡18-22小时。",
+  "tags": [
+   "动物习性",
+   "考拉"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0026",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "章鱼有三颗心脏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "章鱼有两颗鳃心负责将血液泵入鳃中，一颗主心脏负责向全身供血。",
+  "tags": [
+   "海洋生物",
+   "章鱼"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0027",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "围棋中棋盘上的九个圆点叫什么？",
+  "options": [
+   "星位",
+   "天元",
+   "虎口",
+   "急所"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "围棋棋盘上有九个圆点称为星位，中央的星位又称天元。",
+  "tags": [
+   "围棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0028",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "超级马里奥是哪个公司的标志性角色？",
+  "options": [
+   "任天堂",
+   "世嘉",
+   "索尼",
+   "微软"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马里奥由任天堂的宫本茂设计，是电子游戏史上最知名的角色之一。",
+  "tags": [
+   "电子游戏史",
+   "马里奥"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0029",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "在桥牌中，最大的花色是？",
+  "options": [
+   "黑桃",
+   "红桃",
+   "方块",
+   "梅花"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "桥牌中花色从大到小依次为黑桃、红桃、方块、梅花。",
+  "tags": [
+   "桥牌",
+   "纸牌"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0030",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "俄罗斯方块最早由哪国人发明？",
+  "options": [
+   "苏联",
+   "美国",
+   "日本",
+   "英国"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "俄罗斯方块由苏联程序员阿列克谢帕基特诺夫于1984年发明。",
+  "tags": [
+   "电子游戏史",
+   "俄罗斯方块"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0031",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "围棋中黑棋先行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "围棋中黑棋先行，白棋后行，为补偿先手优势白棋有贴目。",
+  "tags": [
+   "围棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0032",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "桥牌中NT代表无将定约。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "NT即No Trump，表示无将定约，是桥牌中的一种叫品。",
+  "tags": [
+   "桥牌",
+   "纸牌"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0033",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中医的五脏不包括下列哪个？",
+  "options": [
+   "胆",
+   "心",
+   "肝",
+   "脾"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中医五脏为心、肝、脾、肺、肾，胆属于六腑之一。",
+  "tags": [
+   "中医",
+   "五脏六腑"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0034",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "\"破釜沉舟\"和\"背水一战\"都体现了什么精神？",
+  "options": [
+   "置之死地而后生",
+   "中庸之道",
+   "无为而治",
+   "兼爱非攻"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "两个成语都体现了将自己置于绝境以激发斗志、置之死地而后生的精神。",
+  "tags": [
+   "成语",
+   "文化精神"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0035",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中医的望闻问切四诊法由扁鹊总结。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "扁鹊是中医四诊法（望闻问切）的奠基人。",
+  "tags": [
+   "中医",
+   "扁鹊"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0036",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国的二十四节气已被列入世界非物质文化遗产。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "2016年二十四节气被列入联合国教科文组织人类非物质文化遗产名录。",
+  "tags": [
+   "传统文化",
+   "二十四节气"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0037",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "人体最大的内脏器官是？",
+  "options": [
+   "心脏",
+   "肝脏",
+   "肾脏",
+   "肺"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "肝脏是人体最大的内脏器官，成人的肝约1.5公斤，有代谢、解毒、分泌胆汁等500多项功能。",
+  "tags": [
+   "生物",
+   "器官"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0038",
+  "stage": "silver",
+  "category": "science",
+  "type": "single",
+  "difficulty": 2,
+  "question": "提出DNA双螺旋结构模型的两位科学家是？",
+  "options": [
+   "达尔文与孟德尔",
+   "沃森与克里克",
+   "居里夫妇",
+   "鲍林与艾弗里"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "1953年沃森和克里克提出DNA双螺旋结构模型，1962年共享诺贝尔生理学或医学奖。",
+  "tags": [
+   "遗传学",
+   "科学史"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0039",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "人类的DNA与黑猩猩的DNA相似度约为98.8%。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人类和黑猩猩的DNA序列相似度约为98.7%-98.8%，是现存最近的亲戚。",
+  "tags": [
+   "生物",
+   "遗传学"
+  ]
+ },
+ {
+  "id": "q_s8_silver_0040",
+  "stage": "silver",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "蜜蜂的DNA结构是单螺旋的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "所有生物的DNA都是双螺旋结构，蜜蜂也不例外。",
+  "tags": [
+   "生物",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0001",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"江\"字属于哪种造字法？",
+  "options": [
+   "形声",
+   "会意",
+   "象形",
+   "指事"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"江\"字左形（水）右声（工），是典型的形声字。",
+  "tags": [
+   "汉字",
+   "形声字"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0002",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个成语出自《庄子》？",
+  "options": [
+   "庖丁解牛",
+   "刻舟求剑",
+   "守株待兔",
+   "亡羊补牢"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "庖丁解牛出自《庄子养生主》，讲述庖丁技艺高超、顺应自然之道。",
+  "tags": [
+   "成语",
+   "庄子"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0003",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"画蛇添足\"的寓言出自哪部典籍？",
+  "options": [
+   "战国策",
+   "论语",
+   "孟子",
+   "韩非子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"画蛇添足\"出自《战国策齐策》，比喻多此一举反而坏事。",
+  "tags": [
+   "成语",
+   "战国策"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0004",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种语言不属于汉藏语系？",
+  "options": [
+   "日语",
+   "汉语",
+   "藏语",
+   "缅甸语"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "日语通常被归为日本语系或阿尔泰语系争议成员，不属于汉藏语系。",
+  "tags": [
+   "世界语言",
+   "语系"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0005",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "英语习语\"spill the beans\"的意思是？",
+  "options": [
+   "泄露秘密",
+   "撒豆子",
+   "浪费食物",
+   "摔东西"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"spill the beans\"意为泄露秘密或不小心说出不该说的话。",
+  "tags": [
+   "英语",
+   "习语"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0006",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "对联\"海纳百川有容乃大\"的对仗特点主要体现在？",
+  "options": [
+   "词性对仗与意境相承",
+   "押韵相同",
+   "字数不同",
+   "平仄全同"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "对联讲究词性相对、结构一致，此联以海喻胸怀，意境与结构兼备。",
+  "tags": [
+   "对联",
+   "修辞"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0007",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个字是指事字？",
+  "options": [
+   "上",
+   "休",
+   "明",
+   "日"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"上\"字用指示性符号表示方位，是指事字的典型代表。",
+  "tags": [
+   "汉字",
+   "指事字"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0008",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "甲骨文最早发现于哪个朝代的遗址？",
+  "options": [
+   "商代",
+   "周代",
+   "汉代",
+   "唐代"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "甲骨文主要出土于商代晚期都城遗址殷墟，是已知最早的成熟汉字。",
+  "tags": [
+   "汉字",
+   "甲骨文"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0009",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是形声字？",
+  "options": [
+   "河",
+   "湖",
+   "沐",
+   "本"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"河\"\"湖\"\"沐\"均为形声字，\"本\"是指事字，在\"木\"下部加指示符号表示根部。",
+  "tags": [
+   "汉字",
+   "形声字"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0010",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些成语出自三国历史或《三国演义》？",
+  "options": [
+   "三顾茅庐",
+   "草船借箭",
+   "画饼充饥",
+   "负荆请罪"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "三顾茅庐、草船借箭、画饼充饥均与三国相关，负荆请罪出自战国时期廉颇蔺相如故事。",
+  "tags": [
+   "成语",
+   "三国"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0011",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "小篆是秦始皇统一六国后推行的标准字体。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "秦始皇统一六国后推行书同文政策，以小篆为标准文字。",
+  "tags": [
+   "汉字",
+   "小篆"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0012",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种逻辑谬误属于\"人身攻击\"（Ad Hominem）？",
+  "options": [
+   "因反对者的人品而否定其观点",
+   "以多数人的看法为真",
+   "歪曲对方论点再加以反驳",
+   "从个别推出一般"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人身攻击指不针对论点本身而攻击提出者的人格或背景。",
+  "tags": [
+   "逻辑",
+   "逻辑谬误"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0013",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"证实偏差\"（Confirmation Bias）是指？",
+  "options": [
+   "倾向于寻找支持自己已有观点的信息",
+   "记忆时只记住最新信息",
+   "过高估计自己的能力",
+   "低估完成任务的时间"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "证实偏差指人们倾向于寻找、解释和记住支持自己已有观点的信息。",
+  "tags": [
+   "心理学",
+   "认知偏差"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0014",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "提出\"白马非马\"论辩的是谁？",
+  "options": [
+   "公孙龙",
+   "惠施",
+   "墨子",
+   "庄子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "公孙龙是名家代表人物，提出白马非马的命题，探讨名实关系。",
+  "tags": [
+   "名家",
+   "公孙龙"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0015",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "康德的三大批判不包括下列哪部？",
+  "options": [
+   "纯粹理性批判",
+   "判断力批判",
+   "实践理性批判",
+   "精神现象学"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "康德三大批判为纯粹理性批判、实践理性批判和判断力批判。《精神现象学》是黑格尔的著作。",
+  "tags": [
+   "德国古典哲学",
+   "康德"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0016",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "提出\"俄狄浦斯情结\"的心理学家是？",
+  "options": [
+   "弗洛伊德",
+   "荣格",
+   "阿德勒",
+   "埃里克森"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "弗洛伊德提出俄狄浦斯情结，指儿童对异性父母的依恋和对同性父母的嫉妒。",
+  "tags": [
+   "心理学",
+   "弗洛伊德"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0017",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪位哲学家提出了\"存在先于本质\"？",
+  "options": [
+   "萨特",
+   "加缪",
+   "海德格尔",
+   "尼采"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "萨特是存在主义代表人物，提出存在先于本质，人首先存在然后自己定义自己。",
+  "tags": [
+   "存在主义",
+   "萨特"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0018",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "\"达克效应\"描述的是？",
+  "options": [
+   "能力低的人倾向于高估自己的水平",
+   "人们更愿意帮助有魅力的人",
+   "群体决策比个人更保守",
+   "先入为主影响后续判断"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "达克效应指能力较低的人往往高估自己的能力水平。",
+  "tags": [
+   "心理学",
+   "认知偏差"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0019",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "提出\"天人合一\"思想的古代哲学家是？",
+  "options": [
+   "董仲舒",
+   "韩非子",
+   "墨子",
+   "公孙龙"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "汉代董仲舒提出\"天人感应\"\"天人合一\"思想，将天意与人事联系起来。",
+  "tags": [
+   "儒家",
+   "天人合一"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0020",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于认知偏差？",
+  "options": [
+   "锚定效应",
+   "幸存者偏差",
+   "沉没成本谬误",
+   "帕累托最优"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "锚定效应、幸存者偏差和沉没成本谬误均为认知偏差，帕累托最优是经济学概念。",
+  "tags": [
+   "心理学",
+   "认知偏差"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0021",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些哲学家属于存在主义流派？",
+  "options": [
+   "萨特",
+   "加缪",
+   "海德格尔",
+   "罗素"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "萨特、加缪、海德格尔均与存在主义密切相关，罗素属于分析哲学。",
+  "tags": [
+   "存在主义",
+   "哲学家"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0022",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "\"稻草人谬误\"是指歪曲对方论点后再加以反驳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "稻草人谬误指故意歪曲或简化对方论点，使其容易反驳。",
+  "tags": [
+   "逻辑",
+   "逻辑谬误"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0023",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "三星堆遗址位于中国哪个省？",
+  "options": [
+   "四川",
+   "陕西",
+   "河南",
+   "湖北"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "三星堆遗址位于四川省广汉市，是古蜀文明的重要遗存。",
+  "tags": [
+   "考古",
+   "三星堆"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0024",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "罗塞塔石碑上刻有几种文字？",
+  "options": [
+   "三种",
+   "两种",
+   "四种",
+   "一种"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "罗塞塔石碑上刻有古埃及象形文字、世俗体文字和古希腊文三种文字。",
+  "tags": [
+   "考古",
+   "罗塞塔石碑"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0025",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "第一个到达南极点的人是？",
+  "options": [
+   "阿蒙森",
+   "斯科特",
+   "沙克尔顿",
+   "库克"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "挪威探险家阿蒙森于1911年12月14日率先抵达南极点。",
+  "tags": [
+   "探险",
+   "南极"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0026",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "死海古卷发现于哪个地区？",
+  "options": [
+   "约旦河西岸",
+   "埃及",
+   "伊拉克",
+   "土耳其"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "死海古卷1947年发现于死海西北岸的库姆兰洞穴，位于今约旦河西岸地区。",
+  "tags": [
+   "考古",
+   "死海古卷"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0027",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "泰坦尼克号沉没于哪个大洋？",
+  "options": [
+   "大西洋",
+   "太平洋",
+   "印度洋",
+   "北冰洋"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "泰坦尼克号于1912年在大西洋撞冰山后沉没。",
+  "tags": [
+   "探险",
+   "海难"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0028",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "纳斯卡线条位于哪个国家？",
+  "options": [
+   "秘鲁",
+   "智利",
+   "墨西哥",
+   "玻利维亚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "纳斯卡线条位于秘鲁纳斯卡沙漠，是巨大的地面图形，成因仍存争议。",
+  "tags": [
+   "未解之谜",
+   "纳斯卡线条"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0029",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "丝绸之路上的楼兰古国位于今哪个地区？",
+  "options": [
+   "新疆",
+   "甘肃",
+   "青海",
+   "内蒙古"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "楼兰古国位于今新疆罗布泊西北岸，是丝绸之路上的重要节点。",
+  "tags": [
+   "考古",
+   "楼兰"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0030",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是著名的未解之谜或考古发现？",
+  "options": [
+   "复活节岛石像",
+   "纳斯卡线条",
+   "百慕大三角",
+   "万有引力定律"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "复活节岛石像、纳斯卡线条、百慕大三角均为著名未解之谜，万有引力定律是科学定律。",
+  "tags": [
+   "未解之谜",
+   "考古"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0031",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些探险家到达过极地？",
+  "options": [
+   "阿蒙森",
+   "斯科特",
+   "沙克尔顿",
+   "麦哲伦"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "阿蒙森和斯科特到达过南极点，沙克尔顿多次南极探险，麦哲伦完成环球航行但未到极地。",
+  "tags": [
+   "探险",
+   "极地探索"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0032",
+  "stage": "gold",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "敦煌莫高窟的藏经洞是在20世纪初被发现的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1900年道士王圆箓在莫高窟发现藏经洞，内藏大量古代文献和艺术品。",
+  "tags": [
+   "考古",
+   "敦煌"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0033",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种动物属于有袋类？",
+  "options": [
+   "袋鼠",
+   "企鹅",
+   "海豚",
+   "蝙蝠"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "袋鼠是有袋类哺乳动物，幼崽在育儿袋中发育。",
+  "tags": [
+   "珍稀动物",
+   "有袋类"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0034",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上最大的花是？",
+  "options": [
+   "大王花",
+   "向日葵",
+   "牡丹",
+   "荷花"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "大王花直径可达1米以上，是世界上最大的花，寄生在热带雨林中。",
+  "tags": [
+   "植物之最",
+   "大王花"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0035",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种昆虫可以举起自身体重50倍以上的物体？",
+  "options": [
+   "蚂蚁",
+   "蝴蝶",
+   "蜻蜓",
+   "蚊子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蚂蚁可以举起自身体重50倍以上的物体，是动物界的大力士。",
+  "tags": [
+   "昆虫",
+   "蚂蚁"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0036",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种树被称为活化石？",
+  "options": [
+   "银杏",
+   "松树",
+   "榕树",
+   "白桦"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "银杏出现于约2亿年前，与同时代植物大多灭绝，被称为植物活化石。",
+  "tags": [
+   "植物",
+   "银杏"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0037",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "猎豹的最高奔跑速度约为？",
+  "options": [
+   "每小时110公里",
+   "每小时60公里",
+   "每小时40公里",
+   "每小时200公里"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "猎豹短距离最高时速可达110-120公里，是陆地上奔跑最快的动物。",
+  "tags": [
+   "动物之最",
+   "猎豹"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0038",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种动物有回声定位能力？",
+  "options": [
+   "蝙蝠",
+   "鹰",
+   "蛇",
+   "青蛙"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蝙蝠利用回声定位来导航和捕食，发出超声波并接收回声。",
+  "tags": [
+   "动物",
+   "蝙蝠"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0039",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪条河流是世界第一长河？",
+  "options": [
+   "亚马逊河",
+   "长江",
+   "尼罗河",
+   "密西西比河"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "尼罗河全长约6650公里，传统上被视为世界第一长河，自南向北纵贯非洲东北部注入地中海。",
+  "tags": [
+   "河流",
+   "地理之最"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0040",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些动物属于猫科？",
+  "options": [
+   "老虎",
+   "猎豹",
+   "狮子",
+   "狼"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "老虎、猎豹、狮子均为猫科动物，狼属于犬科。",
+  "tags": [
+   "动物分类",
+   "猫科"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0041",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是昆虫的特征？",
+  "options": [
+   "身体分头胸腹三部分",
+   "有三对足",
+   "有外骨骼",
+   "有四对足"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "昆虫特征为身体分头胸腹三部分、三对足、有外骨骼。四对足是蜘蛛的特征。",
+  "tags": [
+   "昆虫",
+   "动物分类"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0042",
+  "stage": "gold",
+  "category": "science",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "变色龙改变颜色主要是为了伪装。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "变色龙变色主要用于调节体温和社交沟通，伪装只是次要功能。",
+  "tags": [
+   "动物",
+   "变色龙"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0043",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国象棋棋盘上有几条横线？",
+  "options": [
+   "10条",
+   "9条",
+   "8条",
+   "11条"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国象棋棋盘有10条横线、9条竖线，形成楚河汉界。",
+  "tags": [
+   "象棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0044",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "Dota 2的国际邀请赛简称是？",
+  "options": [
+   "TI",
+   "ESL",
+   "IEM",
+   "WCG"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Dota 2国际邀请赛简称TI，是奖金最高的电竞赛事之一。",
+  "tags": [
+   "电竞",
+   "Dota2"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0045",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "卡坦岛的玩家人数通常是？",
+  "options": [
+   "3-4人",
+   "2人",
+   "1-2人",
+   "6-8人"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "卡坦岛标准版支持3-4人，扩展后可支持5-6人。",
+  "tags": [
+   "桌游",
+   "卡坦岛"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0046",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个种族不在星际争霸的可选种族中？",
+  "options": [
+   "亡灵族",
+   "人族",
+   "虫族",
+   "神族"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "星际争霸可选种族为人族、虫族、神族。亡灵族是魔兽争霸中的种族。",
+  "tags": [
+   "电竞",
+   "星际争霸"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0047",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "五子棋中正规规则下先手方有什么特点？",
+  "options": [
+   "有明显优势需限制",
+   "无优势",
+   "后手有优势",
+   "完全平衡"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五子棋先手方有较大优势，正规比赛需用禁手等规则来限制先手。",
+  "tags": [
+   "五子棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0048",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个游戏不是任天堂开发的？",
+  "options": [
+   "最后生还者",
+   "超级马里奥",
+   "塞尔达传说",
+   "动物森友会"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "最后生还者由顽皮狗开发，属于索尼旗下，其余均为任天堂出品。",
+  "tags": [
+   "电子游戏史",
+   "任天堂"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0049",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于经典桌游？",
+  "options": [
+   "卡坦岛",
+   "卡卡颂",
+   "狼人杀",
+   "俄罗斯方块"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "卡坦岛、卡卡颂、狼人杀均为桌游，俄罗斯方块是电子游戏。",
+  "tags": [
+   "桌游",
+   "经典桌游"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0050",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些游戏属于MOBA类型？",
+  "options": [
+   "英雄联盟",
+   "Dota 2",
+   "王者荣耀",
+   "我的世界"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "英雄联盟、Dota 2、王者荣耀均为MOBA类型，我的世界是沙盒游戏。",
+  "tags": [
+   "电竞",
+   "MOBA"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0051",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "中国象棋中帅和将不能在同一直线上面对面。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国象棋中有飞将规则，帅将不能在同一直线上无遮挡地相对。",
+  "tags": [
+   "象棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0052",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "围棋中劫材是用于打劫时找劫的材料。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "围棋中打劫时需要先找劫材才能提回劫。",
+  "tags": [
+   "围棋",
+   "棋类"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0053",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪部不是\"四书\"之一？",
+  "options": [
+   "道德经",
+   "大学",
+   "中庸",
+   "论语"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "四书为大学、中庸、论语、孟子。道德经属于道家经典。",
+  "tags": [
+   "儒家",
+   "四书"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0054",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中医\"望诊\"主要观察什么？",
+  "options": [
+   "面色舌象等外在表现",
+   "脉搏",
+   "声音",
+   "询问病史"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "望诊是通过观察患者面色、舌象、形态等外在表现来诊察病情。",
+  "tags": [
+   "中医",
+   "四诊"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0055",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "汉字\"风水\"一词最早与什么有关？",
+  "options": [
+   "相地术即选择居所环境",
+   "预测命运",
+   "选择吉日",
+   "看相算命"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "风水本指相地之术，即观察地理环境选择居所和墓址的方法。",
+  "tags": [
+   "传统文化",
+   "风水"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0056",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些属于\"五经\"？",
+  "options": [
+   "诗经",
+   "尚书",
+   "礼记",
+   "楚辞"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "五经为诗、书、礼、易、春秋。楚辞不属于五经。",
+  "tags": [
+   "儒家",
+   "五经"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0057",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "中医的经络学说已被现代解剖学完全证实其物理结构。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "经络的物理结构至今未被现代解剖学完全证实，其机制仍在研究中。",
+  "tags": [
+   "中医",
+   "经络"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0058",
+  "stage": "gold",
+  "category": "science",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪种元素在人体中含量最高？",
+  "options": [
+   "氧",
+   "碳",
+   "氢",
+   "氮"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "氧约占人体质量的65%，是人体含量最高的元素，主要以水的形式存在。",
+  "tags": [
+   "化学",
+   "人体元素"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0059",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是天文学中的天体类型？",
+  "options": [
+   "恒星",
+   "行星",
+   "星云",
+   "原子"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "恒星、行星、星云均为天文学中的天体类型，原子是物质的基本粒子非天体。",
+  "tags": [
+   "天文学",
+   "天体"
+  ]
+ },
+ {
+  "id": "q_s8_gold_0060",
+  "stage": "gold",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "下列哪些是人体骨骼系统中的骨头部位？",
+  "options": [
+   "颅骨",
+   "脊椎",
+   "股骨",
+   "心肌"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "颅骨、脊椎、股骨均为人体骨骼，心肌属于肌肉组织不是骨骼。",
+  "tags": [
+   "人体科学",
+   "骨骼"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0001",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在古汉语中\"走\"的意思相当于现代汉语的什么？",
+  "options": [
+   "跑",
+   "步行",
+   "跳跃",
+   "蹲下"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "古汉语中\"走\"意为跑，如\"夸父逐日\"中\"走\"即奔跑之意。",
+  "tags": [
+   "古汉语",
+   "词义演变"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0002",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个成语中的\"兵\"意思是\"兵器\"而非\"士兵\"？",
+  "options": [
+   "短兵相接",
+   "兵力雄厚",
+   "招兵买马",
+   "兵败如山"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"短兵相接\"中\"兵\"指兵器，意为近距离用兵器交战。",
+  "tags": [
+   "成语",
+   "词义辨析"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0003",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "英语习语\"the whole nine yards\"的来源最可能与什么有关？",
+  "options": [
+   "二战机枪弹链长度",
+   "足球场长度",
+   "布匹计量",
+   "航海距离"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "该习语来源有多种说法，最流行的说法与二战战斗机机枪弹链长度有关。",
+  "tags": [
+   "英语",
+   "习语来源"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0004",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种文字是最古老的成熟文字系统之一？",
+  "options": [
+   "楔形文字",
+   "拉丁字母",
+   "假名",
+   "谚文"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "楔形文字由苏美尔人约公元前3200年创造，是最古老的成熟文字之一。",
+  "tags": [
+   "世界语言",
+   "古文字"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0005",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"守株待兔\"中的\"株\"指的是什么？",
+  "options": [
+   "树桩",
+   "草丛",
+   "石头",
+   "网"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"株\"指露出地面的树桩，农夫在树桩旁等待兔子撞死。",
+  "tags": [
+   "成语",
+   "字义"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0006",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种语言使用人数最少的官方语言是？",
+  "options": [
+   "拉丁语",
+   "世界语",
+   "世界语非官方",
+   "梵语"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "拉丁语是梵蒂冈的官方语言之一但日常使用人数极少，主要限于宗教和学术领域。",
+  "tags": [
+   "世界语言",
+   "拉丁语"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0007",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"叶公好龙\"中叶公真正喜欢的是什么？",
+  "options": [
+   "龙的画像和概念而非真龙",
+   "真正的龙",
+   "龙肉",
+   "龙珠"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "叶公喜欢的只是龙的形象和概念，当真龙出现时反而害怕逃跑。",
+  "tags": [
+   "成语",
+   "寓言"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0008",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"塞翁失马\"故事所体现的哲学思想是？",
+  "options": [
+   "祸福相依",
+   "因果报应",
+   "天命难违",
+   "人定胜天"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "塞翁失马焉知非福，体现祸福相依、辩证转化的道家思想。",
+  "tags": [
+   "成语",
+   "哲学思想"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0009",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "灯谜\"半部春秋\"打一字，谜底是？",
+  "options": [
+   "秦",
+   "秋",
+   "春",
+   "祥"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"春\"字上半部和\"秋\"字下半部合起来为\"秦\"字。",
+  "tags": [
+   "灯谜",
+   "汉字"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0010",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些汉字属于象形字？",
+  "options": [
+   "山",
+   "水",
+   "日",
+   "休"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"山\"\"水\"\"日\"都是象形字，\"休\"是会意字。",
+  "tags": [
+   "汉字",
+   "象形字"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0011",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些成语出自《论语》？",
+  "options": [
+   "温故知新",
+   "见义勇为",
+   "不耻下问",
+   "刻舟求剑"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "温故知新、见义勇为、不耻下问均出自《论语》，刻舟求剑出自《吕氏春秋》。",
+  "tags": [
+   "成语",
+   "论语"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0012",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些语言属于罗曼语族（拉丁语后代）？",
+  "options": [
+   "法语",
+   "西班牙语",
+   "意大利语",
+   "德语"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "法语、西班牙语、意大利语均由拉丁语演变而来属罗曼语族，德语属日耳曼语族。",
+  "tags": [
+   "世界语言",
+   "罗曼语族"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0013",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "尼采提出的\"超人\"概念是指什么？",
+  "options": [
+   "超越传统道德创造价值的强者",
+   "有超能力的人",
+   "身体强壮的人",
+   "统治世界的人"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "尼采的超人指能够超越传统道德束缚、自我创造价值的人，是理想人格。",
+  "tags": [
+   "尼采",
+   "超人哲学"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0014",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"巴甫洛夫的狗\"实验说明了什么心理学现象？",
+  "options": [
+   "经典条件反射",
+   "操作性条件反射",
+   "社会学习",
+   "认知失调"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巴甫洛夫通过狗的唾液实验发现了经典条件反射。",
+  "tags": [
+   "心理学",
+   "条件反射"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0015",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种逻辑谬误是\"诉诸权威\"？",
+  "options": [
+   "因专家这么说所以为真",
+   "因多数人认同所以为真",
+   "因无法证伪所以为真",
+   "因对方无知所以观点错误"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "诉诸权威指仅因权威人士的说法就认为某观点正确，不考虑证据本身。",
+  "tags": [
+   "逻辑",
+   "逻辑谬误"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0016",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "提出\"集体无意识\"概念的心理学家是？",
+  "options": [
+   "荣格",
+   "弗洛伊德",
+   "阿德勒",
+   "马斯洛"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "荣格提出集体无意识概念，认为人类共享某些原型和深层心理结构。",
+  "tags": [
+   "心理学",
+   "荣格"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0017",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "王阳明\"心学\"的核心命题是？",
+  "options": [
+   "致良知",
+   "格物致知",
+   "知行分离",
+   "存天理灭人欲"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "王阳明提出\"致良知\"，认为良知即天理，强调知行合一。",
+  "tags": [
+   "心学",
+   "王阳明"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0018",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"旁观者效应\"在心理学中是指？",
+  "options": [
+   "在场人数越多个人施助可能性越低",
+   "旁观者记忆力更好",
+   "人在被观察时表现更好",
+   "群体使人更慷慨"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "旁观者效应指在紧急事件中，在场人数越多每个人施助的可能性越低。",
+  "tags": [
+   "心理学",
+   "旁观者效应"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0019",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪位是斯多葛学派的代表哲学家？",
+  "options": [
+   "马可奥勒留",
+   "伊壁鸠鲁",
+   "柏拉图",
+   "德谟克利特"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马可奥勒留是罗马皇帝兼斯多葛学派哲学家，著有《沉思录》。",
+  "tags": [
+   "斯多葛",
+   "马可奥勒留"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0020",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "\"自利偏差\"表现为？",
+  "options": [
+   "将成功归因于自己失败归因于外部",
+   "总是低估自己",
+   "高估他人能力",
+   "忽视负面反馈"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "自利偏差指人们倾向于将成功归因于内部因素，将失败归因于外部因素。",
+  "tags": [
+   "心理学",
+   "认知偏差"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0021",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "提出\"范式转换\"概念的哲学家是？",
+  "options": [
+   "库恩",
+   "波普尔",
+   "拉卡托斯",
+   "费耶阿本德"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "托马斯库恩在《科学革命的结构》中提出范式转换理论。",
+  "tags": [
+   "科学哲学",
+   "库恩"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0022",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于逻辑谬误？",
+  "options": [
+   "诉诸情感",
+   "滑坡谬误",
+   "虚假两难",
+   "归纳推理"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "诉诸情感、滑坡谬误、虚假两难均为逻辑谬误，归纳推理是合理的推理方法。",
+  "tags": [
+   "逻辑",
+   "逻辑谬误"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0023",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是弗洛伊德提出的心理防御机制？",
+  "options": [
+   "压抑",
+   "投射",
+   "合理化",
+   "条件反射"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "压抑、投射、合理化均为弗洛伊德提出的心理防御机制，条件反射属于巴甫洛夫的理论。",
+  "tags": [
+   "心理学",
+   "防御机制"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0024",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些哲学家属于启蒙运动时期？",
+  "options": [
+   "康德",
+   "卢梭",
+   "伏尔泰",
+   "亚里士多德"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "康德、卢梭、伏尔泰均为启蒙运动时期哲学家，亚里士多德属于古希腊时期。",
+  "tags": [
+   "启蒙运动",
+   "哲学家"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0025",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些遗迹属于古蜀文明？",
+  "options": [
+   "三星堆",
+   "金沙遗址",
+   "殷墟",
+   "秦始皇陵"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "三星堆和金沙遗址都是古蜀文明遗存（四川）；殷墟是商代晚期都城（河南安阳），秦陵是秦代（陕西）。",
+  "tags": [
+   "考古",
+   "古蜀文明"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0026",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "古代世界七大奇迹中唯一现存的是？",
+  "options": [
+   "吉萨大金字塔",
+   "空中花园",
+   "亚历山大灯塔",
+   "宙斯神像"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "吉萨大金字塔是古代世界七大奇迹中唯一基本完好保存至今的建筑。",
+  "tags": [
+   "考古",
+   "世界奇迹"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0027",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "殷墟出土的甲骨文主要记录了什么内容？",
+  "options": [
+   "占卜祭祀",
+   "法律条文",
+   "诗歌文学",
+   "天文历法"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "甲骨文主要记录商王室占卜、祭祀等活动。",
+  "tags": [
+   "考古",
+   "甲骨文"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0028",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "特洛伊古城遗址由谁发掘？",
+  "options": [
+   "谢里曼",
+   "卡特",
+   "伊文斯",
+   "伍利"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "德国商人谢里曼于1870年代在土耳其发掘出特洛伊古城遗址。",
+  "tags": [
+   "考古",
+   "特洛伊"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0029",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "印加帝国的\"空中之城\"马丘比丘位于哪个国家？",
+  "options": [
+   "秘鲁",
+   "玻利维亚",
+   "智利",
+   "墨西哥"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马丘比丘建于15世纪印加帝国时期，坐落于秘鲁安第斯山脉，是著名的世界遗产。",
+  "tags": [
+   "世界遗产",
+   "印加"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0030",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "丝绸之路的起点是中国哪个城市？",
+  "options": [
+   "长安（西安）",
+   "洛阳",
+   "敦煌",
+   "兰州"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "丝绸之路以汉唐都城长安为起点，经河西走廊通往中亚和欧洲。",
+  "tags": [
+   "考古",
+   "丝绸之路"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0031",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "弗洛勒斯人化石发现于哪个国家？",
+  "options": [
+   "印度尼西亚",
+   "中国",
+   "菲律宾",
+   "澳大利亚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "弗洛勒斯人化石2003年发现于印尼弗洛勒斯岛，被称为hobbit人。",
+  "tags": [
+   "考古",
+   "人类演化"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0032",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是世界著名的考古遗址？",
+  "options": [
+   "特洛伊",
+   "庞贝",
+   "吴哥窟",
+   "尼斯湖"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "特洛伊、庞贝、吴哥窟均为考古遗址，尼斯湖以水怪传说闻名非考古遗址。",
+  "tags": [
+   "考古",
+   "遗址"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0033",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些与古埃及文明有关？",
+  "options": [
+   "金字塔",
+   "象形文字",
+   "木乃伊",
+   "楔形文字"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "金字塔、象形文字、木乃伊均与古埃及有关，楔形文字属于苏美尔文明。",
+  "tags": [
+   "考古",
+   "古埃及"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0034",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是深海未解之谜或深海探索相关？",
+  "options": [
+   "马里亚纳海沟",
+   "百慕大三角",
+   "深海热泉生物群落",
+   "撒哈拉沙漠"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "马里亚纳海沟、百慕大三角、深海热泉生物群落均与深海相关，撒哈拉沙漠是陆地沙漠。",
+  "tags": [
+   "深海",
+   "未解之谜"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0035",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种动物能够再生失去的肢体？",
+  "options": [
+   "蝾螈",
+   "鹰",
+   "蛇",
+   "猫"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蝾螈具有强大的再生能力，可以再生失去的四肢、尾巴甚至部分心脏。",
+  "tags": [
+   "动物",
+   "再生能力"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0036",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种植物可以捕食昆虫？",
+  "options": [
+   "捕蝇草",
+   "仙人掌",
+   "向日葵",
+   "松树"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "捕蝇草是著名的食虫植物，叶片可快速闭合捕捉昆虫。",
+  "tags": [
+   "植物",
+   "食虫植物"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0037",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种鱼能产生强电击？",
+  "options": [
+   "电鳗",
+   "鲨鱼",
+   "金枪鱼",
+   "三文鱼"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "电鳗可产生高达600伏特的电压，用于捕猎和自卫。",
+  "tags": [
+   "海洋生物",
+   "电鳗"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0038",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "世界上寿命最长的动物之一是？",
+  "options": [
+   "格陵兰鲨",
+   "老鼠",
+   "蝴蝶",
+   "蜉蝣"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "格陵兰鲨寿命可达400年以上，是已知最长寿的脊椎动物。",
+  "tags": [
+   "动物之最",
+   "格陵兰鲨"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0039",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种树的树龄可达数千年？",
+  "options": [
+   "红杉",
+   "白桦",
+   "樱花",
+   "柳树"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "红杉树可活数千年，加州的红杉树有的树龄超过3000年。",
+  "tags": [
+   "植物之最",
+   "红杉"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0040",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种昆虫具有完全变态发育？",
+  "options": [
+   "蝴蝶",
+   "蝗虫",
+   "蜻蜓",
+   "螳螂"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蝴蝶经历卵、幼虫、蛹、成虫四个阶段，属于完全变态发育。",
+  "tags": [
+   "昆虫",
+   "变态发育"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0041",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种鸟不会飞？",
+  "options": [
+   "企鹅",
+   "麻雀",
+   "燕子",
+   "鸽子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "企鹅的翅膀演化为鳍状肢，适应游泳而非飞行。",
+  "tags": [
+   "鸟类",
+   "企鹅"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0042",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种动物有独特的指纹与人类相似？",
+  "options": [
+   "考拉",
+   "猫",
+   "狗",
+   "马"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "考拉的指纹与人类指纹非常相似，甚至在法医学上难以区分。",
+  "tags": [
+   "动物",
+   "考拉"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0043",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些动物属于濒危物种？",
+  "options": [
+   "大熊猫",
+   "雪豹",
+   "东北虎",
+   "家猫"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "大熊猫、雪豹、东北虎均为濒危或易危物种，家猫不属于濒危物种。",
+  "tags": [
+   "珍稀动物",
+   "濒危物种"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0044",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是海洋哺乳动物？",
+  "options": [
+   "鲸鱼",
+   "海豚",
+   "海豹",
+   "鲨鱼"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "鲸鱼、海豚、海豹均为海洋哺乳动物，鲨鱼属于鱼类。",
+  "tags": [
+   "海洋生物",
+   "哺乳动物"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0045",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些植物属于裸子植物？",
+  "options": [
+   "松树",
+   "银杏",
+   "苏铁",
+   "向日葵"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "松树、银杏、苏铁均为裸子植物，向日葵属于被子植物。",
+  "tags": [
+   "植物",
+   "裸子植物"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0046",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "围棋中术语目指的是什么？",
+  "options": [
+   "围住的空点",
+   "棋子数量",
+   "被吃子数",
+   "棋盘位置"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "围棋中目指一方围住的空交叉点，是计算胜负的基本单位。",
+  "tags": [
+   "围棋",
+   "术语"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0047",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "国际象棋中王车易位需要满足什么条件？",
+  "options": [
+   "王和车均未移动过且之间无子",
+   "王被将军",
+   "车已被攻击",
+   "王在棋盘边缘"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "王车易位要求王和车均未移动过、之间无棋子、王不经过被攻击的格子。",
+  "tags": [
+   "国际象棋",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0048",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪款游戏是开放世界RPG？",
+  "options": [
+   "塞尔达传说旷野之息",
+   "俄罗斯方块",
+   "宝可梦GO",
+   "FIFA"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "塞尔达传说旷野之息是典型的开放世界RPG，拥有广阔的探索空间。",
+  "tags": [
+   "电子游戏",
+   "开放世界"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0049",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "在桥牌中叫牌1NT表示什么？",
+  "options": [
+   "1NT表示无将定约且大牌点约15-17",
+   "加倍对手",
+   "不叫",
+   "1NT表示无将且点力任意"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "桥牌中1NT是无将开叫，标准表示15-17大牌点。",
+  "tags": [
+   "桥牌",
+   "叫牌"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0050",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是卡坦岛中的资源？",
+  "options": [
+   "钻石",
+   "木材",
+   "砖块",
+   "小麦"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "卡坦岛的资源有木材、砖块、小麦、矿石、羊毛，没有钻石。",
+  "tags": [
+   "桌游",
+   "卡坦岛"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0051",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "英雄联盟比赛中的召唤师技能闪现的作用是？",
+  "options": [
+   "短距离瞬移",
+   "增加攻击力",
+   "回复生命",
+   "隐身"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "闪现是英雄联盟中最常用的召唤师技能，可以短距离瞬移。",
+  "tags": [
+   "电竞",
+   "英雄联盟"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0052",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个游戏系列以魂系难度著称？",
+  "options": [
+   "黑暗之魂",
+   "动物森友会",
+   "模拟人生",
+   "开心消消乐"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黑暗之魂系列以高难度和挑战性著称，开创了魂系游戏类型。",
+  "tags": [
+   "电子游戏",
+   "魂系"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0053",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是传统中国象棋的棋子？",
+  "options": [
+   "宰相",
+   "帅",
+   "车",
+   "马"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国象棋棋子为帅(将)、仕(士)、相(象)、车、马、炮、兵(卒)，没有宰相。",
+  "tags": [
+   "象棋",
+   "棋子"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0054",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是国际象棋中的棋子？",
+  "options": [
+   "主教",
+   "骑士",
+   "城堡",
+   "飞行员"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "国际象棋棋子为王、后、主教、骑士、城堡（车）、兵。飞行员不是。",
+  "tags": [
+   "国际象棋",
+   "棋子"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0055",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是常见的电竞游戏类型？",
+  "options": [
+   "MOBA",
+   "FPS",
+   "RTS",
+   "模拟经营"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "MOBA、FPS、RTS均为常见电竞类型。",
+  "tags": [
+   "电竞",
+   "游戏类型"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0056",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国象棋的棋子？",
+  "options": [
+   "车",
+   "马",
+   "炮",
+   "后"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中国象棋棋子有车、马、炮等，后是国际象棋棋子。",
+  "tags": [
+   "象棋",
+   "棋子"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0057",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中医五行中水对应哪个脏？",
+  "options": [
+   "肾",
+   "心",
+   "肝",
+   "脾"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中医五行理论中水对应肾，火对应心，木对应肝，土对应脾，金对应肺。",
+  "tags": [
+   "中医",
+   "五行"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0058",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是中国传统二十四节气中的节气？",
+  "options": [
+   "重阳",
+   "立春",
+   "惊蛰",
+   "芒种"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "重阳是传统节日但不是二十四节气之一。",
+  "tags": [
+   "传统文化",
+   "节气"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0059",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国古代三从四德中的四德不包括下列哪项？",
+  "options": [
+   "武功",
+   "妇德",
+   "妇言",
+   "妇容"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "四德为妇德、妇言、妇容、妇功。武功不在其中。",
+  "tags": [
+   "传统文化",
+   "三从四德"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0060",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪部不是中国古代四大名著？",
+  "options": [
+   "聊斋志异",
+   "红楼梦",
+   "西游记",
+   "三国演义"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "四大名著为红楼梦、西游记、三国演义、水浒传。聊斋志异不在其中。",
+  "tags": [
+   "传统文化",
+   "四大名著"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0061",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些属于中国古代四大名著？",
+  "options": [
+   "水浒传",
+   "红楼梦",
+   "西游记",
+   "封神演义"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "四大名著为水浒传、红楼梦、西游记、三国演义。封神演义不在其中。",
+  "tags": [
+   "传统文化",
+   "四大名著"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0062",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中医的四诊方法？",
+  "options": [
+   "望",
+   "闻",
+   "问",
+   "切"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中医四诊为望、闻、问、切，四种方法均属于中医诊断方法。",
+  "tags": [
+   "中医",
+   "四诊"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0063",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个不是恒星的演化阶段？",
+  "options": [
+   "星云阶段",
+   "白矮星阶段",
+   "红巨星阶段",
+   "黑矮星阶段"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "恒星演化经历主序星、红巨星、白矮星、黑矮星等阶段，星云是恒星形成的物质而非演化阶段。",
+  "tags": [
+   "天文学",
+   "恒星演化"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0064",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种物质不是由碳元素构成的？",
+  "options": [
+   "食盐",
+   "钻石",
+   "石墨",
+   "煤炭"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "钻石、石墨、煤炭均由碳元素组成，食盐（氯化钠）由钠和氯组成。",
+  "tags": [
+   "化学",
+   "碳元素"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0065",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪种疫苗是减毒活疫苗？",
+  "options": [
+   "天花疫苗",
+   "破伤风疫苗",
+   "白喉疫苗",
+   "乙肝疫苗"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "天花疫苗是经典的减毒活疫苗，利用牛痘病毒提供对天花的免疫。",
+  "tags": [
+   "医学",
+   "疫苗"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0066",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "人体最大的腺体是？",
+  "options": [
+   "肝脏",
+   "甲状腺",
+   "胰腺",
+   "唾液腺"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "肝脏是人体最大的腺体器官，承担代谢、解毒、分泌胆汁等功能。",
+  "tags": [
+   "人体科学",
+   "肝脏"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0067",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是人体所需的微量元素？",
+  "options": [
+   "铁",
+   "锌",
+   "碘",
+   "钙"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "铁、锌、碘为微量元素，钙属于常量元素。",
+  "tags": [
+   "营养学",
+   "微量元素"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0068",
+  "stage": "platinum",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是可再生能源？",
+  "options": [
+   "太阳能",
+   "风能",
+   "水能",
+   "核能"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "太阳能、风能、水能为可再生能源，核能属于不可再生能源。",
+  "tags": [
+   "能源",
+   "可再生能源"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0069",
+  "stage": "platinum",
+  "category": "science",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪颗行星不属于类地行星？",
+  "options": [
+   "水星",
+   "金星",
+   "木星",
+   "火星"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "类地行星为水星、金星、地球、火星；木星是气态巨行星。",
+  "tags": [
+   "天文学",
+   "行星分类"
+  ]
+ },
+ {
+  "id": "q_s8_platinum_0070",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "下列哪些是中国古代的著名水利工程？",
+  "options": [
+   "都江堰",
+   "郑国渠",
+   "灵渠",
+   "苏伊士运河"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "都江堰、郑国渠、灵渠均为中国古代水利工程。苏伊士运河是现代埃及工程。",
+  "tags": [
+   "传统文化",
+   "水利工程"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0001",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "在训诂学中\"本义\"指什么？",
+  "options": [
+   "汉字造字时的原始意义",
+   "现代常用义",
+   "引申义",
+   "假借义"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "本义指汉字或词语在造字之初的原始意义，与引申义和假借义相对。",
+  "tags": [
+   "训诂学",
+   "本义"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0002",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个成语中的\"兵\"是\"兵器\"义？",
+  "options": [
+   "兵不血刃",
+   "草木皆兵",
+   "纸上谈兵",
+   "兵强马壮"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"兵不血刃\"中\"兵\"指兵器，意为兵器上不沾血即取得胜利。",
+  "tags": [
+   "成语",
+   "词义辨析"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0003",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "英语中\"to be or not to be\"出自哪部作品？",
+  "options": [
+   "哈姆雷特",
+   "罗密欧与朱丽叶",
+   "麦克白",
+   "李尔王"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"To be or not to be\"出自莎士比亚悲剧《哈姆雷特》第三幕第一场。",
+  "tags": [
+   "英语",
+   "莎士比亚"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0004",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种语言的书写方向是从右到左？",
+  "options": [
+   "阿拉伯语",
+   "英语",
+   "汉语",
+   "日语"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "阿拉伯语的书写方向是从右到左，是世界上主要的右起书写语言之一。",
+  "tags": [
+   "世界语言",
+   "书写方向"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0005",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "古汉语中\"汤\"的意思是？",
+  "options": [
+   "热水",
+   "食物汤羹",
+   "药汤",
+   "洗澡水"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "古汉语中\"汤\"指热水，如\"赴汤蹈火\"中\"汤\"即沸水。",
+  "tags": [
+   "古汉语",
+   "词义演变"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0006",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是会意字？",
+  "options": [
+   "休",
+   "明",
+   "林",
+   "日"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "\"休\"由人木、\"明\"由日月、\"林\"由双木组成，均为会意字。\"日\"是象形字。",
+  "tags": [
+   "汉字",
+   "会意字"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0007",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些成语出自《史记》？",
+  "options": [
+   "破釜沉舟",
+   "完璧归赵",
+   "卧薪尝胆",
+   "守株待兔"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "破釜沉舟和完璧归赵出自《史记》。卧薪尝胆出自《吴越春秋》，守株待兔出自《韩非子》。",
+  "tags": [
+   "成语",
+   "史记"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0008",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些语言属于日耳曼语族？",
+  "options": [
+   "英语",
+   "德语",
+   "荷兰语",
+   "法语"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "英语、德语、荷兰语属日耳曼语族，法语属罗曼语族。",
+  "tags": [
+   "世界语言",
+   "日耳曼语族"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0009",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "提出\"无知之幕\"的思想实验以讨论正义的哲学家是？",
+  "options": [
+   "罗尔斯",
+   "诺齐克",
+   "桑德尔",
+   "沃尔泽"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "罗尔斯在《正义论》中提出无知之幕，认为在不知自身社会地位的情况下制定的原则才是正义的。",
+  "tags": [
+   "政治哲学",
+   "罗尔斯"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0010",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "心理学中\"习得性无助\"概念是由谁提出的？",
+  "options": [
+   "塞利格曼",
+   "斯金纳",
+   "巴甫洛夫",
+   "华生"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "塞利格曼通过电击狗的实验提出习得性无助概念，即反复受挫后放弃尝试改变。",
+  "tags": [
+   "心理学",
+   "习得性无助"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0011",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪位哲学家提出了\"语言游戏\"概念？",
+  "options": [
+   "维特根斯坦",
+   "罗素",
+   "弗雷格",
+   "海德格尔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "后期维特根斯坦在《哲学研究》中提出语言游戏概念，强调语言的意义在于使用。",
+  "tags": [
+   "分析哲学",
+   "维特根斯坦"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0012",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种效应指人们更倾向于记住未完成的工作而非已完成的？",
+  "options": [
+   "蔡格尼克效应",
+   "罗森塔尔效应",
+   "霍桑效应",
+   "皮格马利翁效应"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蔡格尼克效应指人们对未完成任务的记忆比对已完成任务更深刻。",
+  "tags": [
+   "心理学",
+   "蔡格尼克效应"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0013",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪位提出了\"道德发展的六阶段理论\"？",
+  "options": [
+   "科尔伯格",
+   "皮亚杰",
+   "埃里克森",
+   "弗洛伊德"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "科尔伯格提出道德发展三水平六阶段理论，从服从惩罚到普遍伦理原则。",
+  "tags": [
+   "心理学",
+   "道德发展"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0014",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是逻辑学中的非形式谬误？",
+  "options": [
+   "诉诸权威",
+   "诉诸情感",
+   "滑坡谬误",
+   "三段论"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "诉诸权威、诉诸情感、滑坡谬误均为非形式谬误，三段论是有效的演绎推理形式。",
+  "tags": [
+   "逻辑",
+   "非形式谬误"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0015",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是心理学中的认知偏差？",
+  "options": [
+   "确认偏差",
+   "可得性启发",
+   "框架效应",
+   "条件反射"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "确认偏差、可得性启发、框架效应均为认知偏差，条件反射是学习理论而非认知偏差。",
+  "tags": [
+   "心理学",
+   "认知偏差"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0016",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些哲学家属于唯心主义阵营？",
+  "options": [
+   "柏拉图",
+   "贝克莱",
+   "黑格尔",
+   "休谟"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "柏拉图（客观唯心）、贝克莱（主观唯心）、黑格尔（绝对唯心）均为唯心主义者，休谟属经验主义。",
+  "tags": [
+   "唯心主义",
+   "哲学家"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0017",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "哥贝克力石阵位于哪个国家？",
+  "options": [
+   "土耳其",
+   "埃及",
+   "希腊",
+   "伊拉克"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "哥贝克力石阵位于土耳其东南部，距今约12000年，是已知最古老的宗教建筑遗址之一。",
+  "tags": [
+   "考古",
+   "哥贝克力"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0018",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "人类最早实现太空行走的宇航员是？",
+  "options": [
+   "列昂诺夫",
+   "加加林",
+   "阿姆斯特朗",
+   "格伦"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "苏联宇航员列昂诺夫于1965年3月18日完成人类首次太空行走。",
+  "tags": [
+   "太空探索",
+   "太空行走"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0019",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "安提基特拉机械被认为是最古老的什么？",
+  "options": [
+   "模拟计算机",
+   "天文仪器",
+   "水钟",
+   "武器"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "安提基特拉机械是古希腊制造的模拟计算机，用于预测天文位置和日食月食。",
+  "tags": [
+   "考古",
+   "安提基特拉"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0020",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "海底黑烟囱是指什么？",
+  "options": [
+   "深海热液喷口",
+   "海底火山",
+   "海底油井",
+   "沉船烟囱"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "深海热液喷口俗称黑烟囱，喷出的富含矿物质的热液形似黑烟，周围有独特生态群落。",
+  "tags": [
+   "深海",
+   "热液喷口"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0021",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "第一个到达北极点的人是？",
+  "options": [
+   "皮尔里",
+   "阿蒙森",
+   "斯科特",
+   "南森"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "美国探险家皮尔里于1909年4月6日宣称到达北极点。",
+  "tags": [
+   "探险",
+   "北极"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0022",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是著名的未解之谜或神秘现象？",
+  "options": [
+   "纳斯卡线条",
+   "麦田怪圈",
+   "通古斯大爆炸",
+   "万有引力"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "纳斯卡线条、麦田怪圈、通古斯大爆炸均为著名未解之谜，万有引力是科学定律。",
+  "tags": [
+   "未解之谜",
+   "神秘现象"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0023",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是古代世界七大奇迹？",
+  "options": [
+   "金字塔",
+   "空中花园",
+   "宙斯神像",
+   "长城"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "古代世界七大奇迹包括金字塔、空中花园、宙斯神像等，长城不在此列。",
+  "tags": [
+   "世界奇迹",
+   "古代建筑"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0024",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是已灭绝的古代人类物种？",
+  "options": [
+   "尼安德特人",
+   "丹尼索瓦人",
+   "直立人",
+   "智人"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "尼安德特人、丹尼索瓦人、直立人均已灭绝，智人是现代人的学名仍然存活。",
+  "tags": [
+   "考古",
+   "人类演化"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0025",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种动物可以自体受精（雌雄同体）？",
+  "options": [
+   "蚯蚓",
+   "蜜蜂",
+   "蝴蝶",
+   "蚂蚁"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蚯蚓是雌雄同体动物，具有雌性和雄性生殖器官，但通常仍需异体交配繁殖。",
+  "tags": [
+   "动物",
+   "蚯蚓"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0026",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种鲨鱼以滤食浮游生物为生？",
+  "options": [
+   "鲸鲨",
+   "大白鲨",
+   "虎鲨",
+   "公牛鲨"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "鲸鲨是最大的鱼类，以滤食浮游生物和小鱼为生，性情温和。",
+  "tags": [
+   "海洋生物",
+   "鲸鲨"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0027",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种树被称为独木成林的典型？",
+  "options": [
+   "榕树",
+   "松树",
+   "桦树",
+   "杨树"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "榕树的气生根扎入土中形成新的树干，一株树可覆盖很大面积，形成独木成林景象。",
+  "tags": [
+   "植物",
+   "榕树"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0028",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种鸟的翼展最大？",
+  "options": [
+   "信天翁",
+   "鹰",
+   "鹳",
+   "鹈鹕"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "漂泊信天翁的翼展可达3.5米以上，是现存鸟类中翼展最大的。",
+  "tags": [
+   "鸟类",
+   "信天翁"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0029",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种昆虫具有社会性有明确的分工？",
+  "options": [
+   "蚂蚁",
+   "蜻蜓",
+   "蟑螂",
+   "螳螂"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蚂蚁具有高度社会性，群体内有蚁后、工蚁、兵蚁等明确分工。",
+  "tags": [
+   "昆虫",
+   "蚂蚁"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0030",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些动物能够进行光合作用或与光合生物共生？",
+  "options": [
+   "绿叶海蜗牛",
+   "珊瑚",
+   "小丑鱼",
+   "蜗牛"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "绿叶海蜗牛可直接利用叶绿体进行光合作用，珊瑚与虫黄藻共生。",
+  "tags": [
+   "动物",
+   "共生"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0031",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是濒危海洋动物？",
+  "options": [
+   "蓝鲸",
+   "海獭",
+   "中华白海豚",
+   "金枪鱼"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "蓝鲸、海獭、中华白海豚均为濒危或受保护的海洋动物。",
+  "tags": [
+   "海洋生物",
+   "濒危"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0032",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些动物属于变温动物（冷血动物）？",
+  "options": [
+   "蛇",
+   "蜥蜴",
+   "鳄鱼",
+   "企鹅"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "蛇、蜥蜴、鳄鱼均为变温动物，企鹅是恒温动物（鸟类）。",
+  "tags": [
+   "动物",
+   "变温动物"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0033",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是食虫植物？",
+  "options": [
+   "猪笼草",
+   "捕蝇草",
+   "茅膏菜",
+   "向日葵"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "猪笼草、捕蝇草、茅膏菜均为食虫植物。向日葵不是。",
+  "tags": [
+   "植物",
+   "食虫植物"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0034",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "围棋中\"大雪崩\"是什么类型？",
+  "options": [
+   "复杂定式",
+   "死活题",
+   "布局",
+   "官子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"大雪崩\"是围棋中著名的复杂定式，变化极为繁复。",
+  "tags": [
+   "围棋",
+   "定式"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0035",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "国际象棋中\"后翼弃兵\"开局的第一步是？",
+  "options": [
+   "d4",
+   "e4",
+   "c4",
+   "Nf3"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "后翼弃兵以白方走d4开始，随后走c4弃兵以争夺中心控制权。",
+  "tags": [
+   "国际象棋",
+   "开局"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0036",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "在桥牌中\"大满贯\"需要赢几墩？",
+  "options": [
+   "13墩",
+   "12墩",
+   "11墩",
+   "10墩"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "桥牌中共13墩牌，大满贯需赢得全部13墩，小满贯需赢得12墩。",
+  "tags": [
+   "桥牌",
+   "满贯"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0037",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪款游戏被誉为\"魂系\"游戏的开创者？",
+  "options": [
+   "恶魔之魂",
+   "黑暗之魂",
+   "血源诅咒",
+   "只狼"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "恶魔之魂于2009年发行，开创了魂系游戏的基本框架。",
+  "tags": [
+   "电子游戏",
+   "魂系"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0038",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪款桌游获得了德国年度游戏奖并成为现代桌游经典？",
+  "options": [
+   "卡坦岛",
+   "狼人杀",
+   "大富翁",
+   "飞行棋"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "卡坦岛于1995年获得德国年度游戏奖，是现代德式桌游的里程碑之作。",
+  "tags": [
+   "桌游",
+   "卡坦岛"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0039",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是国际象棋中的开局原则？",
+  "options": [
+   "控制中心",
+   "快速出子",
+   "保护王的安全",
+   "尽量多走兵"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "国际象棋开局原则包括控制中心、快速出子、保护王安全。",
+  "tags": [
+   "国际象棋",
+   "开局原则"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0040",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是知名的电子竞技赛事？",
+  "options": [
+   "TI",
+   "S赛",
+   "EVO",
+   "奥斯卡奖"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "TI、S赛、EVO均为知名电竞赛事，奥斯卡奖是电影奖项。",
+  "tags": [
+   "电竞",
+   "赛事"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0041",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是经典桌游？",
+  "options": [
+   "卡坦岛",
+   "卡卡颂",
+   "璀璨宝石",
+   "超级马里奥"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "卡坦岛、卡卡颂、璀璨宝石均为经典桌游，超级马里奥是电子游戏。",
+  "tags": [
+   "桌游",
+   "经典"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0042",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是围棋中的基本手筋名称？",
+  "options": [
+   "征子",
+   "枷",
+   "扑",
+   "将军"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "征子、枷、扑均为围棋手筋名称，将军是中国象棋术语。",
+  "tags": [
+   "围棋",
+   "手筋"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0043",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中医中\"君臣佐使\"是指什么？",
+  "options": [
+   "方剂中各药物的角色分工",
+   "中药的分类",
+   "针灸穴位",
+   "诊断方法"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中医方剂学中\"君臣佐使\"指方中主药、辅药、佐药和引经药的角色分工。",
+  "tags": [
+   "中医",
+   "方剂学"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0044",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪项不属于\"岁寒三友\"？",
+  "options": [
+   "菊",
+   "竹",
+   "松",
+   "梅"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "岁寒三友为松、竹、梅，菊花不在其中。",
+  "tags": [
+   "传统文化",
+   "岁寒三友"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0045",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国古代\"五行\"相生的顺序中木生什么？",
+  "options": [
+   "火",
+   "土",
+   "金",
+   "水"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五行相生顺序为木生火、火生土、土生金、金生水、水生木。",
+  "tags": [
+   "传统文化",
+   "五行"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0046",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个不是中医的\"三因制宜\"原则？",
+  "options": [
+   "因病制宜",
+   "因人制宜",
+   "因时制宜",
+   "因地制宜"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中医三因制宜为因时制宜、因地制宜、因人制宜，因病制宜不在其中。",
+  "tags": [
+   "中医",
+   "三因制宜"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0047",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个不属于中国古代文人四友（琴棋书画）之一？",
+  "options": [
+   "诗",
+   "琴",
+   "棋",
+   "画"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文人四友为琴、棋、书、画。诗不在其中。",
+  "tags": [
+   "传统文化",
+   "琴棋书画"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0048",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些属于中医四诊中的内容？",
+  "options": [
+   "望面色",
+   "闻声音",
+   "问症状",
+   "切脉搏"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "望面色、闻声音、问症状、切脉搏分别对应中医四诊中的望、闻、问、切。",
+  "tags": [
+   "中医",
+   "四诊"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0049",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中国古代的著名书法家？",
+  "options": [
+   "王羲之",
+   "颜真卿",
+   "柳公权",
+   "李白"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "王羲之、颜真卿、柳公权均为著名书法家，李白以诗歌闻名而非书法。",
+  "tags": [
+   "传统文化",
+   "书法"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0050",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是中医的治法？",
+  "options": [
+   "汗法",
+   "吐法",
+   "下法",
+   "针法"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "中医八法为汗、吐、下、和、温、清、消、补。针法属于针灸学范畴不在八法中。",
+  "tags": [
+   "中医",
+   "治法"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0051",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些古代水利工程至今仍在发挥重要作用？",
+  "options": [
+   "都江堰",
+   "灵渠",
+   "郑国渠(遗址)",
+   "京杭大运河"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explanation": "都江堰至今灌溉成都平原，京杭大运河仍是南水北调东线通道；灵渠、郑国渠已以遗址保护为主。",
+  "tags": [
+   "水利工程",
+   "古代工程"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0052",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个不是人体必需氨基酸？",
+  "options": [
+   "丙氨酸",
+   "赖氨酸",
+   "色氨酸",
+   "苯丙氨酸"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "人体必需氨基酸有9种，丙氨酸是非必需氨基酸，可在体内合成。",
+  "tags": [
+   "营养学",
+   "氨基酸"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0053",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪个不是基本粒子？",
+  "options": [
+   "分子",
+   "夸克",
+   "电子",
+   "中微子"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "夸克、电子、中微子均为基本粒子，分子由原子组成不是基本粒子。",
+  "tags": [
+   "物理",
+   "基本粒子"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0054",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种血型是万能输血者（红细胞）？",
+  "options": [
+   "O型",
+   "AB型",
+   "A型",
+   "B型"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "O型血的红细胞上没有A和B抗原，输血时不易被受血者抗体攻击，是万能输血者。",
+  "tags": [
+   "医学",
+   "血型"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0055",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种物质不是蛋白质？",
+  "options": [
+   "DNA",
+   "胰岛素",
+   "血红蛋白",
+   "抗体"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "DNA是核酸不是蛋白质，胰岛素、血红蛋白、抗体均为蛋白质。",
+  "tags": [
+   "生物化学",
+   "蛋白质"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0056",
+  "stage": "diamond",
+  "category": "science",
+  "type": "single",
+  "difficulty": 5,
+  "question": "下列哪种疾病是由细菌感染引起的？",
+  "options": [
+   "流行性感冒",
+   "新冠肺炎",
+   "肺结核",
+   "麻疹"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "肺结核由结核分枝杆菌引起；流感、新冠、麻疹都是病毒性疾病。",
+  "tags": [
+   "医学",
+   "传染病"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0057",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是DNA的碱基？",
+  "options": [
+   "腺嘌呤",
+   "鸟嘌呤",
+   "胞嘧啶",
+   "尿嘧啶"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "DNA碱基为腺嘌呤、鸟嘌呤、胞嘧啶、胸腺嘧啶。尿嘧啶是RNA中特有的碱基。",
+  "tags": [
+   "生物化学",
+   "DNA"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0058",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是人体内分泌腺？",
+  "options": [
+   "甲状腺",
+   "肾上腺",
+   "垂体",
+   "胃腺"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "甲状腺、肾上腺、垂体均为内分泌腺，胃腺是外分泌腺。",
+  "tags": [
+   "人体科学",
+   "内分泌"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0059",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些金属元素是人体必需的微量元素？",
+  "options": [
+   "铁",
+   "锌",
+   "铜",
+   "铅"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "铁、锌、铜都是必需微量元素；铅是有毒重金属，不是营养元素。",
+  "tags": [
+   "营养",
+   "微量元素"
+  ]
+ },
+ {
+  "id": "q_s8_diamond_0060",
+  "stage": "diamond",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "下列哪些是诺贝尔奖的奖项领域？",
+  "options": [
+   "物理学",
+   "化学",
+   "生理学或医学",
+   "数学"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "诺贝尔奖设物理学、化学、生理学或医学、文学、和平、经济学奖。数学不在诺贝尔奖之列。",
+  "tags": [
+   "科学",
+   "诺贝尔奖"
+  ]
+ },
+ {
+  "id": "q_s8_king_0001",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "在《说文解字》中\"信\"字的解释是？",
+  "options": [
+   "从人从言",
+   "从心从言",
+   "从口从言",
+   "从耳从言"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "《说文解字》中\"信\"从人从言，意为诚实守信。",
+  "tags": [
+   "说文解字",
+   "汉字训诂"
+  ]
+ },
+ {
+  "id": "q_s8_king_0002",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "英语中\"borrow trouble\"的意思最接近？",
+  "options": [
+   "自找麻烦",
+   "借钱",
+   "借东西",
+   "还债"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"borrow trouble\"意为自找麻烦、不必担心的事却提前忧虑。",
+  "tags": [
+   "英语",
+   "习语辨析"
+  ]
+ },
+ {
+  "id": "q_s8_king_0003",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个字在甲骨文和金文中写法差异最大？",
+  "options": [
+   "车",
+   "日",
+   "月",
+   "人"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "\"车\"在甲骨文中象形为车形非常复杂，金文中简化但仍保留车形特征。",
+  "tags": [
+   "甲骨文",
+   "金文"
+  ]
+ },
+ {
+  "id": "q_s8_king_0004",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些成语出自《庄子》？",
+  "options": [
+   "庖丁解牛",
+   "庄周梦蝶",
+   "邯郸学步",
+   "刻舟求剑"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "庖丁解牛、庄周梦蝶、邯郸学步均出自《庄子》，刻舟求剑出自《吕氏春秋》。",
+  "tags": [
+   "成语",
+   "庄子"
+  ]
+ },
+ {
+  "id": "q_s8_king_0005",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是汉语中的修辞手法？",
+  "options": [
+   "排比",
+   "对偶",
+   "顶真",
+   "拼音"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "排比、对偶、顶真均为汉语修辞手法，拼音是注音方式不是修辞。",
+  "tags": [
+   "汉语",
+   "修辞"
+  ]
+ },
+ {
+  "id": "q_s8_king_0006",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些属于印欧语系？",
+  "options": [
+   "英语",
+   "印地语",
+   "波斯语",
+   "阿拉伯语"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "英语、印地语、波斯语均属印欧语系。阿拉伯语属于闪含语系。",
+  "tags": [
+   "世界语言",
+   "印欧语系"
+  ]
+ },
+ {
+  "id": "q_s8_king_0007",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "提出\"意向性\"概念，被认为是现象学奠基人的哲学家是？",
+  "options": [
+   "胡塞尔",
+   "海德格尔",
+   "梅洛-庞蒂",
+   "萨特"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "胡塞尔提出意向性概念，认为意识总是指向某物的意识，是现象学的奠基人。",
+  "tags": [
+   "现象学",
+   "胡塞尔"
+  ]
+ },
+ {
+  "id": "q_s8_king_0008",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪种逻辑谬误是\"循环论证\"（Begging the Question）？",
+  "options": [
+   "前提中已包含结论",
+   "攻击提出者人格",
+   "以多数人认同为据",
+   "歪曲对方论点"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "循环论证指在前提中预设了要证明的结论，即用结论本身来证明结论。",
+  "tags": [
+   "逻辑",
+   "逻辑谬误"
+  ]
+ },
+ {
+  "id": "q_s8_king_0009",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪位哲学家提出了\"差异与重复\"这一核心概念？",
+  "options": [
+   "德勒兹",
+   "德里达",
+   "福柯",
+   "利奥塔"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "德勒兹在《差异与重复》中提出差异先于同一性，重复不是相同而是差异的回归。",
+  "tags": [
+   "法国哲学",
+   "德勒兹"
+  ]
+ },
+ {
+  "id": "q_s8_king_0010",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是康德哲学中的核心概念？",
+  "options": [
+   "物自体",
+   "先天综合判断",
+   "范畴",
+   "理念论"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "物自体、先天综合判断、范畴均为康德核心概念。理念论是柏拉图的概念。",
+  "tags": [
+   "康德",
+   "德国古典哲学"
+  ]
+ },
+ {
+  "id": "q_s8_king_0011",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些属于心理学中的社会心理学现象？",
+  "options": [
+   "从众效应",
+   "旁观者效应",
+   "光环效应",
+   "经典条件反射"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "从众效应、旁观者效应、光环效应均为社会心理学现象。经典条件反射属于行为主义学习理论。",
+  "tags": [
+   "心理学",
+   "社会心理"
+  ]
+ },
+ {
+  "id": "q_s8_king_0012",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是佛教哲学的核心概念？",
+  "options": [
+   "缘起",
+   "空性",
+   "涅槃",
+   "创世"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "缘起、空性、涅槃均为佛教核心概念。创世是基督教概念，佛教不强调创世。",
+  "tags": [
+   "佛教哲学",
+   "核心概念"
+  ]
+ },
+ {
+  "id": "q_s8_king_0013",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个遗址发现了已知最早的文字？",
+  "options": [
+   "乌鲁克",
+   "特洛伊",
+   "马丘比丘",
+   "楼兰"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "乌鲁克是苏美尔城邦，出土了约公元前3200年的楔形文字泥板，是已知最早的文字记录。",
+  "tags": [
+   "考古",
+   "文字起源"
+  ]
+ },
+ {
+  "id": "q_s8_king_0014",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "人类首次单人不着陆横跨大西洋的飞行员是？",
+  "options": [
+   "林德伯格",
+   "阿蒙森",
+   "埃尔哈特",
+   "莱特兄弟"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "1927年林德伯格驾驶圣路易斯精神号从纽约不着陆飞到巴黎。",
+  "tags": [
+   "探险",
+   "航空史"
+  ]
+ },
+ {
+  "id": "q_s8_king_0015",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "南马都尔遗址位于哪个国家？",
+  "options": [
+   "密克罗尼西亚",
+   "斐济",
+   "汤加",
+   "帕劳"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "南马都尔位于密克罗尼西亚联邦波纳佩州，是由人工运河连接的石头建筑群遗址。",
+  "tags": [
+   "考古",
+   "南马都尔"
+  ]
+ },
+ {
+  "id": "q_s8_king_0016",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些考古发现与古埃及有关？",
+  "options": [
+   "图坦卡蒙金面具",
+   "罗塞塔石碑",
+   "木乃伊",
+   "楔形文字泥板"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "图坦卡蒙金面具、罗塞塔石碑、木乃伊均与古埃及有关。楔形文字泥板属于美索不达米亚文明。",
+  "tags": [
+   "考古",
+   "古埃及"
+  ]
+ },
+ {
+  "id": "q_s8_king_0017",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是人类太空探索史上的重要事件？",
+  "options": [
+   "加加林首次进入太空",
+   "阿波罗11号登月",
+   "国际空间站建成",
+   "发现青霉素"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "加加林进入太空、阿波罗11号登月、国际空间站均为太空探索重要事件。发现青霉素属于医学。",
+  "tags": [
+   "太空探索",
+   "航天史"
+  ]
+ },
+ {
+  "id": "q_s8_king_0018",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪种动物拥有最长的已知寿命（无脊椎动物）？",
+  "options": [
+   "北极海蛤",
+   "蜉蝣",
+   "蝴蝶",
+   "蜻蜓"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "北极海蛤寿命可达500年以上，是已知寿命最长的无脊椎动物之一。",
+  "tags": [
+   "动物之最",
+   "寿命"
+  ]
+ },
+ {
+  "id": "q_s8_king_0019",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪种海洋生物的毒力足以在数分钟内致人死亡？",
+  "options": [
+   "箱形水母",
+   "海星",
+   "珊瑚",
+   "海葵"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "箱形水母（立方水母）的毒液极强，可在数分钟内致人死亡。",
+  "tags": [
+   "海洋生物",
+   "毒性"
+  ]
+ },
+ {
+  "id": "q_s8_king_0020",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些动物具有回声定位能力？",
+  "options": [
+   "蝙蝠",
+   "海豚",
+   "猫头鹰",
+   "鲸鱼"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "蝙蝠、海豚、齿鲸都具有回声定位（生物声呐）能力；猫头鹰靠敏锐视觉和听觉捕猎，无回声定位。",
+  "tags": [
+   "动物",
+   "回声定位"
+  ]
+ },
+ {
+  "id": "q_s8_king_0021",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些动物在黑暗中主要依靠听觉（而非视觉）捕猎？",
+  "options": [
+   "猫头鹰",
+   "蝙蝠",
+   "响尾蛇（颊窝感知红外）",
+   "金雕"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "猫头鹰靠极灵敏的听觉定位猎物，蝙蝠靠回声定位，响尾蛇靠颊窝感知红外热源；金雕主要靠白昼敏锐视力捕猎。",
+  "tags": [
+   "动物",
+   "捕猎"
+  ]
+ },
+ {
+  "id": "q_s8_king_0022",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些动物能够断尾求生（自截）？",
+  "options": [
+   "壁虎",
+   "蜥蜴",
+   "螃蟹",
+   "猫"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "壁虎和部分蜥蜴能够断尾求生。螃蟹断肢是再生而非自截，猫不能。",
+  "tags": [
+   "动物",
+   "自截"
+  ]
+ },
+ {
+  "id": "q_s8_king_0023",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "围棋中\"三劫循环\"的结果通常是？",
+  "options": [
+   "无胜负重下",
+   "白胜",
+   "黑胜",
+   "和棋"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "围棋中三劫循环是极少见的局面，日本棋院规则下通常判为无胜负重下。",
+  "tags": [
+   "围棋",
+   "规则"
+  ]
+ },
+ {
+  "id": "q_s8_king_0024",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "国际象棋中Elo等级分长期第一的棋手是？",
+  "options": [
+   "卡尔森",
+   "卡尔波夫",
+   "卡斯帕罗夫",
+   "阿南德"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "挪威棋手卡尔森长期占据国际象棋Elo等级分第一。",
+  "tags": [
+   "国际象棋",
+   "等级分"
+  ]
+ },
+ {
+  "id": "q_s8_king_0025",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪款游戏是最早的电子RPG之一影响了后世众多RPG？",
+  "options": [
+   "巫术",
+   "最终幻想",
+   "勇者斗恶龙",
+   "暗黑破坏神"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "巫术于1981年发行，是最早的电脑RPG之一，对后世日式和美式RPG影响深远。",
+  "tags": [
+   "电子游戏史",
+   "RPG"
+  ]
+ },
+ {
+  "id": "q_s8_king_0026",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是围棋中的著名定式？",
+  "options": [
+   "小目定式",
+   "大雪崩",
+   "妖刀",
+   "西西里防御"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "小目定式、大雪崩、妖刀均为围棋著名定式。西西里防御是国际象棋开局。",
+  "tags": [
+   "围棋",
+   "定式"
+  ]
+ },
+ {
+  "id": "q_s8_king_0027",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是现代桌游的机制类型？",
+  "options": [
+   "工人放置",
+   "区域控制",
+   "卡牌轮抓",
+   "弹球射击"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "工人放置、区域控制、卡牌轮抓均为桌游常见机制。弹球射击不属于桌游机制。",
+  "tags": [
+   "桌游",
+   "机制"
+  ]
+ },
+ {
+  "id": "q_s8_king_0028",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是国际象棋中的战术？",
+  "options": [
+   "叉子",
+   "闪击",
+   "牵制",
+   "目"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "叉子、闪击、牵制均为国际象棋战术。目是围棋术语。",
+  "tags": [
+   "国际象棋",
+   "战术"
+  ]
+ },
+ {
+  "id": "q_s8_king_0029",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中医的\"子午流注\"理论与什么关系最密切？",
+  "options": [
+   "时间医学",
+   "外科手术",
+   "药物炮制",
+   "诊断方法"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "子午流注是中医时间医学理论，认为人体气血在不同时辰流注不同经脉。",
+  "tags": [
+   "中医",
+   "时间医学"
+  ]
+ },
+ {
+  "id": "q_s8_king_0030",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个不属于中医\"八纲\"辨证？",
+  "options": [
+   "气血",
+   "阴阳",
+   "表里",
+   "寒热"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中医八纲为阴阳、表里、寒热、虚实。气血不在八纲之中。",
+  "tags": [
+   "中医",
+   "八纲"
+  ]
+ },
+ {
+  "id": "q_s8_king_0031",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个不是中国古代\"四大民间传说\"？",
+  "options": [
+   "孙悟空三打白骨精",
+   "白蛇传",
+   "牛郎织女",
+   "孟姜女"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "四大民间传说为牛郎织女、孟姜女哭长城、梁山伯与祝英台、白蛇传。孙悟空三打白骨精出自西游记。",
+  "tags": [
+   "传统文化",
+   "民间传说"
+  ]
+ },
+ {
+  "id": "q_s8_king_0032",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中医的针灸穴位？",
+  "options": [
+   "足三里",
+   "合谷",
+   "百会",
+   "太阳系"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "足三里、合谷、百会均为中医针灸穴位。太阳系是天文学概念。",
+  "tags": [
+   "中医",
+   "穴位"
+  ]
+ },
+ {
+  "id": "q_s8_king_0033",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是中国古代\"文人雅趣\"中常见的活动？",
+  "options": [
+   "品茶",
+   "对弈",
+   "抚琴",
+   "打猎"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "品茶、对弈、抚琴均为文人雅趣活动。打猎虽也有但不属于文人雅趣的典型。",
+  "tags": [
+   "传统文化",
+   "文人雅趣"
+  ]
+ },
+ {
+  "id": "q_s8_king_0034",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪种疾病的致病因子是朊蛋白（而非病毒或细菌）？",
+  "options": [
+   "克雅氏病",
+   "流感",
+   "结核",
+   "疟疾"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "克雅氏病由朊蛋白引起，是罕见的传染性海绵状脑病。",
+  "tags": [
+   "医学",
+   "朊蛋白"
+  ]
+ },
+ {
+  "id": "q_s8_king_0035",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪种物理现象是量子纠缠的特征？",
+  "options": [
+   "超距关联",
+   "超光速传播",
+   "能量守恒",
+   "万有引力"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "量子纠缠指两个粒子的状态存在超距关联，测量一个立即影响另一个，但不能传输信息。",
+  "tags": [
+   "量子力学",
+   "量子纠缠"
+  ]
+ },
+ {
+  "id": "q_s8_king_0036",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "下列哪个不属于太阳系的矮行星？",
+  "options": [
+   "地球",
+   "谷神星",
+   "冥王星",
+   "阋神星"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "谷神星、冥王星、阋神星均为矮行星。地球是八大行星之一。",
+  "tags": [
+   "天文学",
+   "矮行星"
+  ]
+ },
+ {
+  "id": "q_s8_king_0037",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是人体必需的常量元素（宏量元素）？",
+  "options": [
+   "钙",
+   "磷",
+   "钾",
+   "硒"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "钙、磷、钾为人体常量元素。硒属于微量元素。",
+  "tags": [
+   "营养学",
+   "常量元素"
+  ]
+ },
+ {
+  "id": "q_s8_king_0038",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些是化学中的有机化合物？",
+  "options": [
+   "葡萄糖",
+   "乙醇",
+   "甲烷",
+   "食盐"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "葡萄糖、乙醇、甲烷均为有机化合物。食盐（氯化钠）是无机物。",
+  "tags": [
+   "化学",
+   "有机物"
+  ]
+ },
+ {
+  "id": "q_s8_king_0039",
+  "stage": "king",
+  "category": "science",
+  "type": "single",
+  "difficulty": 6,
+  "question": "RNA分子中特有的碱基是？",
+  "options": [
+   "腺嘌呤A",
+   "鸟嘌呤G",
+   "胸腺嘧啶T",
+   "尿嘧啶U"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "DNA含ATCG四种碱基，RNA以尿嘧啶U替代胸腺嘧啶T，即AUCG；A、G为二者共有。",
+  "tags": [
+   "生物",
+   "核酸"
+  ]
+ },
+ {
+  "id": "q_s8_king_0040",
+  "stage": "king",
+  "category": "science",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "下列哪些属于清洁能源（基本不排放污染物）？",
+  "options": [
+   "水电",
+   "风电",
+   "核电",
+   "燃煤发电"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "水电、风电、核电在运行中基本不排放温室气体和污染物；燃煤发电是主要污染源之一。",
+  "tags": [
+   "能源",
+   "环保"
+  ]
+ }
+]

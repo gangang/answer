@@ -1,0 +1,7039 @@
+[
+ {
+  "id": "q_s6_bronze_0001",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中秋节的传统食物是什么？",
+  "options": [
+   "粽子",
+   "月饼",
+   "汤圆",
+   "饺子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "月饼形圆如月，象征团圆，是中秋节的传统食品；粽子是端午节的习俗。",
+  "tags": [
+   "传统节日",
+   "中秋"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0002",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "以下哪种茶属于不发酵茶？",
+  "options": [
+   "红茶",
+   "乌龙茶",
+   "绿茶",
+   "普洱茶"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "绿茶是不发酵茶，制作时不经发酵，保留了茶叶天然的绿色；红茶是全发酵茶，乌龙茶是半发酵茶。",
+  "tags": [
+   "茶文化",
+   "绿茶"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0003",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "被誉为'五岳之首'的是哪座山？",
+  "options": [
+   "华山",
+   "泰山",
+   "衡山",
+   "嵩山"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "泰山位于山东省泰安市，自古被尊为'五岳之首'，是历代帝王封禅之地。",
+  "tags": [
+   "名山",
+   "泰山",
+   "五岳"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0004",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "希腊神话中的众神之王是谁？",
+  "options": [
+   "波塞冬",
+   "哈迪斯",
+   "宙斯",
+   "阿波罗"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "宙斯是希腊神话中的众神之王，掌管天空与雷电，是奥林匹斯十二主神之首。",
+  "tags": [
+   "希腊神话",
+   "宙斯"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0005",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "三原色指的是哪三种颜色？",
+  "options": [
+   "红、绿、蓝",
+   "红、黄、蓝",
+   "红、黑、白",
+   "青、品红、黄"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "美术三原色是红、黄、蓝，这三种颜色无法通过其他颜色混合调配而成。",
+  "tags": [
+   "色彩理论",
+   "设计基础"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0006",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "春节贴春联的习俗源于古代的哪种活动？",
+  "options": [
+   "挂桃符",
+   "放河灯",
+   "舞龙灯",
+   "踩高跷"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "贴春联源于古代挂桃符的习俗，王安石诗句'千门万户曈曈日，总把新桃换旧符'即描述此俗。",
+  "tags": [
+   "传统节日",
+   "春节",
+   "春联"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0007",
+  "stage": "bronze",
+  "category": "life",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国四大菜系中，以'麻辣'著称的是哪个菜系？",
+  "options": [
+   "粤菜",
+   "淮扬菜",
+   "川菜",
+   "鲁菜"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "川菜以麻辣鲜香著称，善用花椒和辣椒，是中国最具代表性的地方菜系之一。",
+  "tags": [
+   "中餐流派",
+   "川菜"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0008",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 1,
+  "question": "故宫位于中国哪个城市？",
+  "options": [
+   "西安",
+   "南京",
+   "北京",
+   "洛阳"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "故宫又称紫禁城，位于北京市中心，是明清两代的皇家宫殿，现为世界文化遗产。",
+  "tags": [
+   "地标建筑",
+   "故宫",
+   "世界遗产"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0009",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国神话中'夸父追日'讲述的是谁追逐太阳的故事？",
+  "options": [
+   "后羿",
+   "夸父",
+   "盘古",
+   "精卫"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "夸父追日出自《山海经》，讲述巨人夸父立志追赶太阳，最终渴死，手杖化为桃林的故事。",
+  "tags": [
+   "中国神话",
+   "夸父追日"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0010",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国四大名绣中，以'苏绣'闻名的地方是哪里？",
+  "options": [
+   "苏州",
+   "杭州",
+   "扬州",
+   "南京"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "苏绣产于江苏苏州，以图案秀丽、针法灵活著称，是中国四大名绣之一。",
+  "tags": [
+   "传统手工艺",
+   "苏绣",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0011",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 1,
+  "question": "哪种颜色在色彩心理学中通常代表'热情'和'危险'？",
+  "options": [
+   "蓝色",
+   "绿色",
+   "红色",
+   "紫色"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "红色在色彩心理学中常与热情、活力、危险等情绪关联，是最具视觉冲击力的暖色之一。",
+  "tags": [
+   "色彩心理",
+   "设计"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0012",
+  "stage": "bronze",
+  "category": "history",
+  "type": "single",
+  "difficulty": 1,
+  "question": "'剪纸'被列入联合国教科文组织非物质文化遗产的是哪个国家的剪纸？",
+  "options": [
+   "日本",
+   "韩国",
+   "中国",
+   "越南"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "中国剪纸于2009年被列入联合国教科文组织人类非物质文化遗产代表作名录。",
+  "tags": [
+   "传统手工艺",
+   "剪纸",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0013",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 1,
+  "question": "中国十二生肖中排在第一位的是什么动物？",
+  "options": [
+   "牛",
+   "虎",
+   "鼠",
+   "龙"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "十二生肖以鼠为首，传说老鼠机智地骑在牛背上抢先到达，因此排在第一位。",
+  "tags": [
+   "生肖",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0014",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "判断：元宵节猜灯谜的习俗始于宋代，当时称灯谜为\"灯虎\"。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "猜灯谜宋代已盛行，因难度大如打虎，灯谜又称\"灯虎\"，猜中称\"射虎\"。",
+  "tags": [
+   "元宵节",
+   "灯谜"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0015",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "龙井茶是产自浙江杭州的一种绿茶。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "西湖龙井产于浙江杭州西湖山区，是中国十大名茶之一，属于不发酵的绿茶。",
+  "tags": [
+   "茶文化",
+   "龙井",
+   "绿茶"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0016",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "长城是世界上最长的人工建筑。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "中国长城总长超过两万公里，是世界上最长的人造建筑，于1987年被列入世界遗产。",
+  "tags": [
+   "世界遗产",
+   "长城",
+   "地标"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0017",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "北欧神话中，雷神托尔的武器是一把锤子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "雷神托尔的武器是妙尔尼尔，一把能召唤闪电的神锤，是北欧神话中最著名的神器之一。",
+  "tags": [
+   "北欧神话",
+   "托尔"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0018",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "黄金分割比例约为1:1.618。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黄金分割比约为1:1.618，被广泛应用于建筑、绘画和设计中，被认为是视觉上最和谐的比例。",
+  "tags": [
+   "设计美学",
+   "黄金分割"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0019",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "元宵节是在农历正月十五。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "元宵节又称上元节，在农历正月十五，是春节庆祝活动的尾声，有赏花灯、吃汤圆的习俗。",
+  "tags": [
+   "传统节日",
+   "元宵"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0020",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "咖啡原产于南美洲。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "咖啡原产于非洲埃塞俄比亚高原地区，后传入阿拉伯世界，再传播至全球各地。",
+  "tags": [
+   "咖啡文化",
+   "饮食"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0021",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "法国巴黎的埃菲尔铁塔最初是为纪念法国大革命100周年而建。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "埃菲尔铁塔建于1889年巴黎世博会，也是为纪念法国大革命100周年而建造的标志性建筑。",
+  "tags": [
+   "地标建筑",
+   "埃菲尔铁塔",
+   "巴黎"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0022",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "'精卫填海'的故事出自《山海经》。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "精卫填海出自《山海经·北山经》，讲述炎帝之女溺死后化为精卫鸟衔石填海的故事。",
+  "tags": [
+   "中国神话",
+   "精卫填海",
+   "山海经"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0023",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "景德镇被誉为中国的'瓷都'。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "景德镇位于江西省，自宋代以来就以精美的瓷器闻名世界，被誉为'瓷都'。",
+  "tags": [
+   "传统手工艺",
+   "陶瓷",
+   "景德镇"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0024",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "Pantone每年都会发布一个'年度代表色'。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Pantone色彩研究所自2000年起每年发布一个年度代表色，影响全球设计、时尚和流行趋势。",
+  "tags": [
+   "时尚",
+   "色彩",
+   "Pantone"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0025",
+  "stage": "bronze",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "西方的'感恩节'主要是美国的节日，在每年11月的第四个星期四。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "美国感恩节设在每年11月第四个星期四，是家人团聚、品尝火鸡的传统节日。",
+  "tags": [
+   "西方节日",
+   "感恩节"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0026",
+  "stage": "bronze",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "日本寿司最早是一种保存鱼肉的方法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "寿司起源于东南亚，最初是将发酵米饭和鱼放在一起保存鱼肉的方法，后传入日本并演变为现代寿司。",
+  "tags": [
+   "饮食文化",
+   "寿司",
+   "日本料理"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0027",
+  "stage": "bronze",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "埃及金字塔位于埃及首都开罗附近。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "吉萨金字塔群位于埃及开罗附近的吉萨高原，是古代世界七大奇迹中唯一存世的建筑。",
+  "tags": [
+   "世界遗产",
+   "金字塔",
+   "埃及"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0028",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "中国的'二十四节气'已被列入联合国教科文组织人类非物质文化遗产名录。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "二十四节气于2016年被正式列入联合国教科文组织人类非物质文化遗产代表作名录。",
+  "tags": [
+   "节气",
+   "非遗",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0029",
+  "stage": "bronze",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "希腊神话中智慧女神是雅典娜。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "雅典娜是希腊神话中的智慧女神和战争女神，也是雅典城的守护神。",
+  "tags": [
+   "希腊神话",
+   "雅典娜"
+  ]
+ },
+ {
+  "id": "q_s6_bronze_0030",
+  "stage": "bronze",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 1,
+  "question": "极简主义设计风格强调'少即是多'的理念。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "极简主义源于建筑师密斯·凡德罗的名言'Less is More'，追求简洁、功能至上的设计美学。",
+  "tags": [
+   "设计风格",
+   "极简主义"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0001",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个节日被称为'中国情人节'？",
+  "options": [
+   "中秋节",
+   "七夕节",
+   "元宵节",
+   "重阳节"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "七夕节源于牛郎织女的传说，在农历七月初七，被称为'中国情人节'，象征爱情与思念。",
+  "tags": [
+   "传统节日",
+   "七夕",
+   "情人节"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0002",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国茶道中'工夫茶'主要流行于哪个地区？",
+  "options": [
+   "四川",
+   "广东潮汕",
+   "福建武夷山",
+   "云南"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "工夫茶流行于广东潮汕地区，是一种讲究冲泡技巧和品饮礼仪的茶文化形式。",
+  "tags": [
+   "茶文化",
+   "工夫茶",
+   "潮汕"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0003",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "下列哪个不是中国的世界文化与自然双重遗产？",
+  "options": [
+   "泰山",
+   "黄山",
+   "峨眉山-乐山大佛",
+   "故宫"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "故宫是世界文化遗产，但不是自然遗产；泰山、黄山、峨眉山-乐山大佛均为世界文化与自然双重遗产。",
+  "tags": [
+   "世界遗产",
+   "双重遗产"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0004",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "北欧神话中世界树连接的九个世界中，人类居住的世界叫什么？",
+  "options": [
+   "阿斯加德",
+   "米德加尔特",
+   "约顿海姆",
+   "尼福尔海姆"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "米德加尔特是北欧神话中人类居住的世界，由世界树尤克特拉希尔的中间分支支撑。",
+  "tags": [
+   "北欧神话",
+   "世界树",
+   "米德加尔特"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0005",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "'包豪斯'设计学校的创始人是？",
+  "options": [
+   "勒·柯布西耶",
+   "瓦尔特·格罗皮乌斯",
+   "密斯·凡德罗",
+   "弗兰克·劳埃德·赖特"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "瓦尔特·格罗皮乌斯于1919年在德国魏玛创立包豪斯学校，对现代设计和建筑产生了深远影响。",
+  "tags": [
+   "设计史",
+   "包豪斯"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0006",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "重阳节的传统习俗不包括以下哪项？",
+  "options": [
+   "登高",
+   "饮菊花酒",
+   "吃月饼",
+   "佩茱萸"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "重阳节有登高、饮菊花酒、佩茱萸等习俗；吃月饼是中秋节的习俗。重阳节在农历九月初九。",
+  "tags": [
+   "传统节日",
+   "重阳"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0007",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "西餐礼仪中，面包应该用手怎样食用？",
+  "options": [
+   "用刀切成小块",
+   "用手撕成小块",
+   "用叉子叉起",
+   "蘸汤整块吃"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "西餐礼仪中面包应用手撕成小块后食用，不应用刀切割面包，这是基本的餐桌礼仪规范。",
+  "tags": [
+   "西餐礼仪",
+   "饮食文化"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0008",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "以下哪个河流被称为'印度的圣河'？",
+  "options": [
+   "印度河",
+   "恒河",
+   "布拉马普特拉河",
+   "亚穆纳河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "恒河被印度教徒视为圣河，沿岸有众多圣城，印度教徒认为在恒河沐浴可以洗净罪孽。",
+  "tags": [
+   "河流",
+   "恒河",
+   "印度"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0009",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "希腊神话中，为人类偷取火种的英雄是？",
+  "options": [
+   "赫拉克勒斯",
+   "普罗米修斯",
+   "珀尔修斯",
+   "忒修斯"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "普罗米修斯从奥林匹斯山偷取火种送给人类，因此被宙斯锁在高加索山上受罚。",
+  "tags": [
+   "希腊神话",
+   "普罗米修斯"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0010",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "以下哪种字体属于无衬线体（Sans-serif）？",
+  "options": [
+   "宋体",
+   "Times New Roman",
+   "Helvetica",
+   "Garamond"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "Helvetica是无衬线字体的代表，笔画粗细均匀，没有装饰性的衬线，广泛用于现代设计中。",
+  "tags": [
+   "字体设计",
+   "排版"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0011",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "墨西哥'亡灵节'(Día de los Muertos)通常在哪个月份庆祝？",
+  "options": [
+   "十月",
+   "十一月",
+   "十二月",
+   "一月"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "墨西哥亡灵节在每年11月1日至2日庆祝，1日纪念逝去的儿童，2日纪念逝去的成人，色彩斑斓且充满温情。",
+  "tags": [
+   "外国节日",
+   "亡灵节",
+   "墨西哥"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0012",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国白酒按香型分类，'茅台'属于哪种香型？",
+  "options": [
+   "浓香型",
+   "清香型",
+   "酱香型",
+   "米香型"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "茅台酒属于酱香型白酒，以酱香突出、幽雅细腻、酒体醇厚、回味悠长为特点。",
+  "tags": [
+   "酒文化",
+   "白酒",
+   "茅台"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0013",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "吴哥窟位于哪个东南亚国家？",
+  "options": [
+   "泰国",
+   "越南",
+   "柬埔寨",
+   "老挝"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "吴哥窟位于柬埔寨暹粒省，是世界上最大的宗教建筑群，于1992年被列入世界遗产名录。",
+  "tags": [
+   "世界遗产",
+   "吴哥窟",
+   "柬埔寨"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0014",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国神话中，'女娲补天'用的是什么东西？",
+  "options": [
+   "五色石",
+   "玉石",
+   "青铜",
+   "水晶"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "据《淮南子》记载，女娲炼五色石以补苍天，斩鳌足以立四极，拯救了苍生。",
+  "tags": [
+   "中国神话",
+   "女娲补天"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0015",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国四大名绣中，以'双面绣'技艺最为著名的是？",
+  "options": [
+   "苏绣",
+   "湘绣",
+   "粤绣",
+   "蜀绣"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "苏绣的双面绣技艺最为著名，正反两面图案不同但同样精美，是苏绣的代表性绝技。",
+  "tags": [
+   "传统手工艺",
+   "苏绣",
+   "双面绣"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0016",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "时装周'四大时装周'不包括以下哪个城市？",
+  "options": [
+   "巴黎",
+   "米兰",
+   "东京",
+   "纽约"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "四大时装周分别在巴黎、米兰、伦敦和纽约举办，东京虽是时尚之都但不在'四大'之列。",
+  "tags": [
+   "时尚",
+   "时装周"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0017",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "清明节最初是为了纪念哪位历史人物？",
+  "options": [
+   "屈原",
+   "介子推",
+   "伍子胥",
+   "寒食子"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "清明节与寒食节融合，寒食节最初是为了纪念被火烧死的晋国忠臣介子推，后逐渐演变为清明祭祖的节日。",
+  "tags": [
+   "传统节日",
+   "清明",
+   "介子推"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0018",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "日本抹茶道中使用的茶具'茶筅'是用什么材料制作的？",
+  "options": [
+   "竹子",
+   "木头",
+   "金属",
+   "陶瓷"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "茶筅是日本茶道中用于搅拌抹茶的工具，由竹子精细削制而成，是茶道的重要器具之一。",
+  "tags": [
+   "茶文化",
+   "日本茶道",
+   "茶筅"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0019",
+  "stage": "silver",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 2,
+  "question": "世界上面积最大的沙漠是哪个？",
+  "options": [
+   "撒哈拉沙漠",
+   "戈壁沙漠",
+   "南极沙漠",
+   "阿拉伯沙漠"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "南极沙漠面积约1400万平方公里，是面积最大的沙漠。撒哈拉是最大的热沙漠，但整体面积小于南极。",
+  "tags": [
+   "地理",
+   "沙漠"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0020",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "北欧神话中，众神之父是哪位神？",
+  "options": [
+   "提尔",
+   "奥丁",
+   "巴德尔",
+   "维达尔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "奥丁是北欧神话中的众神之父，掌管智慧、战争和死亡，居住在阿斯加德的英灵殿中。",
+  "tags": [
+   "北欧神话",
+   "奥丁"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0021",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国'二十四节气'中，'芒种'属于哪个季节？",
+  "options": [
+   "春季",
+   "夏季",
+   "秋季",
+   "冬季"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "芒种是二十四节气中的第九个节气，在每年6月5日或6日，属于夏季，表示有芒的麦子快收、有芒的稻子可种。",
+  "tags": [
+   "节气",
+   "芒种",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0022",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "'蓝印花布'是中国传统印染工艺，其主要染料来自哪种植物？",
+  "options": [
+   "蓝草（板蓝根）",
+   "茜草",
+   "栀子",
+   "紫草"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "蓝印花布使用蓝草（即板蓝根、蓼蓝等）提取的靛蓝染料染色，是中国传统的民间印染工艺。",
+  "tags": [
+   "传统手工艺",
+   "印染",
+   "蓝印花布"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0023",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 2,
+  "question": "可口可乐标志性的红白配色最早是为了哪位节日人物设计的？",
+  "options": [
+   "复活节兔子",
+   "圣诞老人",
+   "感恩节火鸡",
+   "万圣节南瓜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "可口可乐的红白配色与圣诞老人的形象密不可分，1931年可口可乐请插画家设计了穿红白衣服的圣诞老人广告形象。",
+  "tags": [
+   "品牌设计",
+   "色彩"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0024",
+  "stage": "silver",
+  "category": "history",
+  "type": "single",
+  "difficulty": 2,
+  "question": "印度的'排灯节'(Diwali)又称什么节？",
+  "options": [
+   "屠妖节",
+   "万灯节",
+   "光明节",
+   "以上都对"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "排灯节又称屠妖节、万灯节、光明节，是印度教最重要的节日之一，象征光明战胜黑暗。",
+  "tags": [
+   "外国节日",
+   "排灯节",
+   "印度"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0025",
+  "stage": "silver",
+  "category": "life",
+  "type": "single",
+  "difficulty": 2,
+  "question": "法国菜中'Sauce Béarnaise'（贝亚恩酱）的基础酱汁是？",
+  "options": [
+   "番茄酱",
+   "荷兰酱",
+   "白酱",
+   "褐酱"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "贝亚恩酱以荷兰酱为基础，加入龙蒿、小葱等香料调制而成，是法餐经典酱汁之一。",
+  "tags": [
+   "西餐",
+   "法餐",
+   "酱汁"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0026",
+  "stage": "silver",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 2,
+  "question": "中国十二生肖中，'龙'排在第几位？",
+  "options": [
+   "第三",
+   "第四",
+   "第五",
+   "第六"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "十二生肖顺序为鼠、牛、虎、兔、龙、蛇、马、羊、猴、鸡、狗、猪，龙排在第五位。",
+  "tags": [
+   "生肖",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0027",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "万圣节(Halloween)的日期是每年10月31日。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "万圣节前夜在10月31日，源于古代凯尔特人的萨温节，后与基督教万圣节融合，成为西方重要节日。",
+  "tags": [
+   "西方节日",
+   "万圣节"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0028",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国'黄酒'以绍兴酒最为著名，属于酿造酒。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "绍兴黄酒以糯米为原料发酵酿造而成，是中国最古老的酒类之一，属于酿造酒而非蒸馏酒。",
+  "tags": [
+   "酒文化",
+   "黄酒",
+   "绍兴"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0029",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "意大利水城威尼斯由118个小岛组成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "威尼斯由118个小岛组成，通过400多座桥梁连接，是意大利最著名的旅游城市之一。",
+  "tags": [
+   "旅游",
+   "威尼斯",
+   "意大利"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0030",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "希腊神话中，特洛伊木马计是奥德修斯提出的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "特洛伊战争中，奥德修斯献计建造巨大木马，内藏士兵，诱使特洛伊人将其拖入城内，最终攻陷特洛伊。",
+  "tags": [
+   "希腊神话",
+   "特洛伊",
+   "奥德修斯"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0031",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "'新艺术运动'(Art Nouveau)兴起于19世纪末至20世纪初。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "新艺术运动兴起于1890年代至1910年代，以自然曲线和植物纹样为特征，影响了建筑、家具和装饰艺术。",
+  "tags": [
+   "设计史",
+   "新艺术运动"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0032",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "日本'お盆'（盂兰盆节）是纪念祖先的节日，通常在每年8月中旬。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "日本盂兰盆节在每年8月13日至16日，是日本人祭祖和缅怀先人的重要传统节日，类似中国的中元节。",
+  "tags": [
+   "外国节日",
+   "盂兰盆节",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0033",
+  "stage": "silver",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "意大利的Espresso是一种浓缩咖啡。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Espresso意为'快速'，是用高压蒸汽快速萃取的浓缩咖啡，是各种意式咖啡饮品的基底。",
+  "tags": [
+   "咖啡文化",
+   "Espresso",
+   "意大利"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0034",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "珠穆朗玛峰位于中国和尼泊尔边境。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "珠穆朗玛峰位于中尼边境，海拔8848.86米，是世界最高峰，北坡在中国西藏，南坡在尼泊尔。",
+  "tags": [
+   "名山",
+   "珠穆朗玛峰",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0035",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国神话中'后羿射日'时天上有十个太阳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "据《淮南子》记载，远古时天上有十个太阳，大地焦枯，后羿射下九个，留下一个造福苍生。",
+  "tags": [
+   "中国神话",
+   "后羿射日"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0036",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国'文房四宝'指的是笔、墨、纸、砚。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文房四宝指笔、墨、纸、砚，是中国传统书法和绘画不可或缺的工具，其中以湖笔、徽墨、宣纸、端砚最为著名。",
+  "tags": [
+   "传统文化",
+   "文房四宝",
+   "书法"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0037",
+  "stage": "silver",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "瑞士设计风格以网格系统和无衬线字体为核心特征。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "瑞士国际主义设计风格兴起于1950年代，以严格的网格系统、无衬线字体和客观理性的排版著称。",
+  "tags": [
+   "设计史",
+   "瑞士风格",
+   "排版"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0038",
+  "stage": "silver",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "中国的'春节'是农历正月初一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "春节在农历正月初一，是中国最重要的传统节日，庆祝活动从除夕持续到元宵节。",
+  "tags": [
+   "传统节日",
+   "春节"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0039",
+  "stage": "silver",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "美国的自由女神像是法国赠送给美国的礼物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "自由女神像由法国雕塑家巴托尔迪设计，于1886年作为法国赠送给美国独立100周年的礼物矗立于纽约港。",
+  "tags": [
+   "地标建筑",
+   "自由女神像"
+  ]
+ },
+ {
+  "id": "q_s6_silver_0040",
+  "stage": "silver",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 2,
+  "question": "'景泰蓝'又称铜胎掐丝珐琅，因盛行于明朝景泰年间得名。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "景泰蓝学名铜胎掐丝珐琅，因在明代景泰年间（1450-1456年）盛行且多用孔雀蓝釉而得名。",
+  "tags": [
+   "传统手工艺",
+   "景泰蓝",
+   "珐琅"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0001",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国'社火'是哪个地区的传统民俗活动？",
+  "options": [
+   "江南水乡",
+   "西北地区",
+   "岭南地区",
+   "东北平原"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "社火是西北地区（如陕西、甘肃、青海等地）春节期间的重要民俗活动，包括舞龙、舞狮、踩高跷等表演。",
+  "tags": [
+   "民俗",
+   "社火",
+   "春节"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0002",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国茶的'六大茶类'分类标准是按什么划分的？",
+  "options": [
+   "产地",
+   "采摘季节",
+   "发酵程度",
+   "制作工具"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "中国六大茶类按发酵程度划分：绿茶（不发酵）、白茶（微发酵）、黄茶（轻发酵）、青茶/乌龙茶（半发酵）、红茶（全发酵）、黑茶（后发酵）。",
+  "tags": [
+   "茶文化",
+   "六大茶类",
+   "发酵"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0003",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个建筑是西班牙建筑师高迪的作品？",
+  "options": [
+   "悉尼歌剧院",
+   "圣家堂",
+   "古根海姆博物馆",
+   "蓬皮杜中心"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "圣家堂（圣家族大教堂）位于巴塞罗那，是高迪的代表作，建造至今已超过140年仍未完工。",
+  "tags": [
+   "地标建筑",
+   "高迪",
+   "巴塞罗那"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0004",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "希腊神话中，能把人变成石头的蛇发女妖是谁？",
+  "options": [
+   "美杜莎",
+   "斯库拉','卡律布狄斯','厄喀德那"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "美杜莎是希腊神话中的蛇发女妖，直视她的眼睛的人会变成石头，后被英雄珀尔修斯斩杀。",
+  "tags": [
+   "希腊神话",
+   "美杜莎"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0005",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'蒙德里安'的代表性绘画风格特征是？",
+  "options": [
+   "抽象曲线",
+   "红黄蓝三原色与黑色直线网格",
+   "超现实主义梦幻场景",
+   "波普艺术重复印刷"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蒙德里安的风格派绘画以红、黄、蓝三原色和黑色直线构成的几何网格为特征，对现代设计影响深远。",
+  "tags": [
+   "艺术",
+   "风格派",
+   "蒙德里安"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0006",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'泼水节'是哪个民族的传统新年节日？",
+  "options": [
+   "壮族",
+   "傣族",
+   "苗族",
+   "彝族"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "泼水节是傣族最盛大的传统节日，也是傣历新年，通常在每年4月中旬举行，泼水象征洗去旧年不吉、迎接新年吉祥。",
+  "tags": [
+   "民俗",
+   "泼水节",
+   "傣族"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0007",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "葡萄酒中'单宁'(Tannin)主要来源于？",
+  "options": [
+   "葡萄果肉",
+   "葡萄籽和果皮",
+   "橡木桶",
+   "以上都是"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "葡萄酒中的单宁来自葡萄籽和果皮浸渍，以及橡木桶陈酿。单宁是红葡萄酒结构感和陈年能力的关键因素。",
+  "tags": [
+   "酒文化",
+   "葡萄酒",
+   "单宁"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0008",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "世界上海拔最高的宫殿是？",
+  "options": [
+   "凡尔赛宫",
+   "白金汉宫",
+   "布达拉宫",
+   "冬宫"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "布达拉宫位于拉萨海拔3700米的红山上，是世界上海拔最高的宫殿，也是藏传佛教的圣地。",
+  "tags": [
+   "地标建筑",
+   "布达拉宫",
+   "西藏"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0009",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "北欧神话中导致'诸神的黄昏'(Ragnarök)的连锁事件起因是？",
+  "options": [
+   "奥丁之死",
+   "巴德尔被霍德尔误杀",
+   "洛基叛逃",
+   "芬里尔挣脱锁链"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "光明神巴德尔被盲神霍德尔在洛基的阴谋下误杀，这一事件标志着诸神黄昏的开始，最终导致世界毁灭与重生。",
+  "tags": [
+   "北欧神话",
+   "诸神的黄昏",
+   "巴德尔"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0010",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪个品牌以'红底高跟鞋'为标志性设计？",
+  "options": [
+   "Jimmy Choo",
+   "Christian Louboutin",
+   "Manolo Blahnik",
+   "Stuart Weitzman"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Christian Louboutin的标志性设计是红色鞋底，这一设计已成为品牌的视觉符号，在时尚界极具辨识度。",
+  "tags": [
+   "时尚",
+   "品牌设计",
+   "高跟鞋"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0011",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'那达慕大会'是哪个民族的传统盛会？",
+  "options": [
+   "藏族",
+   "蒙古族",
+   "维吾尔族",
+   "哈萨克族"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "那达慕大会是蒙古族的传统盛会，每年七八月间举行，核心活动为'男儿三艺'：摔跤、赛马和射箭。",
+  "tags": [
+   "民俗",
+   "那达慕",
+   "蒙古族"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0012",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "日本料理中'怀石料理'最初源于什么场所？",
+  "options": [
+   "武士宴会",
+   "茶道仪式",
+   "皇室宫廷",
+   "商人集会"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "怀石料理最初源于茶道仪式中主人招待客人的简单饭菜，后发展为精致的多道式日本传统料理，强调季节感和禅意。",
+  "tags": [
+   "饮食文化",
+   "怀石料理",
+   "日本",
+   "茶道"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0013",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "马丘比丘遗址位于哪个国家？",
+  "options": [
+   "墨西哥",
+   "秘鲁",
+   "玻利维亚",
+   "智利"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "马丘比丘位于秘鲁库斯科省，是印加帝国约15世纪建造的高山遗址，1911年被重新发现，现为世界新七大奇迹之一。",
+  "tags": [
+   "世界遗产",
+   "马丘比丘",
+   "秘鲁"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0014",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国神话中'刑天'被砍头后以什么代头？",
+  "options": [
+   "以手为头",
+   "以乳为目、以脐为口",
+   "以石为头",
+   "以树为头"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "据《山海经》记载，刑天与天帝争位被砍头后，以两乳为眼睛、以肚脐为嘴巴，继续挥舞干戚战斗。",
+  "tags": [
+   "中国神话",
+   "刑天",
+   "山海经"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0015",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国'非物质文化遗产'标志的图形主体是？",
+  "options": [
+   "凤凰",
+   "鱼纹",
+   "太阳鸟",
+   "太极图"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "中国非物质文化遗产标志以成都金沙遗址出土的'太阳神鸟'金饰图案为原型，象征中华民族非物质文化遗产的传承。",
+  "tags": [
+   "非遗",
+   "标志",
+   "太阳神鸟"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0016",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'Art Deco'(装饰艺术)风格在建筑设计上的典型特征是？",
+  "options": [
+   "自然有机曲线",
+   "几何对称和装饰性线条",
+   "极简白盒",
+   "哥特尖拱"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "Art Deco风格以几何对称造型、装饰性线条和丰富材质为特征，盛行于1920-1930年代，纽约帝国大厦是其代表。",
+  "tags": [
+   "设计史",
+   "Art Deco",
+   "装饰艺术"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0017",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'火把节'是以下哪个民族的节日？",
+  "options": [
+   "傣族",
+   "彝族",
+   "壮族",
+   "土家族"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "火把节是彝族、白族、纳西族等西南少数民族的传统节日，在农历六月二十四至二十六日举行，有点火把、歌舞、斗牛等活动。",
+  "tags": [
+   "民俗",
+   "火把节",
+   "彝族"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0018",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国菜系中'八大菜系'不包括以下哪个？",
+  "options": [
+   "闽菜",
+   "徽菜",
+   "京菜",
+   "浙菜"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "八大菜系为鲁菜、川菜、粤菜、苏菜、闽菜、浙菜、湘菜、徽菜。京菜不在八大菜系之列。",
+  "tags": [
+   "中餐流派",
+   "八大菜系"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0019",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个景点不属于中国的世界自然遗产？",
+  "options": [
+   "九寨沟",
+   "张家界",
+   "黄山",
+   "都江堰"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "都江堰是世界文化遗产，不是自然遗产；九寨沟、张家界为世界自然遗产，黄山为文化与自然双重遗产。",
+  "tags": [
+   "世界遗产",
+   "自然遗产"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0020",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "希腊神话中，冥界的守门犬是几头犬？",
+  "options": [
+   "两头犬",
+   "三头犬",
+   "四头犬",
+   "五头犬"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "刻耳柏洛斯是希腊神话中的三头犬，守护冥界入口，防止亡灵逃出，是冥王哈迪斯的忠实守卫。",
+  "tags": [
+   "希腊神话",
+   "刻耳柏洛斯",
+   "冥界"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0021",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "丹麦设计师阿诺·雅各布森设计的'蚁椅'使用了几条腿？",
+  "options": [
+   "两条",
+   "三条",
+   "四条",
+   "五条"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蚁椅由阿诺·雅各布森于1952年设计，以三条腿支撑、蚁形椅背为特征，是北欧现代设计的经典之作。",
+  "tags": [
+   "家具设计",
+   "北欧设计",
+   "蚁椅"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0022",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'二十四节气'中白露之后紧接的节气是？",
+  "options": [
+   "秋分",
+   "寒露",
+   "霜降",
+   "立秋"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "二十四节气中秋季节气顺序为立秋、处暑、白露、秋分、寒露、霜降。白露之后是秋分。",
+  "tags": [
+   "节气",
+   "白露",
+   "秋分"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0023",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国'榫卯'结构在以下哪种传统工艺中最具代表性？",
+  "options": [
+   "陶瓷",
+   "木工建筑",
+   "刺绣",
+   "漆器"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "榫卯是中国传统木工建筑的核心技艺，不用钉子而利用木材凹凸结构咬合连接，如故宫、应县木塔均采用此结构。",
+  "tags": [
+   "传统手工艺",
+   "榫卯",
+   "木工",
+   "建筑"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0024",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪个不是iPhone经典的设计语言特征？",
+  "options": [
+   "圆角矩形",
+   "Home键(早期)",
+   "可拆卸电池",
+   "刘海屏(后期)"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "iPhone从初代起就采用不可拆卸电池设计，这已成为苹果标志性设计语言的一部分，与当时的可拆卸电池手机形成对比。",
+  "tags": [
+   "产品设计",
+   "工业设计"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0025",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'藏历新年'(洛萨)通常在公历的几月份？",
+  "options": [
+   "1-2月",
+   "2-3月",
+   "3-4月",
+   "12-1月"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "藏历新年通常在公历2月至3月间，与春节日期接近但计算方式不同，是藏族最隆重的传统节日。",
+  "tags": [
+   "民俗",
+   "藏历新年",
+   "藏族"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0026",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "威士忌酒按产地分类，以下哪种不属于'四大威士忌产区'？",
+  "options": [
+   "苏格兰",
+   "爱尔兰",
+   "美国",
+   "日本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "传统四大威士忌产区为苏格兰、爱尔兰、美国和加拿大。日本威士忌虽品质优异，但传统上不列入四大产区。",
+  "tags": [
+   "酒文化",
+   "威士忌"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0027",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个峡谷被称为'地球最美伤痕'？",
+  "options": [
+   "雅鲁藏布大峡谷",
+   "科罗拉多大峡谷",
+   "东非大裂谷",
+   "长江三峡"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "东非大裂谷被称为'地球最美伤痕'，全长约6000公里，是地球上最大的大陆断裂带。",
+  "tags": [
+   "地理",
+   "峡谷",
+   "东非大裂谷"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0028",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国神话中'共工'怒撞的是哪座山？",
+  "options": [
+   "昆仑山",
+   "不周山",
+   "太行山",
+   "终南山"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "据《淮南子》记载，共工与颛顼争帝失败后怒撞不周山，折断了支撑天地的柱子，导致天倾西北、地陷东南。",
+  "tags": [
+   "中国神话",
+   "共工",
+   "不周山"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0029",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国的'国花'目前正式确定的是？",
+  "options": [
+   "牡丹",
+   "梅花",
+   "尚未正式确定",
+   "荷花"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "中国至今未通过法律程序正式确定国花。牡丹和梅花均有广泛支持，但国花之争至今未有最终定论。",
+  "tags": [
+   "传统文化",
+   "国花"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0030",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "以下哪种设计方法论强调'以用户为中心'？",
+  "options": [
+   "UCD (User-Centered Design)",
+   "Bauhaus",
+   "De Stijl",
+   "Brutalism"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "UCD（以用户为中心的设计）将用户需求放在设计核心，通过用户研究、原型测试等迭代方法优化产品体验。",
+  "tags": [
+   "设计方法论",
+   "UX",
+   "用户中心设计"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0031",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'屠妖节'在东南亚哪些国家被列为法定公共假日？",
+  "options": [
+   "仅印度",
+   "印度和斯里兰卡",
+   "印度、斯里兰卡、马来西亚、新加坡等",
+   "仅印度和马来西亚"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "屠妖节（排灯节）在印度、斯里兰卡、马来西亚、新加坡、尼泊尔等国均为法定假日，是南亚和东南亚广泛庆祝的重要节日。",
+  "tags": [
+   "外国节日",
+   "屠妖节",
+   "排灯节"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0032",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'分子料理'(Molecular Gastronomy)的核心技术不包括以下哪个？",
+  "options": [
+   "球化技术",
+   "液氮冷冻",
+   "真空低温烹饪",
+   "大火爆炒"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "分子料理运用球化、液氮冷冻、真空低温等科学技术改变食物形态和口感；大火爆炒是传统中餐技法，不属于分子料理。",
+  "tags": [
+   "饮食文化",
+   "分子料理",
+   "烹饪技术"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0033",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "下列哪个国家的国旗上没有地图图案？",
+  "options": [
+   "塞浦路斯",
+   "黎巴嫩",
+   "海地",
+   "不丹"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "塞浦路斯国旗上有该国地图轮廓，黎巴嫩国旗上是雪松图案而非地图。海地国旗中心有国徽。",
+  "tags": [
+   "旅行常识",
+   "国旗"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0034",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国神话传说中'鲧'治水用的方法是？",
+  "options": [
+   "疏导",
+   "筑堤堵塞",
+   "祈祷",
+   "挖井"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "据《山海经》记载，鲧采用'堵'的方法筑堤治水，九年未成。其子禹改为疏导之法，最终成功治水。",
+  "tags": [
+   "中国神话",
+   "大禹治水",
+   "鲧"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0035",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'蜀锦'主要产于中国的哪个省份？",
+  "options": [
+   "湖南",
+   "四川",
+   "贵州",
+   "云南"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "蜀锦产于四川成都地区，是中国四大名锦之一，以色彩艳丽、工艺精湛闻名，有'东方彩虹'之美誉。",
+  "tags": [
+   "传统手工艺",
+   "蜀锦",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0036",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 3,
+  "question": "'波普艺术'(Pop Art)的代表人物是？",
+  "options": [
+   "安迪·沃霍尔",
+   "萨尔瓦多·达利",
+   "马克·罗斯科",
+   "杰克逊·波洛克"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "安迪·沃霍尔是波普艺术的核心代表人物，以丝网印刷的玛丽莲·梦露和坎贝尔汤罐头系列闻名。",
+  "tags": [
+   "艺术",
+   "波普艺术",
+   "安迪沃霍尔"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0037",
+  "stage": "gold",
+  "category": "history",
+  "type": "single",
+  "difficulty": 3,
+  "question": "巴西'狂欢节'(Carnival)最盛大的庆祝城市是？",
+  "options": [
+   "圣保罗",
+   "巴西利亚",
+   "里约热内卢",
+   "萨尔瓦多"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "里约热内卢的狂欢节是世界规模最大的狂欢节，以桑巴舞游行、华丽花车和音乐表演闻名全球。",
+  "tags": [
+   "外国节日",
+   "狂欢节",
+   "巴西"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0038",
+  "stage": "gold",
+  "category": "life",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国'药膳'文化的基础理论主要来源于？",
+  "options": [
+   "阴阳五行学说",
+   "现代营养学",
+   "西方植物学",
+   "日式料理理论"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "药膳以中医阴阳五行、脏腑经络等理论为指导，将中药材与食材搭配，达到食养食疗的目的。",
+  "tags": [
+   "饮食文化",
+   "药膳",
+   "中医"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0039",
+  "stage": "gold",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 3,
+  "question": "“天空之镜”乌尤尼盐沼位于哪个国家？",
+  "options": [
+   "智利",
+   "玻利维亚",
+   "阿根廷",
+   "秘鲁"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "乌尤尼盐沼位于玻利维亚，是世界上面积最大的盐沼，雨季时水面如镜，被称为'天空之镜'。",
+  "tags": [
+   "旅游",
+   "盐沼",
+   "玻利维亚"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0040",
+  "stage": "gold",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 3,
+  "question": "中国'十二时辰'中'子时'对应现代时间的哪个时段？",
+  "options": [
+   "23:00-1:00",
+   "1:00-3:00",
+   "21:00-23:00",
+   "3:00-5:00"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "子时对应23:00-1:00，是十二时辰的第一个时辰。古代以子时为新一天的开始。",
+  "tags": [
+   "传统文化",
+   "时辰"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0041",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是春节的传统习俗？",
+  "options": [
+   "贴春联",
+   "放鞭炮",
+   "吃月饼",
+   "发红包",
+   "赏花灯"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "贴春联、放鞭炮、发红包都是春节的传统习俗；吃月饼是中秋节习俗，赏花灯主要是元宵节习俗。",
+  "tags": [
+   "传统节日",
+   "春节",
+   "习俗"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0042",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是中国绿茶的著名品种？",
+  "options": [
+   "龙井",
+   "铁观音",
+   "碧螺春",
+   "毛峰",
+   "大红袍"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "龙井、碧螺春、毛峰都是绿茶；铁观音和大红袍属于乌龙茶（青茶），不是绿茶。",
+  "tags": [
+   "茶文化",
+   "绿茶"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0043",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是中国的世界文化遗产？",
+  "options": [
+   "故宫",
+   "黄山",
+   "兵马俑",
+   "九寨沟",
+   "莫高窟"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "故宫、兵马俑、莫高窟是世界文化遗产；黄山是文化与自然双重遗产；九寨沟是世界自然遗产。",
+  "tags": [
+   "世界遗产",
+   "文化遗产"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0044",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是希腊神话中的十二主神？",
+  "options": [
+   "宙斯",
+   "雅典娜",
+   "赫菲斯托斯",
+   "普罗米修斯",
+   "阿波罗"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "宙斯、雅典娜、赫菲斯托斯、阿波罗都是奥林匹斯十二主神；普罗米修斯是泰坦神族，虽帮助人类但不在十二主神之列。",
+  "tags": [
+   "希腊神话",
+   "十二主神"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0045",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是现代设计运动的代表流派？",
+  "options": [
+   "包豪斯",
+   "哥特式",
+   "Art Deco",
+   "巴洛克",
+   "风格派"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "包豪斯、Art Deco和风格派都是20世纪现代设计运动的代表流派；哥特式和巴洛克属于古典建筑艺术风格。",
+  "tags": [
+   "设计史",
+   "现代设计"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0046",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些节日属于中国传统四大节日？",
+  "options": [
+   "春节",
+   "中秋节",
+   "圣诞节",
+   "清明节",
+   "端午节"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "中国传统四大节日一般指春节、清明节、端午节、中秋节。圣诞节是西方节日。",
+  "tags": [
+   "传统节日",
+   "四大节日"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0047",
+  "stage": "gold",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些属于中国白酒的香型分类？",
+  "options": [
+   "酱香型",
+   "浓香型",
+   "清香型",
+   "花香型",
+   "米香型"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "中国白酒主要有酱香型、浓香型、清香型、米香型等香型；花香型不是白酒的正规香型分类。",
+  "tags": [
+   "酒文化",
+   "白酒",
+   "香型"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0048",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是法国巴黎的著名地标？",
+  "options": [
+   "埃菲尔铁塔",
+   "卢浮宫",
+   "大本钟",
+   "凯旋门",
+   "大本钟和塔桥"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "埃菲尔铁塔、卢浮宫、凯旋门都是巴黎地标；大本钟和塔桥在伦敦，不在巴黎。",
+  "tags": [
+   "地标建筑",
+   "巴黎",
+   "法国"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0049",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些神话故事出自《山海经》？",
+  "options": [
+   "精卫填海",
+   "夸父追日",
+   "女娲补天",
+   "牛郎织女",
+   "刑天舞干戚"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "精卫填海、夸父追日、女娲补天、刑天舞干戚均见于《山海经》或《淮南子》引用的古代神话；牛郎织女主要见于民间传说和《诗经》。",
+  "tags": [
+   "中国神话",
+   "山海经"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0050",
+  "stage": "gold",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些属于中国'非物质文化遗产'？",
+  "options": [
+   "京剧",
+   "昆曲",
+   "中医针灸",
+   "围棋",
+   "二十四节气"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "京剧、昆曲、中医针灸、二十四节气均已被列入联合国教科文组织非遗名录；围棋虽是传统文化，但尚未列入联合国非遗名录。",
+  "tags": [
+   "非遗",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0051",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些是北欧设计的典型特征？",
+  "options": [
+   "功能主义",
+   "极简主义",
+   "华丽装饰",
+   "天然材质",
+   "手工传统"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "北欧设计强调功能主义、极简主义、天然材质和手工传统；华丽装饰不是北欧设计的特征。",
+  "tags": [
+   "设计风格",
+   "北欧设计"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0052",
+  "stage": "gold",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些属于中国'二十四节气'中的夏季节气？",
+  "options": [
+   "芒种",
+   "立夏",
+   "惊蛰",
+   "小满",
+   "大暑"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "立夏、小满、芒种、夏至、小暑、大暑是夏季的六个节气；惊蛰是春季节气。",
+  "tags": [
+   "节气",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0053",
+  "stage": "gold",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 3,
+  "question": "以下哪些河流流经多个国家？",
+  "options": [
+   "多瑙河",
+   "莱茵河",
+   "尼罗河",
+   "亚马逊河",
+   "湄公河"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "多瑙河流经10个国家，莱茵河流经多个欧洲国家，尼罗河流经多个非洲国家，湄公河流经中国和东南亚多国；亚马逊河主要在巴西境内。",
+  "tags": [
+   "河流",
+   "地理"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0054",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "'腊八节'在农历十二月初八，有喝腊八粥的习俗。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "腊八节在农历腊月初八，源于佛教释迦牟尼成道日，民间有熬制腊八粥的习俗，寓意辞旧迎新。",
+  "tags": [
+   "传统节日",
+   "腊八"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0055",
+  "stage": "gold",
+  "category": "life",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "'大红袍'是一种产于福建武夷山的乌龙茶。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "大红袍是武夷岩茶的代表品种，属于乌龙茶（青茶），以'岩骨花香'的岩韵著称。",
+  "tags": [
+   "茶文化",
+   "大红袍",
+   "乌龙茶"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0056",
+  "stage": "gold",
+  "category": "geo",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "梵蒂冈是世界上最小的主权国家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "梵蒂冈面积仅约0.44平方公里，是世界上最小的主权国家，位于罗马城内，是天主教会的中心。",
+  "tags": [
+   "地理",
+   "梵蒂冈",
+   "旅行常识"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0057",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "中国神话中'盘古开天'的故事最早见于三国时期徐整的《三五历纪》。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "盘古开天辟地的神话最早记载于三国吴人徐整所著《三五历纪》，后《述异记》等也有记载。",
+  "tags": [
+   "中国神话",
+   "盘古开天"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0058",
+  "stage": "gold",
+  "category": "entertainment",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "日本品牌无印良品(MUJI)的设计理念是'这样就好'，强调极简和功能。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "无印良品以'这样就好'为设计理念，追求去除多余装饰的极简主义，强调合理价格和实用功能。",
+  "tags": [
+   "品牌设计",
+   "极简主义",
+   "MUJI"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0059",
+  "stage": "gold",
+  "category": "history",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "中国'古琴'于2003年被联合国教科文组织列入'人类口头和非物质遗产代表作'。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "古琴艺术于2003年被联合国教科文组织列入'人类口头和非物质遗产代表作'，后转为人类非物质文化遗产代表作名录。",
+  "tags": [
+   "非遗",
+   "古琴",
+   "传统音乐"
+  ]
+ },
+ {
+  "id": "q_s6_gold_0060",
+  "stage": "gold",
+  "category": "literature",
+  "type": "judge",
+  "difficulty": 3,
+  "question": "'龙'在十二生肖中是唯一不存在于现实中的动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "十二生肖中鼠、牛、虎、兔、蛇、马、羊、猴、鸡、狗、猪均为现实动物，龙是唯一的神话动物。",
+  "tags": [
+   "生肖",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0001",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'社日'在中国传统节日中分为春社和秋社，春社通常在哪个节气前后？",
+  "options": [
+   "立春",
+   "春分",
+   "清明",
+   "惊蛰"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "春社通常在春分前后（立春后第五个戊日），是古代祭祀土地神、祈求丰收的节日。秋社在秋分前后。",
+  "tags": [
+   "传统节日",
+   "社日",
+   "节气"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0002",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'茶马古道'主要连接的是哪两个地区？",
+  "options": [
+   "中原与岭南",
+   "四川云南与西藏",
+   "江南与北方",
+   "福建与台湾"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "茶马古道是以茶叶和马匹为主要交易商品的古代商道，主要连接四川、云南产茶区与西藏等藏区。",
+  "tags": [
+   "茶文化",
+   "茶马古道",
+   "历史"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0003",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "下列哪个世界遗产以'梯田'景观闻名？",
+  "options": [
+   "菲律宾巴纳韦梯田",
+   "中国元阳哈尼梯田",
+   "以上都是",
+   "以上都不是"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "菲律宾巴纳韦梯田和中国云南元阳哈尼梯田都是世界闻名的梯田文化遗产，均被列入世界遗产名录。",
+  "tags": [
+   "世界遗产",
+   "梯田"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0004",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "希腊神话中'金苹果之争'最终导致哪场战争的爆发？",
+  "options": [
+   "忒拜战争",
+   "特洛伊战争",
+   "巨人之战",
+   "泰坦之战"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "厄里斯引发的金苹果之争导致三位女神争夺最美称号，最终帕里斯将金苹果判给阿佛洛狄忒，作为回报获得海伦，由此引发特洛伊战争。",
+  "tags": [
+   "希腊神话",
+   "特洛伊战争",
+   "金苹果"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0005",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'构成主义'(Constructivism)设计运动起源于哪个国家？",
+  "options": [
+   "德国",
+   "法国",
+   "俄国",
+   "意大利"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "构成主义起源于1910年代革命时期的俄国，强调艺术服务于社会功能，以几何抽象和工业材料为特征，影响了包豪斯和现代设计。",
+  "tags": [
+   "设计史",
+   "构成主义",
+   "俄国"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0006",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "日本'七五三'节中，男孩庆祝的年龄是？",
+  "options": [
+   "三岁和五岁",
+   "仅五岁",
+   "仅三岁",
+   "三岁和七岁"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "七五三节中男孩在三岁和五岁庆祝，女孩在三岁和七岁庆祝。这个节日祈愿儿童健康成长，在每年11月15日举行。",
+  "tags": [
+   "外国节日",
+   "七五三",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0007",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "法国AOC（原产地命名控制）制度最早是为保护哪种产品而建立的？",
+  "options": [
+   "葡萄酒",
+   "奶酪",
+   "橄榄油",
+   "火腿"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "AOC制度起源于1935年法国的葡萄酒原产地保护法，后扩展到奶酪、黄油等农产品。罗克福奶酪是最早获得AOC认证的奶酪（1925年）。",
+  "tags": [
+   "酒文化",
+   "法国",
+   "AOC",
+   "葡萄酒"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0008",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'吴哥窟'建筑群最初是为哪种宗教建造的？",
+  "options": [
+   "佛教",
+   "印度教",
+   "伊斯兰教",
+   "原始拜物教"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "吴哥窟最初由苏利耶跋摩二世建造，供奉印度教毗湿奴神，后阇耶跋摩七世改宗大乘佛教，建筑群也随之转为佛教用途。",
+  "tags": [
+   "世界遗产",
+   "吴哥窟",
+   "宗教建筑"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0009",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "北欧神话中的'世界树'(Yggdrasil)是什么树种？",
+  "options": [
+   "橡树",
+   "白蜡树",
+   "松树",
+   "榆树"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "世界树尤克特拉希尔是一棵巨大的白蜡树，其根和枝干连接九大世界，是北欧神话宇宙观的核心。",
+  "tags": [
+   "北欧神话",
+   "世界树",
+   "Yggdrasil"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0010",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪位设计师被誉为'日本平面设计教父'？",
+  "options": [
+   "原研哉",
+   "田中一光",
+   "龟仓雄策",
+   "佐藤可士和"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "龟仓雄策被誉为日本平面设计教父，他融合日本传统美学与现代设计，是东京奥运会（1964年）视觉设计的核心人物。",
+  "tags": [
+   "设计",
+   "平面设计",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0011",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'寒食节'与'清明节'的关系是？",
+  "options": [
+   "完全相同的节日",
+   "寒食在清明前一两日，后逐渐合并",
+   "寒食在清明后",
+   "两者无关"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "寒食节在清明前一两日，因两节相近，习俗逐渐融合。唐代以后寒食祭祖与清明扫墓合流，寒食节逐渐被清明节取代。",
+  "tags": [
+   "传统节日",
+   "寒食节",
+   "清明"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0012",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "意式浓缩咖啡Espresso的标准萃取量约为多少毫升？",
+  "options": [
+   "15-20ml",
+   "25-35ml",
+   "45-60ml",
+   "80-100ml"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "标准Espresso单份萃取量约25-35ml，使用约7g咖啡粉在9bar压力下萃取25秒左右，是所有意式咖啡的基底。",
+  "tags": [
+   "咖啡文化",
+   "Espresso",
+   "萃取"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0013",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'巨石阵'(Stonehenge)位于英国的哪个地区？",
+  "options": [
+   "苏格兰高地",
+   "威尔士",
+   "英格兰威尔特郡",
+   "北爱尔兰"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "巨石阵位于英格兰威尔特郡索尔兹伯里平原，建于公元前3000-2000年，是欧洲最著名的史前文化遗迹之一。",
+  "tags": [
+   "世界遗产",
+   "巨石阵",
+   "英国"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0014",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国神话中'嫦娥奔月'中嫦娥吞下的是什么？",
+  "options": [
+   "仙丹",
+   "不死药",
+   "蟠桃",
+   "琼浆"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "据《淮南子》记载，后羿从西王母处求得不死药，嫦娥偷服后飞升月宫。不同版本有'仙丹'和'不死药'等说法，但不死药更为经典。",
+  "tags": [
+   "中国神话",
+   "嫦娥奔月"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0015",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'四大名砚'中，以端砚最为著名，它产于哪里？",
+  "options": [
+   "安徽歙县",
+   "广东肇庆",
+   "甘肃卓尼",
+   "山西新绛"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "端砚产于广东肇庆（古称端州），以石质细腻、发墨快而不损毫著称，被誉为四大名砚之首。",
+  "tags": [
+   "传统手工艺",
+   "端砚",
+   "文房四宝"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0016",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'野兽派'(Fauvism)的代表人物是？",
+  "options": [
+   "亨利·马蒂斯",
+   "巴勃罗·毕加索",
+   "乔治·布拉克",
+   "保罗·塞尚"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "马蒂斯是野兽派的领军人物，该流派以大胆鲜艳的色彩和粗犷的笔触为特征，盛行于1905-1907年间。",
+  "tags": [
+   "艺术",
+   "野兽派",
+   "马蒂斯"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0017",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'开斋节'(Eid al-Fitr)是哪个宗教的重要节日？",
+  "options": [
+   "基督教",
+   "伊斯兰教",
+   "佛教",
+   "印度教"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "开斋节是伊斯兰教两大节日之一，标志着斋月（拉马丹）的结束，穆斯林在这一天举行集体礼拜和庆祝活动。",
+  "tags": [
+   "宗教节日",
+   "开斋节",
+   "伊斯兰教"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0018",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'药膳'中'四物汤'的四物不包括以下哪个？",
+  "options": [
+   "当归",
+   "川芎",
+   "白芍",
+   "黄芪"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "四物汤由当归、川芎、白芍、熟地黄四味药材组成，是中医补血调经的经典方剂；黄芪不在四物之中。",
+  "tags": [
+   "饮食文化",
+   "药膳",
+   "中医"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0019",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'佩特拉古城'以什么颜色的岩石建筑闻名？",
+  "options": [
+   "白色",
+   "红色",
+   "黑色",
+   "金色"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "佩特拉古城位于约旦，因建筑直接雕刻在粉红色砂岩峭壁上而被称为'玫瑰红城'，是纳巴泰文明的杰作。",
+  "tags": [
+   "世界遗产",
+   "佩特拉",
+   "约旦"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0020",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "希腊神话中'西西弗斯'受到的惩罚是？",
+  "options": [
+   "不断推石上山",
+   "被鹰啄食肝脏",
+   "永坠冥河",
+   "化为石头"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "西西弗斯因欺骗死神而被罚将巨石推上山顶，但石头总在到达山顶前滚落，他必须永无止境地重复这一劳作。",
+  "tags": [
+   "希腊神话",
+   "西西弗斯"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0021",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'流线型风格'(Streamline Moderne)主要流行于哪个年代？",
+  "options": [
+   "1910年代",
+   "1930年代",
+   "1960年代",
+   "1990年代"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "流线型风格盛行于1930年代美国，以空气动力学曲线为灵感，应用于汽车、火车、建筑和日常用品设计。",
+  "tags": [
+   "设计史",
+   "流线型风格"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0022",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'五行'相生顺序中，'水'生什么？",
+  "options": [
+   "木",
+   "火",
+   "金",
+   "土"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五行相生顺序为木生火、火生土、土生金、金生水、水生木，因此水生木。",
+  "tags": [
+   "传统文化",
+   "五行",
+   "相生"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0023",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'唐三彩'中的'三彩'主要指哪三种颜色的釉？",
+  "options": [
+   "红黄蓝",
+   "黄绿白",
+   "青白黑",
+   "金银铜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "唐三彩以黄、绿、白三色釉为主，但也包含褐、蓝等色，是唐代低温铅釉陶器的代表作。",
+  "tags": [
+   "传统手工艺",
+   "唐三彩",
+   "陶瓷"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0024",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "以下哪个建筑是'解构主义'建筑的代表？",
+  "options": [
+   "悉尼歌剧院",
+   "毕尔巴鄂古根海姆博物馆",
+   "帕特农神庙",
+   "圣彼得大教堂"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "弗兰克·盖里设计的毕尔巴鄂古根海姆博物馆是解构主义建筑的代表，以扭曲变形的钛金属外立面著称。",
+  "tags": [
+   "建筑",
+   "解构主义",
+   "盖里"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0025",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "泰国'宋干节'(Songkran)即泰国新年，其标志性活动是？",
+  "options": [
+   "放水灯",
+   "泼水祝福",
+   "放天灯",
+   "舞火龙"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "宋干节是泰国传统新年（泼水节），在每年4月13-15日，人们互相泼水祈福，象征洗去旧年的厄运。",
+  "tags": [
+   "外国节日",
+   "宋干节",
+   "泰国"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0026",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "日本清酒的酿造等级中，'纯米大吟酿'的精米步合要求是？",
+  "options": [
+   "70%以下",
+   "60%以下",
+   "50%以下",
+   "35%以下"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "纯米大吟酿要求精米步合50%以下，即磨去米粒外层50%以上，只用核心部分酿造，是清酒中最高等级之一。",
+  "tags": [
+   "酒文化",
+   "清酒",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0027",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'复活节岛'上的巨型石像在当地被称为？",
+  "options": [
+   "Moai（摩艾）",
+   "Colossi（巨像）、Obelisk（方尖碑）、Statue（雕像）"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "复活节岛上的巨型石像称为摩艾(Moai)，由凝灰岩雕刻而成，岛上现存约900座，是拉帕努伊文明的遗产。",
+  "tags": [
+   "世界遗产",
+   "复活节岛",
+   "摩艾"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0028",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国神话中'盘古'的身体化作了天地万物，其中左眼变成了什么？",
+  "options": [
+   "太阳",
+   "月亮",
+   "星辰",
+   "大海"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "据《五运历年记》等记载，盘古死后左眼化为太阳，右眼化为月亮，四肢五体化为四极五岳，血液化为江河。",
+  "tags": [
+   "中国神话",
+   "盘古",
+   "创世"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0029",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'宜家'(IKEA)家具的设计理念核心是？",
+  "options": [
+   "奢华定制",
+   "民主设计（平价+美观+实用）",
+   "手工艺传承",
+   "限量艺术家具"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "宜家的核心理念是'民主设计'(Democratic Design)，追求在美观、实用、优质与可持续之间取得平衡，以平价提供设计感家具。",
+  "tags": [
+   "品牌设计",
+   "宜家",
+   "民主设计"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0030",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'天干地支'纪年法中，天干共有几个？",
+  "options": [
+   "8个",
+   "10个",
+   "12个",
+   "60个"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "天干共10个（甲乙丙丁戊己庚辛壬癸），地支12个（子丑寅卯辰巳午未申酉戌亥），组合成六十甲子循环。",
+  "tags": [
+   "传统文化",
+   "天干地支"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0031",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'上巳节'在农历哪一天？",
+  "options": [
+   "二月初二",
+   "三月初三",
+   "五月初五",
+   "七月初七"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "上巳节在农历三月初三，古代有临水祓禊、踏青、曲水流觞等习俗，王羲之《兰亭集序》即描写上巳节修禊之事。",
+  "tags": [
+   "传统节日",
+   "上巳节"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0032",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "西餐中'刀叉摆放'礼仪中，用餐中途休息时刀叉应如何摆放？",
+  "options": [
+   "刀叉交叉放于盘中呈'X'形",
+   "刀叉平行放于盘右侧",
+   "刀放盘上、叉放盘下",
+   "刀叉并拢放于盘上方"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "西餐礼仪中用餐中途休息时，刀叉交叉放于盘中呈倒'V'或'X'形，表示尚未用餐完毕；平行放置则表示用餐结束。",
+  "tags": [
+   "西餐礼仪",
+   "刀叉",
+   "餐桌礼仪"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0033",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'伊瓜苏瀑布'位于哪两个国家的交界处？",
+  "options": [
+   "巴西和阿根廷",
+   "赞比亚和津巴布韦",
+   "美国和加拿大",
+   "巴西和巴拉圭"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "伊瓜苏瀑布位于巴西和阿根廷交界处，是南美洲最大的瀑布群，由275个独立瀑布组成。",
+  "tags": [
+   "瀑布",
+   "地理",
+   "伊瓜苏"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0034",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "北欧神话中负责掌管冥界的女神是？",
+  "options": [
+   "弗丽嘉",
+   "海拉",
+   "芙蕾雅",
+   "西芙"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "海拉(Hel)是洛基的女儿，掌管冥界海尔海姆，统治非战死的亡灵。她半身生、半身死，形象恐怖。",
+  "tags": [
+   "北欧神话",
+   "海拉",
+   "冥界"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0035",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'木版年画'著名的产地不包括以下哪个？",
+  "options": [
+   "天津杨柳青",
+   "苏州桃花坞",
+   "山东潍坊杨家埠",
+   "江西景德镇"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "天津杨柳青、苏州桃花坞、山东潍坊杨家埠是中国三大木版年画产地；景德镇以瓷器闻名，不是年画产地。",
+  "tags": [
+   "传统手工艺",
+   "年画",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0036",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'瑞士国际主义风格'(International Typographic Style)的奠基人之一是？",
+  "options": [
+   "约瑟夫·穆勒-布罗克曼",
+   "大卫·卡森",
+   "保罗·兰德",
+   "米尔顿·格拉瑟"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "约瑟夫·穆勒-布罗克曼是瑞士国际主义风格的奠基人之一，以网格系统设计和客观信息传达著称。",
+  "tags": [
+   "设计史",
+   "瑞士风格",
+   "平面设计"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0037",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "伊斯兰'斋月'(Ramadan)期间，穆斯林每天从什么时间到什么时间禁食？",
+  "options": [
+   "日出到日落",
+   "日落到日出",
+   "午夜到正午",
+   "全天24小时"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "斋月期间穆斯林从日出前（晨礼）到日落（昏礼）期间禁食、禁水，日落后可以进食。斋月是伊斯兰教五功之一。",
+  "tags": [
+   "宗教节日",
+   "斋月",
+   "伊斯兰教"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0038",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'药膳'中'药食同源'的理念最早可追溯到哪部典籍？",
+  "options": [
+   "《黄帝内经》",
+   "《本草纲目》",
+   "《伤寒论》",
+   "《千金方》"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "'药食同源'理念最早见于《黄帝内经》，其中提出'五谷为养、五果为助、五畜为益、五菜为充'的饮食养生原则。",
+  "tags": [
+   "饮食文化",
+   "药膳",
+   "黄帝内经"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0039",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'圣家堂'(Sagrada Família)预计完工年份是？",
+  "options": [
+   "2026年",
+   "2030年",
+   "2040年",
+   "尚未确定"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "圣家堂自1882年开建，预计在2026年（高迪逝世100周年）基本完工，但内部装饰和附属建筑可能持续更久。",
+  "tags": [
+   "地标建筑",
+   "圣家堂",
+   "高迪"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0040",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "希腊神话中'阿喀琉斯之踵'的典故讲述的是？",
+  "options": [
+   "阿喀琉斯的宝剑",
+   "阿喀琉斯唯一的弱点",
+   "阿喀琉斯的战车",
+   "阿喀琉斯的铠甲"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "阿喀琉斯幼时被母亲倒提浸入冥河而不死，唯独脚踵未沾水成为唯一弱点。'阿喀琉斯之踵'比喻致命弱点。",
+  "tags": [
+   "希腊神话",
+   "阿喀琉斯"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0041",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'色彩学'中互补色是指色环上相隔多少度的两种颜色？",
+  "options": [
+   "90度",
+   "120度",
+   "180度",
+   "60度"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "互补色是色环上相隔180度的两种颜色，如红与绿、蓝与橙、黄与紫，互补色搭配能产生最强烈的视觉对比。",
+  "tags": [
+   "色彩理论",
+   "互补色",
+   "设计基础"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0042",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国'天干地支'组合形成的'六十甲子'循环中，第一个组合是？",
+  "options": [
+   "甲子",
+   "乙丑",
+   "丙寅",
+   "丁卯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "六十甲子以'甲子'为首，天干地支依次搭配形成六十个组合循环使用，甲子是第一个。",
+  "tags": [
+   "传统文化",
+   "天干地支",
+   "六十甲子"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0043",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'宣纸'的主要原料是什么？",
+  "options": [
+   "竹子",
+   "稻草",
+   "青檀树皮",
+   "桑树皮"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "宣纸以安徽泾县特产的青檀树皮为主要原料，辅以沙田稻草，经上百道工序制成，被誉为'纸寿千年'。",
+  "tags": [
+   "传统手工艺",
+   "宣纸",
+   "文房四宝"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0044",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'哥特式'建筑的标志性结构特征是？",
+  "options": [
+   "穹顶",
+   "飞扶壁和尖拱",
+   "圆拱和厚墙",
+   "平顶和柱廊"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "哥特式建筑以尖拱、飞扶壁和肋架拱顶为核心特征，使建筑能更高更轻，代表有巴黎圣母院、科隆大教堂等。",
+  "tags": [
+   "建筑",
+   "哥特式"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0045",
+  "stage": "platinum",
+  "category": "history",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'复活节'的计算方式是？",
+  "options": [
+   "每年3月21日后第一个满月后的第一个星期日",
+   "每年春分日",
+   "每年4月的第一个星期日",
+   "每年3月的最后一个星期日"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "复活节日期定为每年春分（3月21日）后第一个满月后的第一个星期日，因此每年日期不固定，在3月22日至4月25日之间。",
+  "tags": [
+   "西方节日",
+   "复活节"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0046",
+  "stage": "platinum",
+  "category": "life",
+  "type": "single",
+  "difficulty": 4,
+  "question": "法国'米其林指南'最初是做什么用的？",
+  "options": [
+   "餐厅评级指南",
+   "汽车旅行指南",
+   "轮胎促销赠品",
+   "旅馆推荐手册"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "米其林指南最初由米其林轮胎公司于1900年发行，目的是鼓励人们驾车旅行从而增加轮胎销量，后逐渐发展为权威的餐厅评级指南。",
+  "tags": [
+   "饮食文化",
+   "米其林",
+   "法国"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0047",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'大堡礁'位于哪个国家的海域？",
+  "options": [
+   "新西兰",
+   "澳大利亚",
+   "菲律宾",
+   "印度尼西亚"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "大堡礁位于澳大利亚东北部海域，全长约2300公里，是世界上最大的珊瑚礁系统，可从太空中观察到。",
+  "tags": [
+   "自然奇观",
+   "大堡礁",
+   "澳大利亚"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0048",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 4,
+  "question": "中国神话中'河伯'是哪条河的水神？",
+  "options": [
+   "长江",
+   "黄河",
+   "珠江",
+   "淮河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "河伯是黄河的水神，据《庄子》等记载，河伯名冯夷，渡河时被溺死而成为河神，西门豹治邺的故事即与河伯娶妇有关。",
+  "tags": [
+   "中国神话",
+   "河伯",
+   "黄河"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0049",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 4,
+  "question": "'Bauhaus'学校在德国经历了三座城市，顺序是？",
+  "options": [
+   "魏玛-德绍-柏林",
+   "柏林-魏玛-德绍",
+   "德绍-魏玛-柏林",
+   "魏玛-柏林-德绍"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "包豪斯学校1919年创建于魏玛，1925年迁至德绍，1932年迁至柏林，1933年被纳粹关闭。三地时期代表了包豪斯发展的不同阶段。",
+  "tags": [
+   "设计史",
+   "包豪斯",
+   "德国"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0050",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些属于中国传统'二十四节气'中的春季节气？",
+  "options": [
+   "立春",
+   "雨水",
+   "谷雨",
+   "小满",
+   "惊蛰"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "春季六个节气为立春、雨水、惊蛰、春分、清明、谷雨。小满是夏季节气。",
+  "tags": [
+   "节气",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0051",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是制作啤酒的基本原料？",
+  "options": [
+   "大麦",
+   "啤酒花",
+   "酵母",
+   "葡萄",
+   "水"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "啤酒的基本原料是水、麦芽（大麦）、啤酒花和酵母；葡萄是葡萄酒的原料，与啤酒无关。",
+  "tags": [
+   "酒文化",
+   "啤酒",
+   "酿造"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0052",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些属于世界'新七大奇迹'？",
+  "options": [
+   "万里长城",
+   "佩特拉古城",
+   "罗马斗兽场",
+   "泰姬陵",
+   "马丘比丘"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "世界新七大奇迹包括长城、佩特拉、马丘比丘、奇琴伊察金字塔、罗马斗兽场、泰姬陵和基督像。注意：泰姬陵在列表中，罗马斗兽场也在列表中。实际上这五个都在新七大奇迹之列。",
+  "tags": [
+   "世界奇迹",
+   "旅游"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0053",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是北欧神话中的著名神祇？",
+  "options": [
+   "奥丁",
+   "托尔",
+   "洛基",
+   "阿努比斯",
+   "海姆达尔"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "奥丁、托尔、洛基、海姆达尔都是北欧神话中的神祇；阿努比斯是埃及神话中的死神，不属于北欧神话。",
+  "tags": [
+   "北欧神话",
+   "神祇"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0054",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是'后现代主义'设计的特征？",
+  "options": [
+   "历史文脉的引用",
+   "装饰性的回归",
+   "严格的网格系统','戏谑与折衷",
+   "功能至上"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "后现代主义设计反对现代主义的'功能至上'和'网格系统'，主张引用历史元素、回归装饰、采用戏谑折衷的手法。",
+  "tags": [
+   "设计史",
+   "后现代主义"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0055",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些节日与'灯'有关？",
+  "options": [
+   "元宵节",
+   "中秋节",
+   "排灯节",
+   "万圣节",
+   "中元节"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "元宵节赏花灯、排灯节点灯庆祝、中元节放河灯都与灯有关；中秋节以月为主，万圣节以南瓜灯为主但灯不是核心主题。",
+  "tags": [
+   "传统节日",
+   "灯",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0056",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是意大利的经典菜肴或食材？",
+  "options": [
+   "帕尔玛火腿",
+   "寿司",
+   "提拉米苏",
+   "泡菜",
+   "意式薄饼(Pizza)"
+  ],
+  "answer": [
+   0,
+   2,
+   4
+  ],
+  "explanation": "帕尔玛火腿、提拉米苏和Pizza都是意大利经典美食；寿司是日本料理，泡菜是韩国料理。",
+  "tags": [
+   "饮食文化",
+   "意大利料理"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0057",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些建筑由建筑师贝聿铭设计？",
+  "options": [
+   "卢浮宫玻璃金字塔",
+   "香港中银大厦",
+   "悉尼歌剧院",
+   "苏州博物馆",
+   "古根海姆博物馆（毕尔巴鄂）"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "卢浮宫玻璃金字塔、香港中银大厦和苏州博物馆都是贝聿铭的作品；悉尼歌剧院由约恩·乌松设计，毕尔巴鄂古根海姆由盖里设计。",
+  "tags": [
+   "建筑",
+   "贝聿铭",
+   "地标"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0058",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是中国神话中的'上古四凶'？",
+  "options": [
+   "饕餮",
+   "混沌",
+   "穷奇",
+   "梼杌",
+   "白泽"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "上古四凶为饕餮、混沌、穷奇、梼杌，出自《左传》；白泽是祥瑞之兽，不属于四凶。",
+  "tags": [
+   "中国神话",
+   "四凶",
+   "神兽"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0059",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些属于中国'四大名锦'？",
+  "options": [
+   "蜀锦",
+   "宋锦",
+   "云锦",
+   "壮锦",
+   "缂丝"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "中国四大名锦为蜀锦、宋锦、云锦、壮锦；缂丝是另一种丝织技艺，不属于四大名锦之列。",
+  "tags": [
+   "传统手工艺",
+   "名锦",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0060",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是现代主义建筑的核心理念？",
+  "options": [
+   "形式追随功能",
+   "装饰即罪恶",
+   "少即是多",
+   "历史主义复兴",
+   "机器美学"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "现代主义建筑倡导'形式追随功能'(沙利文)、'装饰即罪恶'(卢斯)、'少即是多'(密斯)和机器美学；历史主义复兴属于后现代主义。",
+  "tags": [
+   "建筑",
+   "现代主义",
+   "设计理念"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0061",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些属于中国'非物质文化遗产'名录中的传统戏剧？",
+  "options": [
+   "京剧",
+   "昆曲",
+   "越剧",
+   "豫剧",
+   "话剧"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "京剧、昆曲、越剧、豫剧均被列入国家级或联合国非遗名录；话剧是20世纪初引入的西方戏剧形式，不属于传统戏剧非遗。",
+  "tags": [
+   "非遗",
+   "传统戏剧",
+   "戏曲"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0062",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是西方国家的重要传统节日？",
+  "options": [
+   "感恩节",
+   "圣诞节",
+   "春节",
+   "复活节",
+   "排灯节"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "感恩节、圣诞节、复活节是西方传统节日；春节是中国传统节日，排灯节是印度教节日。",
+  "tags": [
+   "西方节日",
+   "传统节日"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0063",
+  "stage": "platinum",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是日本清酒的分类术语？",
+  "options": [
+   "吟酿",
+   "纯米",
+   "大吟酿",
+   "陈年",
+   "本酿造"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "吟酿、纯米、大吟酿、本酿造都是日本清酒的等级分类术语；'陈年'不是清酒的标准分类术语。",
+  "tags": [
+   "酒文化",
+   "清酒",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0064",
+  "stage": "platinum",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些位于地中海沿岸？",
+  "options": [
+   "巴塞罗那",
+   "雅典",
+   "威尼斯",
+   "开罗",
+   "尼斯"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "巴塞罗那、雅典、威尼斯和尼斯都位于地中海沿岸；开罗位于尼罗河畔，不直接临地中海。",
+  "tags": [
+   "地理",
+   "旅游",
+   "地中海"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0065",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是希腊神话中赫拉克勒斯完成的'十二功绩'？",
+  "options": [
+   "斩杀涅墨亚狮子",
+   "猎获刻律涅亚牝鹿",
+   "盗取金羊毛",
+   "清理奥吉亚斯牛圈",
+   "驯服刻耳柏洛斯"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "斩杀涅墨亚狮子、猎获刻律涅亚牝鹿、清理奥吉亚斯牛圈、驯服刻耳柏洛斯都是赫拉克勒斯十二功绩；盗取金羊毛是伊阿宋和阿尔戈英雄的故事。",
+  "tags": [
+   "希腊神话",
+   "赫拉克勒斯",
+   "十二功绩"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0066",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是'日式美学'(Japanese Aesthetics)的核心概念？",
+  "options": [
+   "侘寂(Wabi-Sabi)",
+   "物哀(Mono no aware)",
+   "幽玄(Yūgen)",
+   "极简主义(Minimalism)",
+   "巴洛克(Baroque)"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "侘寂、物哀、幽玄是日式美学的核心概念，强调不完美、无常和深邃之美；极简主义虽受日本影响但非日本传统美学概念；巴洛克是欧洲艺术风格。",
+  "tags": [
+   "设计美学",
+   "日式美学",
+   "侘寂"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0067",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是中国传统陶瓷的著名窑口？",
+  "options": [
+   "汝窑",
+   "钧窑",
+   "官窑",
+   "哥窑",
+   "定窑"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "汝窑、钧窑、官窑、哥窑、定窑合称'五大名窑'，是宋代瓷器的最高水平代表。",
+  "tags": [
+   "传统手工艺",
+   "陶瓷",
+   "五大名窑"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0068",
+  "stage": "platinum",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是中国的传统'四大发明'？",
+  "options": [
+   "造纸术",
+   "活字印刷术",
+   "火药",
+   "指南针",
+   "地动仪"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "四大发明为造纸术、活字印刷术、火药和指南针；地动仪是张衡发明的，不在四大发明之列。",
+  "tags": [
+   "传统文化",
+   "四大发明"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0069",
+  "stage": "platinum",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些节日与'祭祀祖先'的习俗直接相关？",
+  "options": [
+   "清明节",
+   "中元节",
+   "重阳节",
+   "情人节",
+   "寒衣节"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "清明节扫墓、中元节祭祖、重阳节敬老祭祖、寒衣节送寒衣祭祖都直接相关；情人节与祭祖无关。",
+  "tags": [
+   "传统节日",
+   "祭祖",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_platinum_0070",
+  "stage": "platinum",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 4,
+  "question": "以下哪些是著名的工业设计经典产品？",
+  "options": [
+   "包豪斯Wassily椅",
+   "博朗SK4唱片机('白雪公主之棺')",
+   "iPhone",
+   "可口可乐弧形瓶",
+   "哥特式教堂"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "Wassily椅、博朗SK4唱片机、iPhone和可口可乐弧形瓶都是工业设计的经典案例；哥特式教堂是建筑艺术而非工业产品。",
+  "tags": [
+   "工业设计",
+   "经典产品"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0001",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国传统'寒衣节'在农历哪一天？",
+  "options": [
+   "十月初一",
+   "十月十五",
+   "十一月初一",
+   "九月十五"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "寒衣节在农历十月初一，与清明节、中元节并称中国传统的三大'鬼节'，人们在这一天为亡故亲人焚烧纸衣御寒。",
+  "tags": [
+   "传统节日",
+   "寒衣节",
+   "祭祀"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0002",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "普洱茶的'生茶'和'熟茶'的主要区别在于？",
+  "options": [
+   "产地不同",
+   "采摘季节不同','是否经过人工渥堆发酵",
+   "茶树品种不同"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "普洱生茶未经人工渥堆发酵，自然陈化；熟茶经过人工渥堆发酵加速转化，口感更醇厚。渥堆工艺于1973年开发。",
+  "tags": [
+   "茶文化",
+   "普洱茶",
+   "发酵"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0003",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'大蓝洞'(Great Blue Hole)位于哪个国家海域？",
+  "options": [
+   "澳大利亚",
+   "伯利兹",
+   "巴哈马",
+   "马尔代夫"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "大蓝洞位于中美洲伯利兹海岸约100公里处，是一个直径约300米、深约124米的海洋天坑，是著名潜水胜地。",
+  "tags": [
+   "自然奇观",
+   "大蓝洞",
+   "伯利兹"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0004",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "希腊神话中'俄狄浦斯'的悲剧核心是？",
+  "options": [
+   "弑父娶母",
+   "被神诅咒永生",
+   "被变成动物",
+   "流亡海外"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "俄狄浦斯王 unknowingly 杀父娶母，发现真相后自刺双目流亡，是希腊悲剧的典范。弗洛伊德以此命名'俄狄浦斯情结'。",
+  "tags": [
+   "希腊神话",
+   "俄狄浦斯",
+   "悲剧"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0005",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'维也纳分离派'(Vienna Secession)的代表人物是？",
+  "options": [
+   "古斯塔夫·克里姆特",
+   "埃贡·席勒",
+   "奥斯卡·柯克西卡",
+   "阿道夫·路斯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "克里姆特是维也纳分离派的创始人和代表人物，该流派主张'每个时代有它自己的艺术'，以装饰性金箔和象征主义风格著称。",
+  "tags": [
+   "艺术",
+   "分离派",
+   "克里姆特"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0006",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'天中节'是哪个传统节日的别称？",
+  "options": [
+   "端午节",
+   "中秋节",
+   "重阳节",
+   "七夕节"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "端午节又称天中节，因古人认为午时太阳行至中天（天中），阳气最盛。端午的'午'通'五'，在古代又有多种别称。",
+  "tags": [
+   "传统节日",
+   "端午",
+   "别称"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0007",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国'满汉全席'源于哪个朝代？",
+  "options": [
+   "唐朝",
+   "宋朝",
+   "明朝",
+   "清朝"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "满汉全席源于清代，是满族和汉族菜点精华的集大成者，最初为清宫御膳，后流传民间，一般有108道菜点。",
+  "tags": [
+   "饮食文化",
+   "满汉全席",
+   "清代"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0008",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'圣彼得大教堂'的穹顶由哪位建筑师设计？",
+  "options": [
+   "布拉曼特",
+   "米开朗基罗",
+   "贝尔尼尼",
+   "拉斐尔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "米开朗基罗于1546年接手圣彼得大教堂工程，设计了标志性的双层穹顶，直径42米，是文艺复兴建筑的巅峰之作。",
+  "tags": [
+   "建筑",
+   "圣彼得大教堂",
+   "文艺复兴"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0009",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "北欧神话中'诸神的黄昏'后，新世界的主宰神是？",
+  "options": [
+   "维达尔和瓦利",
+   "巴德尔和霍德尔",
+   "奥丁复活",
+   "以上都不完全正确"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "诸神的黄昏后，巴德尔和霍德尔从冥界回归，在新世界中共同统治。同时幸存的神还有维达尔和瓦利，人类幸存者利普和利普特拉西尔繁衍新人类。",
+  "tags": [
+   "北欧神话",
+   "诸神的黄昏",
+   "重生"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0010",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'风格派'(De Stijl)运动的核心人物和理论家是？",
+  "options": [
+   "皮特·蒙德里安",
+   "特奥·凡·杜斯堡",
+   "赫里特·里特费尔德",
+   "安东尼·普瑞多克"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "凡·杜斯堡是风格派的创始人和理论家，于1917年创办《风格》杂志，蒙德里安是核心艺术家，但理论体系和组织由杜斯堡主导。",
+  "tags": [
+   "设计史",
+   "风格派",
+   "杜斯堡"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0011",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'花朝节'又称'百花生日'，在农历哪一天？",
+  "options": [
+   "二月初二",
+   "二月十二",
+   "二月十五",
+   "三月初三"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "花朝节一般在农历二月十二（也有二月初二或十五的说法），是百花的生日，古人有赏花、种花、吃花糕的习俗。",
+  "tags": [
+   "传统节日",
+   "花朝节",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0012",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "西班牙'伊比利亚火腿'(Jamón Ibérico)的顶级品种猪主要食用什么饲料？",
+  "options": [
+   "玉米",
+   "橡果(Dehesa)",
+   "小麦",
+   "大豆"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "顶级伊比利亚火腿(Bellota级)的伊比利亚黑猪以橡果(Dehesa橡树林牧场)为食，脂肪渗入肌肉形成独特的大理石纹路和坚果风味。",
+  "tags": [
+   "饮食文化",
+   "伊比利亚火腿",
+   "西班牙"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0013",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'阿尔罕布拉宫'位于西班牙的哪个城市？",
+  "options": [
+   "巴塞罗那",
+   "塞维利亚",
+   "格拉纳达",
+   "马德里"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "阿尔罕布拉宫位于西班牙格拉纳达，是纳斯里德王朝的宫殿城堡，伊斯兰建筑艺术的杰作，1984年被列入世界遗产。",
+  "tags": [
+   "世界遗产",
+   "阿尔罕布拉宫",
+   "西班牙"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0014",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国神话'三皇五帝'中，被普遍认为'三皇'不包括以下哪位？",
+  "options": [
+   "伏羲",
+   "女娲",
+   "炎帝",
+   "蚩尤"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "三皇一般指伏羲、女娲（或神农）和燧人（或祝融），炎帝也常被列入。蚩尤是与黄帝作战的九黎族首领，不属于三皇五帝之列。",
+  "tags": [
+   "中国神话",
+   "三皇五帝",
+   "蚩尤"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0015",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'缂丝'工艺的最大特点是？",
+  "options": [
+   "通经通纬",
+   "通经断纬",
+   "无经无纬",
+   "断经通纬"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "缂丝采用'通经断纬'技法，经线贯穿而纬线按图案分段织入，正反两面图案一致，有'一寸缂丝一寸金'之说。",
+  "tags": [
+   "传统手工艺",
+   "缂丝",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0016",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'塑性数字理论'(Modulor)是由哪位建筑师提出的？",
+  "options": [
+   "勒·柯布西耶",
+   "瓦尔特·格罗皮乌斯",
+   "弗兰克·劳埃德·赖特",
+   "阿尔瓦·阿尔托"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "柯布西耶提出塑性数字(Modulor)理论，基于人体比例和黄金分割建立建筑尺度系统，试图将人体尺度融入建筑设计。",
+  "tags": [
+   "建筑理论",
+   "柯布西耶",
+   "模度"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0017",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'填仓节'是中国传统节日，在农历哪一天？",
+  "options": [
+   "正月二十五",
+   "二月初二",
+   "正月十五",
+   "腊月二十三"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "填仓节在农历正月二十五，是祈求仓廪充实、五谷丰登的传统节日，有'打囤填仓'的民俗活动。",
+  "tags": [
+   "传统节日",
+   "填仓节",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0018",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "法国'五大一级酒庄'(First Growth/Premier Cru)中，最早被评为一级庄的是？",
+  "options": [
+   "拉菲(Lafite)",
+   "拉图(Latour)",
+   "玛歌(Margaux)",
+   "侯伯王(Haut-Brion)"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "侯伯王酒庄在1855年波尔多分级中是唯一来自格拉夫产区的一级庄，也是历史记载中最早获得'一级庄'声誉的酒庄（可追溯至17世纪）。",
+  "tags": [
+   "酒文化",
+   "葡萄酒",
+   "法国",
+   "一级庄"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0019",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'高迪的巴特罗之家'的外墙设计灵感主要来自什么？",
+  "options": [
+   "海洋波浪",
+   "龙鳞和骨骼','花卉植物",
+   "星空银河"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴特罗之家的外墙设计融合了龙鳞（彩色马赛克瓦片）和骨骼（阳台柱）等元素，据说灵感来自圣乔治屠龙的传说。",
+  "tags": [
+   "建筑",
+   "高迪",
+   "巴特罗之家"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0020",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国神话'涿鹿之战'交战双方是？",
+  "options": [
+   "黄帝与炎帝",
+   "黄帝与蚩尤",
+   "炎帝与蚩尤",
+   "颛顼与共工"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "涿鹿之战是黄帝与蚩尤之间的战争，黄帝联合炎帝部落击败蚩尤的九黎族，奠定了华夏文明的基础。",
+  "tags": [
+   "中国神话",
+   "涿鹿之战",
+   "黄帝",
+   "蚩尤"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0021",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'巴巴拉-纳吉(Skopje)后现代主义'运动中，以下哪位建筑师的作品以'少即是乏味'(Less is a bore)为信条？",
+  "options": [
+   "罗伯特·文丘里",
+   "菲利普·约翰逊",
+   "诺曼·福斯特",
+   "伦佐·皮亚诺"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "罗伯特·文丘里提出'少即是乏味'，反对密斯·凡德罗的'少即是多'，其著作《建筑的复杂性与矛盾性》是后现代主义建筑的宣言。",
+  "tags": [
+   "建筑",
+   "后现代主义",
+   "文丘里"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0022",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国'二十八宿'分为四象，南方七宿对应的神兽是？",
+  "options": [
+   "青龙",
+   "白虎",
+   "朱雀",
+   "玄武"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "二十八宿分为四象：东方青龙、西方白虎、南方朱雀、北方玄武，各领七宿。",
+  "tags": [
+   "传统文化",
+   "二十八宿",
+   "四象"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0023",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'花丝镶嵌'工艺的核心技法是？",
+  "options": [
+   "掐丝填焊",
+   "拉丝编织','锤揲','铸造镂空"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "花丝镶嵌以金、银丝为材，通过掐、填、攒、焊等技法制作精细饰品，是皇家首饰工艺，2008年被列入国家级非遗。",
+  "tags": [
+   "传统手工艺",
+   "花丝镶嵌",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0024",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'Less is more'(少即是多)这句话出自哪位建筑师？",
+  "options": [
+   "密斯·凡德罗",
+   "勒·柯布西耶",
+   "路易斯·沙利文",
+   "弗兰克·劳埃德·赖特"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "'少即是多'是密斯·凡德罗的名言，成为现代主义建筑'极简主义'的核心信条，影响了20世纪建筑和设计的发展。",
+  "tags": [
+   "设计理念",
+   "密斯凡德罗",
+   "现代主义"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0025",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'观莲节'又称'莲花生日'，在农历哪一天？",
+  "options": [
+   "五月初五",
+   "六月二十四",
+   "七月十五",
+   "八月十五"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "观莲节在农历六月二十四，又称莲花生日，古人有赏荷、采莲、饮莲花酒的习俗，是夏季的传统节日。",
+  "tags": [
+   "传统节日",
+   "观莲节",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0026",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "日本'怀石料理'中'一汁三菜'的标准构成是？",
+  "options": [
+   "一汤三菜",
+   "一汁三菜（汤+三道菜）",
+   "三汤一菜",
+   "一汁五菜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "怀石料理的基本形式是'一汁三菜'：一道汤（味噌汁）和三道菜（向付、煮物、烧物），后发展出更复杂的多道式。",
+  "tags": [
+   "饮食文化",
+   "怀石料理",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0027",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'圣家堂'内部柱林设计的灵感来自什么自然元素？",
+  "options": [
+   "珊瑚礁",
+   "森林树木",
+   "水晶结构",
+   "蜂巢"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "高迪设计圣家堂内部柱林时以森林树木为灵感，柱子像树干一样分叉支撑拱顶，光线通过彩色玻璃窗如穿过树叶般洒落，营造出'石林圣殿'的效果。",
+  "tags": [
+   "建筑",
+   "圣家堂",
+   "高迪"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0028",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "希腊神话中'坦塔罗斯'受到的惩罚是？",
+  "options": [
+   "推石上山",
+   "站在水中喝不到水、头上有果树吃不到果",
+   "被鹰啄食肝脏",
+   "永远背负天空"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "坦塔罗斯因欺骗众神被罚站在齐颈的水中，口渴时水退去，头上有果树但伸手时枝条升高，永远无法满足饥渴——'坦塔罗斯式折磨'由此得名。",
+  "tags": [
+   "希腊神话",
+   "坦塔罗斯",
+   "惩罚"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0029",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'UI设计'中'菲茨定律'(Fitts's Law)描述的是？",
+  "options": [
+   "点击目标时间与目标大小和距离的关系",
+   "用户阅读模式','色彩对情绪的影响",
+   "界面响应时间的标准"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "菲茨定律指出到达目标的时间与目标距离成正比、与目标大小成反比，是UI设计中按钮大小和位置布局的重要理论依据。",
+  "tags": [
+   "UI设计",
+   "交互设计",
+   "菲茨定律"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0030",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 5,
+  "question": "中国'七曜'指的是哪七个天体？",
+  "options": [
+   "日月和五大行星",
+   "北斗七星",
+   "七星剑",
+   "七颗恒星"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "七曜指日（太阳）、月（太阴）和金、木、水、火、土五大行星，古代用于纪日，后影响日本的星期命名。",
+  "tags": [
+   "传统文化",
+   "七曜",
+   "天文"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0031",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'建盏'是宋代著名的茶盏，主要产于哪里？",
+  "options": [
+   "浙江龙泉",
+   "福建建阳",
+   "江西景德镇",
+   "河南汝州"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "建盏产于福建建阳水吉镇，以黑釉和自然形成的兔毫、油滴、曜变等斑纹闻名，是宋代点茶文化的标志性茶器。",
+  "tags": [
+   "传统手工艺",
+   "建盏",
+   "宋代",
+   "茶器"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0032",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'色彩空间sRGB'中的's'代表什么？",
+  "options": [
+   "standard(标准)",
+   "small(小)",
+   "screen(屏幕)",
+   "simple(简单)"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "sRGB中的's'代表standard，即标准RGB色彩空间，由惠普和微软于1996年联合开发，是互联网和显示器最通用的色彩标准。",
+  "tags": [
+   "色彩理论",
+   "sRGB",
+   "设计基础"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0033",
+  "stage": "diamond",
+  "category": "history",
+  "type": "single",
+  "difficulty": 5,
+  "question": "印度'洒红节'(Holi)主要庆祝什么？",
+  "options": [
+   "新年",
+   "丰收",
+   "善胜恶、色彩和春天的到来",
+   "排灯节"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "洒红节（Holi）是印度教春节，象征善胜恶、冬天过去春天来临，人们互相抛洒彩色粉末和水欢庆，充满节日色彩。",
+  "tags": [
+   "外国节日",
+   "洒红节",
+   "印度"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0034",
+  "stage": "diamond",
+  "category": "life",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'意大利咖啡文化'中'Caffè sospeso'（待用咖啡）的含义是？",
+  "options": [
+   "外带咖啡",
+   "预先付款留给陌生人的咖啡",
+   "加奶咖啡",
+   "冰镇咖啡"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "'待用咖啡'是那不勒斯的慈善传统，顾客多付一杯咖啡钱留给后来需要的人免费领取，体现了咖啡文化中的人情温暖。",
+  "tags": [
+   "咖啡文化",
+   "意大利",
+   "待用咖啡"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0035",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 5,
+  "question": "'泰姬陵'的设计风格融合了哪几种建筑元素？",
+  "options": [
+   "仅伊斯兰建筑",
+   "波斯、伊斯兰和印度建筑",
+   "仅印度教建筑",
+   "希腊和罗马建筑"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "泰姬陵由莫卧儿皇帝沙贾汗为其妻建造，融合了波斯、伊斯兰和印度建筑元素，以白色大理石和精确的对称布局闻名。",
+  "tags": [
+   "世界遗产",
+   "泰姬陵",
+   "印度",
+   "建筑"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0036",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是中国少数民族的传统节日？",
+  "options": [
+   "泼水节",
+   "火把节",
+   "那达慕大会",
+   "圣诞节",
+   "开斋节"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "泼水节（傣族）、火把节（彝族）、那达慕（蒙古族）、开斋节（回族等穆斯林民族）都是少数民族节日；圣诞节是西方节日。",
+  "tags": [
+   "民俗",
+   "少数民族节日"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0037",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是法国葡萄酒产区？",
+  "options": [
+   "波尔多",
+   "勃艮第",
+   "托斯卡纳",
+   "香槟",
+   "纳帕谷"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "波尔多、勃艮第和香槟都是法国著名葡萄酒产区；托斯卡纳在意大利，纳帕谷在美国加州。",
+  "tags": [
+   "酒文化",
+   "葡萄酒",
+   "法国产区"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0038",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是文艺复兴时期的代表性建筑？",
+  "options": [
+   "佛罗伦萨大教堂穹顶",
+   "圣彼得大教堂",
+   "巴黎圣母院",
+   "圆厅别墅(Villa Rotonda)",
+   "凡尔赛宫"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "佛罗伦萨大教堂穹顶（布鲁内莱斯基）、圣彼得大教堂和圆厅别墅（帕拉第奥）是文艺复兴建筑代表；巴黎圣母院是哥特式，凡尔赛宫是巴洛克。",
+  "tags": [
+   "建筑",
+   "文艺复兴",
+   "地标"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0039",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些神话人物与'洪水'传说有关？",
+  "options": [
+   "大禹",
+   "诺亚",
+   "鲧",
+   "普罗米修斯",
+   "女娲"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "大禹治水、诺亚方舟、鲧筑堤治水、女娲补天止洪水都与洪水传说相关；普罗米修斯盗火与洪水无关。",
+  "tags": [
+   "神话",
+   "洪水传说",
+   "中外神话"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0040",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是现代设计中常用的设计思维(Design Thinking)方法？",
+  "options": [
+   "同理心调研",
+   "头脑风暴",
+   "原型制作",
+   "用户测试",
+   "瀑布开发模型"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "同理心调研、头脑风暴、原型制作和用户测试都是设计思维的核心方法；瀑布开发模型是传统软件工程方法，不属于设计思维。",
+  "tags": [
+   "设计方法论",
+   "设计思维",
+   "UX"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0041",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些习俗与端午节有关？",
+  "options": [
+   "赛龙舟",
+   "挂艾草",
+   "佩香囊",
+   "赏月",
+   "饮雄黄酒"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "赛龙舟、挂艾草、佩香囊、饮雄黄酒都是端午节的传统习俗；赏月是中秋节的习俗。",
+  "tags": [
+   "传统节日",
+   "端午",
+   "习俗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0042",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是茶道'工夫茶'的标准冲泡器具？",
+  "options": [
+   "盖碗或紫砂壶",
+   "公道杯",
+   "品茗杯",
+   "茶刀",
+   "闻香杯"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "工夫茶常用盖碗/紫砂壶、公道杯、品茗杯和闻香杯；茶刀主要用于撬普洱茶饼，不是标准工夫茶器具。",
+  "tags": [
+   "茶文化",
+   "工夫茶",
+   "茶具"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0043",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是世界著名的哥特式大教堂？",
+  "options": [
+   "巴黎圣母院",
+   "科隆大教堂",
+   "米兰大教堂",
+   "圣彼得大教堂",
+   "威斯敏斯特大教堂"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "巴黎圣母院、科隆大教堂、米兰大教堂和威斯敏斯特大教堂都是哥特式建筑；圣彼得大教堂是文艺复兴/巴洛克建筑。",
+  "tags": [
+   "建筑",
+   "哥特式",
+   "教堂"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0044",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是希腊神话中涉及'冥界'的元素？",
+  "options": [
+   "斯提克斯河",
+   "塔耳塔洛斯",
+   "忘川(Lethe)",
+   "阿斯加德",
+   "刻耳柏洛斯"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "斯提克斯河（冥河）、塔耳塔洛斯（冥界最深处）、忘川（遗忘之河）和刻耳柏洛斯（冥界守门犬）都属希腊冥界；阿斯加德是北欧神话的神域。",
+  "tags": [
+   "希腊神话",
+   "冥界"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0045",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是'交互设计'的十大可用性原则（尼尔森十大原则）中的内容？",
+  "options": [
+   "系统状态可见性",
+   "用户控制与自由",
+   "一致性与标准化",
+   "华丽的视觉特效",
+   "错误预防"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "系统状态可见性、用户控制与自由、一致性与标准化和错误预防都是尼尔森十大可用性原则；华丽的视觉特效不属于该原则。",
+  "tags": [
+   "交互设计",
+   "尼尔森原则",
+   "UX"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0046",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是中国古代瓷器的著名釉色品种？",
+  "options": [
+   "汝窑天青釉",
+   "钧窑窑变釉",
+   "建盏曜变釉",
+   "青花釉里红",
+   "唐三彩黄绿釉"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "汝窑天青、钧窑窑变、建盏曜变和青花釉里红都是著名的瓷器釉色品种；唐三彩是低温铅釉陶器，不是瓷器。",
+  "tags": [
+   "传统手工艺",
+   "瓷器",
+   "釉色"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0047",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是中国古代的'四大民间传说'？",
+  "options": [
+   "牛郎织女",
+   "白蛇传",
+   "孟姜女哭长城",
+   "梁山伯与祝英台",
+   "西游记"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "中国四大民间传说为牛郎织女、白蛇传、孟姜女哭长城、梁山伯与祝英台。西游记是神魔小说，不属于民间传说。",
+  "tags": [
+   "民间传说",
+   "传统文化"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0048",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是色彩管理中的标准色彩空间？",
+  "options": [
+   "sRGB",
+   "Adobe RGB",
+   "ProPhoto RGB",
+   "CMYK",
+   "RGB-D"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "sRGB、Adobe RGB、ProPhoto RGB和CMYK都是标准色彩空间；RGB-D是深度图像格式，不是色彩空间。",
+  "tags": [
+   "色彩理论",
+   "色彩空间",
+   "设计"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0049",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些节日与'灯'或'光'直接相关？",
+  "options": [
+   "元宵节",
+   "排灯节",
+   "中秋节",
+   "万圣节南瓜灯",
+   "圣诞节点灯"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "元宵节赏灯、排灯节、万圣节南瓜灯和圣诞节点灯都与灯光直接相关；中秋节以赏月为核心，不以灯为核心。",
+  "tags": [
+   "传统节日",
+   "灯",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0050",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是威士忌的主要类型（按产地分类）？",
+  "options": [
+   "苏格兰威士忌",
+   "爱尔兰威士忌",
+   "波本威士忌",
+   "龙舌兰",
+   "日本威士忌"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "苏格兰、爱尔兰、波本（美国）和日本威士忌都是主要产地类型；龙舌兰是墨西哥产蒸馏酒，不是威士忌。",
+  "tags": [
+   "酒文化",
+   "威士忌"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0051",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是联合国教科文组织世界遗产中的'文化与自然双重遗产'？",
+  "options": [
+   "泰山",
+   "黄山",
+   "峨眉山-乐山大佛",
+   "武夷山",
+   "故宫"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "泰山、黄山、峨眉山-乐山大佛、武夷山均为世界文化与自然双重遗产；故宫仅为文化遗产。",
+  "tags": [
+   "世界遗产",
+   "双重遗产"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0052",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是《山海经》中记载的异兽？",
+  "options": [
+   "九尾狐",
+   "穷奇",
+   "饕餮",
+   "独角兽",
+   "凤凰"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "九尾狐、穷奇、饕餮和凤凰都见于《山海经》记载；独角兽是西方神话生物，不出现在《山海经》中。",
+  "tags": [
+   "中国神话",
+   "山海经",
+   "异兽"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0053",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是时尚界的'奢侈品集团'？",
+  "options": [
+   "LVMH",
+   "Kering(开云)",
+   "Richemont(历峰)",
+   "Swatch Group",
+   "宜家(IKEA)"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "LVMH、开云、历峰和Swatch Group都是奢侈品/高端品牌集团；宜家是大众家具品牌，不属于奢侈品集团。",
+  "tags": [
+   "时尚",
+   "奢侈品",
+   "品牌"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0054",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些属于中国古代'六艺'？",
+  "options": [
+   "礼",
+   "乐",
+   "射",
+   "御",
+   "书"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "六艺为礼、乐、射、御、书、数，是古代君子需掌握的六种基本才能。五个选项都属于六艺。",
+  "tags": [
+   "传统文化",
+   "六艺"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0055",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些属于中国传统'漆器'工艺技法？",
+  "options": [
+   "雕漆",
+   "螺钿",
+   "戗金",
+   "脱胎",
+   "掐丝珐琅"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "雕漆、螺钿、戗金和脱胎都是传统漆器工艺技法；掐丝珐琅（景泰蓝）是金属胎珐琅工艺，不属于漆器。",
+  "tags": [
+   "传统手工艺",
+   "漆器",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0056",
+  "stage": "diamond",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是可持续设计的核心理念？",
+  "options": [
+   "可回收材料使用",
+   "生命周期评估(LCA)",
+   "计划性报废",
+   "碳足迹最小化",
+   "模块化设计便于维修"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation": "可回收材料、LCA评估、碳足迹最小化和模块化维修都是可持续设计理念；'计划性报废'故意缩短产品寿命，与可持续设计相反。",
+  "tags": [
+   "设计理念",
+   "可持续设计",
+   "环保"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0057",
+  "stage": "diamond",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是佛教的重要节日？",
+  "options": [
+   "浴佛节",
+   "盂兰盆节",
+   "腊八节",
+   "排灯节",
+   "圣诞节"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "浴佛节（佛诞日）、盂兰盆节和中元节、腊八节（佛成道日）都与佛教相关；排灯节是印度教节日，圣诞节是基督教节日。",
+  "tags": [
+   "宗教节日",
+   "佛教"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0058",
+  "stage": "diamond",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是'分子料理'中常用的技术？",
+  "options": [
+   "球化(Spherification)",
+   "乳化(Emulsification)",
+   "液氮速冻",
+   "真空低温慢煮(Sous-vide)",
+   "大火快炒"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "球化、乳化、液氮速冻和真空低温慢煮都是分子料理常用技术；大火快炒是传统烹饪技法。",
+  "tags": [
+   "饮食文化",
+   "分子料理",
+   "烹饪技术"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0059",
+  "stage": "diamond",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是'丝绸之路'沿线的重要历史城市？",
+  "options": [
+   "敦煌",
+   "撒马尔罕",
+   "君士坦丁堡(伊斯坦布尔)",
+   "马丘比丘",
+   "长安(西安)"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "敦煌、撒马尔罕、君士坦丁堡和长安都是丝绸之路沿线重镇；马丘比丘在秘鲁，与丝绸之路无关。",
+  "tags": [
+   "世界遗产",
+   "丝绸之路",
+   "历史城市"
+  ]
+ },
+ {
+  "id": "q_s6_diamond_0060",
+  "stage": "diamond",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 5,
+  "question": "以下哪些是希腊神话中引发特洛伊战争的关键因素？",
+  "options": [
+   "金苹果之争",
+   "帕里斯拐走海伦",
+   "阿伽门农的野心",
+   "木马计",
+   "希腊诸神的干预"
+  ],
+  "answer": [
+   0,
+   1,
+   4
+  ],
+  "explanation": "金苹果之争导致帕里斯获得阿佛洛狄忒的帮助，帕里斯拐走海伦引发战争，希腊诸神的干预推动了战争进程；木马计是战争末期的策略而非引发因素。",
+  "tags": [
+   "希腊神话",
+   "特洛伊战争"
+  ]
+ },
+ {
+  "id": "q_s6_king_0001",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国古代'雩祭'是一种什么样的祭祀仪式？",
+  "options": [
+   "祭祀火神",
+   "求雨祭祀",
+   "祭祀山神",
+   "祭祀谷神"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "雩祭是古代求雨的祭祀仪式，由天子或诸侯主持，通过舞蹈祈祷降雨以保丰收。《礼记》中有'舞雩'的记载。",
+  "tags": [
+   "传统节日",
+   "祭祀",
+   "雩祭"
+  ]
+ },
+ {
+  "id": "q_s6_king_0002",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国'黄酒'按含糖量分类，'元红'酒属于哪种类型？",
+  "options": [
+   "干型",
+   "半干型",
+   "半甜型",
+   "甜型"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "元红酒是绍兴黄酒中最干的类型，含糖量最低（15g/L以下），属于干型黄酒。其他类型依次为加饭（半干）、善酿（半甜）、香雪（甜）。",
+  "tags": [
+   "酒文化",
+   "黄酒",
+   "绍兴"
+  ]
+ },
+ {
+  "id": "q_s6_king_0003",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'巴洛克'建筑风格起源于哪个国家？",
+  "options": [
+   "法国",
+   "意大利",
+   "德国",
+   "西班牙"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "巴洛克风格起源于16世纪末的意大利罗马，以戏剧性光影、曲线动感和华丽装饰为特征，后传遍欧洲。圣彼得大教堂前的广场柱廊是典型巴洛克作品。",
+  "tags": [
+   "建筑",
+   "巴洛克",
+   "意大利"
+  ]
+ },
+ {
+  "id": "q_s6_king_0004",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国神话中'穷奇'的形象特征是？",
+  "options": [
+   "如虎有翼",
+   "如牛一角",
+   "如犬有鳞",
+   "如蛇四足"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "据《山海经》记载，穷奇形如虎而生翼，能食人，听到人斗则食直者，闻人忠信则啮其鼻，是上古四凶之一。",
+  "tags": [
+   "中国神话",
+   "穷奇",
+   "山海经",
+   "四凶"
+  ]
+ },
+ {
+  "id": "q_s6_king_0005",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'信息架构'(Information Architecture)的核心目标是？",
+  "options": [
+   "视觉美观",
+   "组织和标注信息以提升可寻性",
+   "增加页面交互','提升加载速度"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "信息架构的核心是合理组织、标注和结构化信息，使用户能高效地找到所需内容，是用户体验设计的基础环节。",
+  "tags": [
+   "UX设计",
+   "信息架构",
+   "用户体验"
+  ]
+ },
+ {
+  "id": "q_s6_king_0006",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "日本'节分'(Setsubun)习俗中'撒豆'时喊的口号是？",
+  "options": [
+   "鬼は外、福は内（鬼出去，福进来）",
+   "万福来",
+   "驱鬼招福",
+   "福豆进门"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "节分撒豆时喊'鬼は外、福は内'（Oni wa soto, Fuku wa uchi），意为'鬼出去，福进来'，驱邪纳福，是日本立春前的传统习俗。",
+  "tags": [
+   "外国节日",
+   "节分",
+   "日本"
+  ]
+ },
+ {
+  "id": "q_s6_king_0007",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国'绍兴酒'中'善酿'的酿造特点是？",
+  "options": [
+   "以新酒代水酿制",
+   "陈放十年以上",
+   "加入药材",
+   "蒸馏提纯"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "善酿酒以储存2-3年的陈元红酒代替水来酿造，属于半甜型黄酒，因以酒代水发酵，酒体醇厚甘甜，含糖量较高。",
+  "tags": [
+   "酒文化",
+   "黄酒",
+   "善酿",
+   "绍兴"
+  ]
+ },
+ {
+  "id": "q_s6_king_0008",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'圣索菲亚大教堂'在历史上曾经历哪三种宗教用途的变迁？",
+  "options": [
+   "基督教→伊斯兰教→博物馆",
+   "基督教→犹太教→伊斯兰教",
+   "异教→基督教→伊斯兰教",
+   "基督教→伊斯兰教→犹太教"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "圣索菲亚大教堂于537年作为东正教大教堂建成，1453年君士坦丁堡陷落后改为清真寺，1934年改为博物馆，2020年再次改为清真寺。",
+  "tags": [
+   "建筑",
+   "圣索菲亚大教堂",
+   "伊斯坦布尔"
+  ]
+ },
+ {
+  "id": "q_s6_king_0009",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "希腊神话中'厄洛斯'(Eros)与罗马神话中'丘比特'(Cupid)的关系是？",
+  "options": [
+   "完全不同的神",
+   "同一神祇的希腊和罗马名称",
+   "父子关系",
+   "敌对关系"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "厄洛斯是希腊神话中的爱神，罗马神话将其对应为丘比特，二者是同一爱神在不同神话体系中的名称，均以弓箭引发爱情。",
+  "tags": [
+   "希腊神话",
+   "罗马神话",
+   "丘比特"
+  ]
+ },
+ {
+  "id": "q_s6_king_0010",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'瑞士风格'的标志性字体Helvetica最初由谁设计？",
+  "options": [
+   "马克斯·米丁格",
+   "阿德里安·弗鲁提格",
+   "埃里克·斯皮克曼",
+   "赫尔曼·察普夫"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "Helvetica由马克斯·米丁格于1957年设计，后由Haas铸字厂和Stempel铸字厂联合推出。它是现代主义设计的标志性无衬线字体。",
+  "tags": [
+   "字体设计",
+   "Helvetica",
+   "瑞士风格"
+  ]
+ },
+ {
+  "id": "q_s6_king_0011",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国'八卦'中代表'水'的卦象是？",
+  "options": [
+   "坎(☵)",
+   "离(☲)",
+   "震(☳)",
+   "巽(☴)"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "坎卦卦象为☵（两阴夹一阳），代表水。离(☲)代表火，震(☳)代表雷，巽(☴)代表风。",
+  "tags": [
+   "传统文化",
+   "八卦",
+   "易经"
+  ]
+ },
+ {
+  "id": "q_s6_king_0012",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'汝窑'瓷器的标志性釉色是？",
+  "options": [
+   "天青色",
+   "梅子青','宝石红','象牙白"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "汝窑以'天青色'釉著称，传说宋徽宗梦见雨后天空的颜色，要求烧制'雨过天青云破处'的釉色，汝窑天青釉由此成为千古绝唱。",
+  "tags": [
+   "传统手工艺",
+   "汝窑",
+   "宋代",
+   "瓷器"
+  ]
+ },
+ {
+  "id": "q_s6_king_0013",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'帕特农神庙'采用了哪种视觉修正手法来消除视错觉？",
+  "options": [
+   "柱身微凸和柱列向内倾斜",
+   "全部涂红色','增加柱间距','使用弧形山墙"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "帕特农神庙采用了精密的视觉修正：柱身微凸(entasis)、柱列向内倾斜、台基微凸等，以抵消人眼视错觉使建筑看起来更完美笔直。",
+  "tags": [
+   "建筑",
+   "古希腊",
+   "帕特农神庙"
+  ]
+ },
+ {
+  "id": "q_s6_king_0014",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "藏传佛教'萨嘎达瓦节'纪念的是？",
+  "options": [
+   "佛陀诞辰",
+   "佛陀诞辰、成道和涅槃",
+   "佛陀传法",
+   "佛陀降魔"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "萨嘎达瓦节在藏历四月十五日，藏传佛教认为这一天同时是佛陀的诞辰、成道和涅槃日，是藏传佛教最隆重的节日之一。",
+  "tags": [
+   "宗教节日",
+   "萨嘎达瓦",
+   "藏传佛教"
+  ]
+ },
+ {
+  "id": "q_s6_king_0015",
+  "stage": "king",
+  "category": "life",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国'白酒'固态发酵法中最核心的发酵剂是？",
+  "options": [
+   "酵母菌",
+   "大曲",
+   "葡萄酒酵母",
+   "乳酸菌"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "大曲是中国白酒固态发酵法的核心，以小麦、大麦等为原料制成曲块，内含丰富的微生物菌群（霉菌、酵母菌、细菌等），是白酒风味形成的灵魂。",
+  "tags": [
+   "酒文化",
+   "白酒",
+   "大曲",
+   "酿造"
+  ]
+ },
+ {
+  "id": "q_s6_king_0016",
+  "stage": "king",
+  "category": "geo",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'科尔多瓦清真寺-大教堂'最显著的建筑特征是？",
+  "options": [
+   "红白双色拱门",
+   "金色穹顶",
+   "彩色玻璃窗",
+   "石柱森林"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "科尔多瓦清真寺-大教堂最显著的特征是红白双色马蹄形拱门，由交替的红砖和白色石块构成，营造出无限延伸的视觉效果。",
+  "tags": [
+   "建筑",
+   "科尔多瓦",
+   "西班牙"
+  ]
+ },
+ {
+  "id": "q_s6_king_0017",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "北欧神话中'尼伯龙根的指环'最初由谁锻造？",
+  "options": [
+   "奥丁",
+   "侏儒安德瓦利",
+   "洛基",
+   "尼德霍格"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "尼伯龙根的指环最初由侏儒安德瓦利(Andvari)锻造，后被洛基强行夺走。指环带有诅咒，拥有者终将遭遇灾祸。瓦格纳的歌剧《尼伯龙根的指环》即以此为题材。",
+  "tags": [
+   "北欧神话",
+   "尼伯龙根",
+   "指环"
+  ]
+ },
+ {
+  "id": "q_s6_king_0018",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'黄金螺旋'的数学基础是？",
+  "options": [
+   "斐波那契数列",
+   "圆周率π",
+   "自然对数e",
+   "欧拉公式"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "黄金螺旋基于斐波那契数列，该数列相邻两项之比趋近黄金比例(约1.618)，黄金螺旋是黄金矩形的对数螺旋。",
+  "tags": [
+   "设计美学",
+   "黄金螺旋",
+   "斐波那契"
+  ]
+ },
+ {
+  "id": "q_s6_king_0019",
+  "stage": "king",
+  "category": "literature",
+  "type": "single",
+  "difficulty": 6,
+  "question": "中国古代'九鼎'传说由谁铸造？",
+  "options": [
+   "黄帝",
+   "大禹",
+   "商汤",
+   "周武王"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "传说大禹治水后将天下分为九州，令九州进贡青铜铸造九鼎，鼎上刻有各州山川物产，九鼎由此成为国家政权的象征。",
+  "tags": [
+   "传统文化",
+   "九鼎",
+   "大禹"
+  ]
+ },
+ {
+  "id": "q_s6_king_0020",
+  "stage": "king",
+  "category": "history",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'徽墨'的主要原料和特征是？",
+  "options": [
+   "松烟和桐油制墨，以'落纸如漆'著称",
+   "竹炭制墨','矿物颜料制墨','植物汁液制墨"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "徽墨产于安徽徽州，以松烟、桐油烟为主要原料，配以胶、香料等辅佐材料，以'落纸如漆、万载存真'著称，是文房四宝之一。",
+  "tags": [
+   "传统手工艺",
+   "徽墨",
+   "文房四宝",
+   "非遗"
+  ]
+ },
+ {
+  "id": "q_s6_king_0021",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "single",
+  "difficulty": 6,
+  "question": "'格式塔心理学'(Gestalt)在设计中主要应用于？",
+  "options": [
+   "色彩搭配",
+   "视觉分组和感知组织原则",
+   "字体选择",
+   "代码优化"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "格式塔心理学提出接近性、相似性、连续性、闭合性等感知组织原则，广泛应用于UI/平面设计中的视觉分组、信息层级和界面布局。",
+  "tags": [
+   "设计心理学",
+   "格式塔",
+   "视觉感知"
+  ]
+ },
+ {
+  "id": "q_s6_king_0022",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是中国传统节日中与'祭祀亡灵'相关的节日？",
+  "options": [
+   "清明节",
+   "中元节",
+   "寒衣节",
+   "除夕",
+   "上巳节"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation": "清明节扫墓祭祖、中元节（七月十五）祭亡魂、寒衣节（十月初一）焚纸衣祭亡灵，三者并称中国三大'鬼节'；除夕和上巳节不以祭亡灵为核心。",
+  "tags": [
+   "传统节日",
+   "祭祀",
+   "民俗"
+  ]
+ },
+ {
+  "id": "q_s6_king_0023",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些因素会影响葡萄酒的最终风味？",
+  "options": [
+   "葡萄品种",
+   "风土(Terroir)",
+   "橡木桶陈酿",
+   "发酵温度",
+   "酒瓶颜色"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "葡萄品种、风土（土壤气候）、橡木桶陈酿和发酵温度都会显著影响葡萄酒风味；酒瓶颜色主要影响避光保存，不直接影响风味。",
+  "tags": [
+   "酒文化",
+   "葡萄酒",
+   "风味因素"
+  ]
+ },
+ {
+  "id": "q_s6_king_0024",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'拜占庭建筑'的典型特征？",
+  "options": [
+   "中央穹顶",
+   "帆拱(Pendentive)",
+   "马赛克镶嵌画",
+   "飞扶壁",
+   "彩色大理石"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "中央穹顶、帆拱、马赛克镶嵌画和彩色大理石是拜占庭建筑特征；飞扶壁是哥特式建筑特征，不属于拜占庭。",
+  "tags": [
+   "建筑",
+   "拜占庭",
+   "建筑风格"
+  ]
+ },
+ {
+  "id": "q_s6_king_0025",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是北欧神话中'诸神的黄昏'(Ragnarök)中的关键事件？",
+  "options": [
+   "芬里尔挣脱锁链吞噬奥丁",
+   "耶梦加得掀起巨浪",
+   "苏尔特尔纵火烧毁世界",
+   "洛基率亡灵大军进攻",
+   "宙斯陨落"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "芬里尔吞噬奥丁、耶梦加得毒龙掀起洪水、火巨人苏尔特尔纵火烧毁世界、洛基率冥界船队进攻，都是诸神黄昏的关键事件；宙斯是希腊神话，不在此列。",
+  "tags": [
+   "北欧神话",
+   "诸神的黄昏"
+  ]
+ },
+ {
+  "id": "q_s6_king_0026",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'有意识设计'(Conscious Design)的核心理念？",
+  "options": [
+   "包容性设计",
+   "可持续性",
+   "情感化设计",
+   "计划报废",
+   "文化尊重"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "包容性、可持续性、情感化设计和文化尊重都是有意识设计的核心理念；'计划报废'是有意缩短产品寿命，与之相反。",
+  "tags": [
+   "设计理念",
+   "有意识设计",
+   "可持续"
+  ]
+ },
+ {
+  "id": "q_s6_king_0027",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是中国古代'二十八宿'中属于'东方青龙'的星宿？",
+  "options": [
+   "角",
+   "亢",
+   "氐",
+   "房",
+   "心"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "东方青龙七宿为角、亢、氐、房、心、尾、箕。五个选项全部属于东方青龙七宿。",
+  "tags": [
+   "传统文化",
+   "二十八宿",
+   "天文"
+  ]
+ },
+ {
+  "id": "q_s6_king_0028",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'宋代五大名窑'？",
+  "options": [
+   "汝窑",
+   "官窑",
+   "哥窑",
+   "钧窑",
+   "定窑"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "汝窑、官窑、哥窑、钧窑、定窑合称宋代五大名窑，代表了宋代瓷器艺术的最高成就。五个选项全部正确。",
+  "tags": [
+   "传统手工艺",
+   "五大名窑",
+   "宋代",
+   "瓷器"
+  ]
+ },
+ {
+  "id": "q_s6_king_0029",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'现代主义设计'的核心理念？",
+  "options": [
+   "形式追随功能",
+   "标准化和批量生产",
+   "去除多余装饰",
+   "融合历史风格",
+   "理性主义"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "形式追随功能、标准化批量生产、去除装饰和理性主义都是现代主义核心；'融合历史风格'是后现代主义的主张，与现代主义相反。",
+  "tags": [
+   "设计史",
+   "现代主义",
+   "设计理念"
+  ]
+ },
+ {
+  "id": "q_s6_king_0030",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是日本重要的传统节日或行事？",
+  "options": [
+   "七五三",
+   "节分",
+   "成人之日",
+   "樱花祭(Hanami)",
+   "排灯节"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "七五三、节分、成人之日和赏樱花(Hanami)都是日本传统行事；排灯节是印度教节日，不属于日本。",
+  "tags": [
+   "外国节日",
+   "日本",
+   "传统行事"
+  ]
+ },
+ {
+  "id": "q_s6_king_0031",
+  "stage": "king",
+  "category": "life",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是意大利浓缩咖啡(Espresso)的传统变体饮品？",
+  "options": [
+   "Macchiato",
+   "Cappuccino",
+   "Americano",
+   "Matcha Latte",
+   "Lungo"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "Macchiato（浓缩+奶泡）、Cappuccino（浓缩+蒸汽奶+奶泡）、Americano（浓缩+热水）和Lungo（长萃取浓缩）都以Espresso为基底；Matcha Latte以抹茶为基底。",
+  "tags": [
+   "咖啡文化",
+   "Espresso",
+   "意式咖啡"
+  ]
+ },
+ {
+  "id": "q_s6_king_0032",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些建筑属于'伊斯兰建筑'的杰作？",
+  "options": [
+   "泰姬陵",
+   "阿尔罕布拉宫",
+   "蓝色清真寺(苏丹艾哈迈德清真寺)",
+   "圣家堂",
+   "科尔多瓦大清真寺"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "泰姬陵、阿尔罕布拉宫、蓝色清真寺和科尔多瓦大清真寺都是伊斯兰建筑杰作；圣家堂是高迪设计的天主教堂。",
+  "tags": [
+   "建筑",
+   "伊斯兰建筑",
+   "世界遗产"
+  ]
+ },
+ {
+  "id": "q_s6_king_0033",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些神话故事涉及'人类用火'的主题？",
+  "options": [
+   "普罗米修斯盗火",
+   "燧人氏钻木取火",
+   "夸父追日",
+   "祝融授火",
+   "女娲补天"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "普罗米修斯为人类盗火、燧人氏钻木取火和祝融授火都直接涉及人类用火的起源；夸父追日是追逐太阳，女娲补天是补天止灾，与火的获取无直接关联。",
+  "tags": [
+   "神话",
+   "用火",
+   "中外神话"
+  ]
+ },
+ {
+  "id": "q_s6_king_0034",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'色彩心理学'中公认的冷暖色对应关系？",
+  "options": [
+   "红色-暖色",
+   "蓝色-冷色",
+   "绿色-中性色",
+   "橙色-最暖色",
+   "紫色-暖色"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "红和橙属暖色，蓝属冷色，绿为中性色；紫色偏向冷色而非暖色。橙、红、黄是暖色光谱，蓝、紫是冷色端。",
+  "tags": [
+   "色彩理论",
+   "色彩心理",
+   "设计基础"
+  ]
+ },
+ {
+  "id": "q_s6_king_0035",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是《易经》中的核心概念？",
+  "options": [
+   "阴阳",
+   "八卦",
+   "五行",
+   "太极",
+   "六十四卦"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "阴阳、八卦、五行、太极和六十四卦都是《易经》的核心概念，构成了中国传统哲学的基础体系。五个选项全部正确。",
+  "tags": [
+   "传统文化",
+   "易经",
+   "哲学"
+  ]
+ },
+ {
+  "id": "q_s6_king_0036",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是中国'非物质文化遗产'中的传统手工艺？",
+  "options": [
+   "苏绣",
+   "景德镇手工制瓷",
+   "宣纸制作",
+   "南京云锦",
+   "木活字印刷"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "explanation": "苏绣、景德镇手工制瓷、宣纸制作技艺、南京云锦和木活字印刷术均已被列入联合国或国家级非物质文化遗产名录。五个选项全部正确。",
+  "tags": [
+   "非遗",
+   "传统手工艺"
+  ]
+ },
+ {
+  "id": "q_s6_king_0037",
+  "stage": "king",
+  "category": "entertainment",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'字体排印学'(Typography)的基本原则？",
+  "options": [
+   "对比(Contrast)",
+   "重复(Repetition)",
+   "对齐(Alignment)",
+   "亲密性(Proximity)",
+   "渐变(Gradient)"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "对比、重复、对齐和亲密性是设计四大原则（CRAP原则），也是字体排印的基本原则；渐变是视觉设计手法，不属于排印四大原则。",
+  "tags": [
+   "排版设计",
+   "字体",
+   "设计原则"
+  ]
+ },
+ {
+  "id": "q_s6_king_0038",
+  "stage": "king",
+  "category": "history",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是基督教的重要节日？",
+  "options": [
+   "圣诞节",
+   "复活节",
+   "万圣节(诸圣节)",
+   "开斋节",
+   "圣灵降临节"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "圣诞节、复活节、万圣节（诸圣日前夜）和圣灵降临节都是基督教节日；开斋节是伊斯兰教节日。",
+  "tags": [
+   "宗教节日",
+   "基督教"
+  ]
+ },
+ {
+  "id": "q_s6_king_0039",
+  "stage": "king",
+  "category": "geo",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些是'联合国教科文组织创意城市网络'涉及的领域？",
+  "options": [
+   "设计之都",
+   "美食之都",
+   "手工艺与民间艺术之都",
+   "电影之都",
+   "金融之都"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "explanation": "设计、美食、手工艺与民间艺术、电影、文学、音乐和媒体艺术都是UNESCO创意城市网络的领域；金融不是该网络的分类领域。",
+  "tags": [
+   "UNESCO",
+   "创意城市",
+   "文化"
+  ]
+ },
+ {
+  "id": "q_s6_king_0040",
+  "stage": "king",
+  "category": "literature",
+  "type": "multi",
+  "difficulty": 6,
+  "question": "以下哪些神话传说中的生物或物品具有'不死'或'永生'的主题？",
+  "options": [
+   "凤凰涅槃",
+   "蟠桃",
+   "不死药",
+   "金苹果",
+   "青春苹果(伊敦的苹果)"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation": "凤凰涅槃重生、蟠桃延寿、不死药致永生和伊敦的青春苹果（北欧神话，使诸神保持年轻）都涉及永生主题；金苹果（希腊神话）是纷争之源，与永生无关。",
+  "tags": [
+   "神话",
+   "永生",
+   "中外神话"
+  ]
+ }
+]
