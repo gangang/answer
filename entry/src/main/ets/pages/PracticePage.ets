@@ -57,7 +57,7 @@ struct PracticePage {
   }
 
   private async startPractice(): Promise<void> {
-    await this.questionRepo.load();
+    await this.questionRepo.loadAllSeasons();
     if (this.isWrongMode) {
       this.questionList = this.questionRepo.getQuestionsByIds(this.wrongIds);
     } else {

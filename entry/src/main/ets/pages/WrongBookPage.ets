@@ -20,7 +20,7 @@ struct WrongBookPage {
   private questionRepo: QuestionRepository = QuestionRepository.getInstance();
 
   async aboutToAppear(): Promise<void> {
-    await this.questionRepo.load();
+    await this.questionRepo.loadAllSeasons();
     const items = await ProgressManager.getInstance().getWrongBook();
     const ids: string[] = [];
     for (const item of items) {
@@ -31,7 +31,7 @@ struct WrongBookPage {
     for (const q of questions) {
       this.questionMap.set(q.id, q);
     }
-    // 仅保留当前题库中仍存在的题目(赛季切换后的历史错题无法重练,过滤掉)
+    // 全赛季题库匹配，历史赛季错题也可重练；仅过滤极端情况下找不到的记录
     this.items = items.filter((it: WrongItem) => this.questionMap.has(it.questionId));
     this.loading = false;
   }

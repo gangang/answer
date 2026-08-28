@@ -16,7 +16,7 @@ export struct PracticeTab {
   private questionRepo: QuestionRepository = QuestionRepository.getInstance();
 
   async aboutToAppear(): Promise<void> {
-    await this.questionRepo.load();
+    await this.questionRepo.loadAllSeasons();
     const counts: number[] = [];
     for (const cat of ALL_CATEGORIES) {
       counts.push(this.questionRepo.getCategoryCount(cat));

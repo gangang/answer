@@ -59,7 +59,7 @@ struct Index {
       TabContent() {
         HomeTab()
       }
-      .tabBar(this.TabBarBuilder('闯关', '🗺️', 0))
+      .tabBar(this.TabBarBuilder('首页', '🗺️', 0))
 
       TabContent() {
         PracticeTab()
