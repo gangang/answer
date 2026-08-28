@@ -4,10 +4,12 @@
  */
 import { UserProgress, UserProfile } from '../model/UserProgress';
 import { SeasonInfo } from '../model/SeasonInfo';
+import { Question } from '../model/Question';
+import { WrongItem } from '../model/AnswerRecord';
 import { StageConfig, getStageById, getNextStage } from '../model/Stage';
 import { SeasonManager } from '../data/SeasonManager';
 import { ProgressStore } from '../data/ProgressStore';
-import { DAILY_REVIVE_CARDS, SHARE_REVIVE_CARDS } from '../utils/Constants';
+import { DAILY_REVIVE_CARDS, SHARE_REVIVE_CARDS, MAX_ANSWER_RECORDS } from '../utils/Constants';
 
 /** applyCorrect 返回值 */
 interface ApplyCorrectResult {
@@ -134,5 +136,69 @@ export class ProgressManager {
   /** 立即落盘赛季信息 */
   flushSeason(s: SeasonInfo): void {
     ProgressStore.getInstance().saveSeasonInfo(s);
+  }
+
+  /**
+   * 记录一条答题明细（错题本/学习报告数据源）
+   * 追加到 answer_records，超出容量截断最旧记录
+   */
+  async recordAnswer(question: Question, correct: boolean, timeSpent: number): Promise<void> {
+    const store = ProgressStore.getInstance();
+    const records = await store.loadAnswerRecords();
+    records.push({
+      questionId: question.id,
+      correct: correct,
+      category: question.category,
+      date: SeasonManager.getToday(),
+      timeSpent: timeSpent
+    });
+    const overflow = records.length - MAX_ANSWER_RECORDS;
+    const trimmed = overflow > 0 ? records.slice(overflow) : records;
+    await store.saveAnswerRecords(trimmed);
+  }
+
+  /**
+   * 错题本：从答题明细聚合错题（过滤已掌握），按错误次数降序
+   */
+  async getWrongBook(): Promise<WrongItem[]> {
+    const store = ProgressStore.getInstance();
+    const records = await store.loadAnswerRecords();
+    const mastered = await store.loadMasteredIds();
+    const map: Map<string, WrongItem> = new Map<string, WrongItem>();
+    for (const r of records) {
+      if (r.correct || mastered.includes(r.questionId)) {
+        continue;
+      }
+      const existing = map.get(r.questionId);
+      if (existing) {
+        existing.wrongCount++;
+        if (r.date > existing.lastWrongDate) {
+          existing.lastWrongDate = r.date;
+        }
+      } else {
+        const item: WrongItem = {
+          questionId: r.questionId,
+          wrongCount: 1,
+          lastWrongDate: r.date,
+          category: r.category
+        };
+        map.set(r.questionId, item);
+      }
+    }
+    const list: WrongItem[] = Array.from(map.values());
+    list.sort((a: WrongItem, b: WrongItem) => b.wrongCount - a.wrongCount);
+    return list;
+  }
+
+  /**
+   * 标记题目已掌握（移出错题本）
+   */
+  async markMastered(questionId: string): Promise<void> {
+    const store = ProgressStore.getInstance();
+    const mastered = await store.loadMasteredIds();
+    if (!mastered.includes(questionId)) {
+      mastered.push(questionId);
+      await store.saveMasteredIds(mastered);
+    }
   }
 }

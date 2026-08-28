@@ -1,45 +1,29 @@
 import { ColorTheme } from '../utils/ColorTheme';
 
 /**
- * 首页 - 段位地图
+ * 首页 Tab - 段位地图
  */
 import { STAGES, getStageById, StageConfig } from '../model/Stage';
-import { UserProgress, UserProfile } from '../model/UserProgress';
+import { UserProgress } from '../model/UserProgress';
 import { SeasonInfo } from '../model/SeasonInfo';
-import { SettingsDialog } from '../components/SettingsDialog';
-import { EditProfileDialog } from '../components/EditProfileDialog';
-import { AboutDialog } from '../components/AboutDialog';
-import { SeasonStartDialog } from '../components/SeasonStartDialog';
-import { ColorUtil } from '../utils/ColorUtil';
+import { SeasonStartDialog } from './SeasonStartDialog';
 import { WindowUtil } from '../utils/WindowUtil';
-import { ProgressStore } from '../data/ProgressStore';
 import { router, AppStorageV2 } from '@kit.ArkUI';
 import { common } from '@kit.AbilityKit';
 
 /** hero-bg 大致高度，用于滚动渐变插值阈值 */
 const HERO_HEIGHT = 320;
 
-@Entry
 @ComponentV2
-struct HomePage {
+export struct HomeTab {
   @Local progress: UserProgress = AppStorageV2.connect(UserProgress, 'progress', () => new UserProgress())!;
-  @Local profile: UserProfile = AppStorageV2.connect(UserProfile, 'profile', () => new UserProfile())!;
   @Local seasonInfo: SeasonInfo = AppStorageV2.connect(SeasonInfo, 'seasonInfo', () => new SeasonInfo())!;
   @Local statusBarHeight: number = AppStorage.get<number>('statusBarHeight') ?? 0;
-  @Local headerProgress: number = 0;
   @Local isHeaderLight: boolean = false;
-  @Local showSettings: boolean = false;
-  @Local showEdit: boolean = false;
-  @Local showAbout: boolean = false;
   @Local showSeasonDialog: boolean = false;
 
   aboutToAppear(): void {
     this.showSeasonDialog = this.seasonInfo.isNewSeason;
-  }
-
-  onPageShow(): void {
-    WindowUtil.setStatusBarColor(getContext(this) as common.UIAbilityContext,
-      this.headerProgress > 0.5 ? ColorTheme.TEXT : '#ffffff');
   }
 
   private getStageStatus(stage: StageConfig): string {
@@ -78,49 +62,7 @@ struct HomePage {
   build() {
     Stack() {
       Column() {
-        // ====== 顶部固定栏（背景/文字随滚动渐变）======
-        Row() {
-          Row({ space: 10 }) {
-            Text(this.profile.avatar)
-              .fontSize(22)
-              .width(42).height(42)
-              .textAlign(TextAlign.Center)
-              .borderRadius(21)
-              .borderWidth(2.5)
-              .borderColor(ColorUtil.lerpColor('#d4c5fa', '#d9d4f0', this.headerProgress))
-              .backgroundColor(ColorUtil.lerpColor('#9f86ee', '#f0eef7', this.headerProgress))
-            Column() {
-              Text(this.profile.name)
-                .fontSize(15)
-                .fontWeight(FontWeight.Bold)
-                .fontColor(ColorUtil.lerpColor('#ffffff', ColorTheme.TEXT, this.headerProgress))
-              Text('点击修改 ›')
-                .fontSize(11)
-                .fontColor(ColorUtil.lerpColor('#d4c5fa', ColorTheme.TEXT_MUTED, this.headerProgress))
-            }
-            .alignItems(HorizontalAlign.Start)
-          }
-          .onClick(() => { this.showEdit = true; })
-
-          Text('⚙')
-            .fontSize(20)
-            .fontColor(ColorUtil.lerpColor('#ffffff', ColorTheme.PRIMARY, this.headerProgress))
-            .width(40).height(40)
-            .textAlign(TextAlign.Center)
-            .borderRadius(20)
-            .backgroundColor(ColorUtil.lerpColor('#9f86ee', '#f0eef7', this.headerProgress))
-            .onClick(() => { this.showSettings = true; })
-        }
-        .width('100%')
-        .justifyContent(FlexAlign.SpaceBetween)
-        .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP])
-        .padding({ left: 20, right: 20, top: this.statusBarHeight + 14, bottom: 14 })
-        .backgroundColor(ColorUtil.lerpColor(ColorTheme.PRIMARY, ColorTheme.BG, this.headerProgress))
-        .shadow(this.headerProgress > 0.5
-          ? { radius: 8, color: 'rgba(108,78,224,0.15)', offsetX: 0, offsetY: 2 }
-          : { radius: 0, color: 'rgba(0,0,0,0)', offsetX: 0, offsetY: 0 })
-
-        // ====== 滚动区 ======
+        // ====== 滚动区（赛季条置顶）======
         Scroll() {
           Column() {
             // ====== hero-bg 渐变区 ======
@@ -240,7 +182,7 @@ struct HomePage {
               .margin({ bottom: 28 })
             }
             .width('100%')
-            .padding({ left: 20, right: 20, top: 20, bottom: 28 })
+            .padding({ left: 20, right: 20, top: this.statusBarHeight + 20, bottom: 28 })
             .borderRadius({ bottomLeft: 28, bottomRight: 28 })
             .linearGradient({
               angle: 180,
@@ -270,7 +212,6 @@ struct HomePage {
         }
         .onScroll((xOffset: number, yOffset: number) => {
           const p = Math.max(0, Math.min(1, yOffset / HERO_HEIGHT));
-          this.headerProgress = p;
           const shouldBeLight = p > 0.5;
           if (shouldBeLight !== this.isHeaderLight) {
             this.isHeaderLight = shouldBeLight;
@@ -285,24 +226,6 @@ struct HomePage {
       .width('100%')
       .height('100%')
 
-      SettingsDialog({
-        show: this.showSettings,
-        onClose: () => { this.showSettings = false; },
-        onAbout: () => { this.showSettings = false; setTimeout(() => { this.showAbout = true; }, 200); }
-      })
-      EditProfileDialog({
-        show: this.showEdit,
-        currentName: this.profile.name,
-        currentAvatar: this.profile.avatar,
-        onClose: () => { this.showEdit = false; },
-        onSave: (name: string, avatar: string) => {
-          this.profile.name = name;
-          this.profile.avatar = avatar;
-          ProgressStore.getInstance().saveProfile(this.profile);
-          this.showEdit = false;
-        }
-      })
-      AboutDialog({ show: this.showAbout, onClose: () => { this.showAbout = false; } })
       SeasonStartDialog({
         show: this.showSeasonDialog,
         seasonInfo: this.seasonInfo,
@@ -399,4 +322,4 @@ struct HomePage {
   }
 }
 
-export default HomePage;
+export default HomeTab;

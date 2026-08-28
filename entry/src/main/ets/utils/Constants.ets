@@ -85,3 +85,12 @@ export const KEY_SEASON_INFO = 'season_info';
 
 /** 赛季历史记录 key */
 export const KEY_SEASON_HISTORIES = 'season_histories';
+
+/** 答题明细记录 key */
+export const KEY_ANSWER_RECORDS = 'answer_records';
+
+/** 答题明细容量上限(超出截断最旧记录) */
+export const MAX_ANSWER_RECORDS = 2000;
+
+/** 已掌握错题 ID 列表 key(错题本移出标记) */
+export const KEY_MASTERED_IDS = 'mastered_question_ids';

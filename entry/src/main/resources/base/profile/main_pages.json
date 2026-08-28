@@ -1,6 +1,8 @@
 {
   "src": [
-    "pages/HomePage",
-    "pages/AnswerPage"
+    "pages/Index",
+    "pages/AnswerPage",
+    "pages/PracticePage",
+    "pages/WrongBookPage"
   ]
 }

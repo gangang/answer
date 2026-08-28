@@ -127,6 +127,9 @@ struct AnswerPage {
   private onTimeout(): void {
     this.submitted = true;
     this.markAnswers();
+    if (this.currentQuestion) {
+      ProgressManager.getInstance().recordAnswer(this.currentQuestion, false, this.totalTime);
+    }
     setTimeout(() => {
       this.showFailDialog = true;
     }, 1000);
@@ -161,7 +164,9 @@ struct AnswerPage {
     this.stopTimer();
     this.markAnswers();
 
-    if (checkAnswer(this.currentQuestion, this.selectedOptions)) {
+    const isCorrect = checkAnswer(this.currentQuestion, this.selectedOptions);
+    ProgressManager.getInstance().recordAnswer(this.currentQuestion, isCorrect, this.totalTime - this.timeLeft);
+    if (isCorrect) {
       this.onCorrect();
     } else {
       setTimeout(() => {

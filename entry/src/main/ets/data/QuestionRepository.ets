@@ -79,6 +79,36 @@ export class QuestionRepository {
     return this.questions.filter((q: Question) => q.stage === stage).length;
   }
 
+  /** 获取指定分类的题量（当前赛季题库） */
+  getCategoryCount(category: Category): number {
+    return this.questions.filter((q: Question) => q.category === category).length;
+  }
+
+  /** 从指定分类随机抽取 count 道题（当前赛季题库） */
+  getQuestionsByCategory(category: Category, count: number): Question[] {
+    const filtered: Question[] = this.questions.filter((q: Question) => q.category === category);
+    const shuffled: Question[] = filtered.slice();
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const temp = shuffled[i];
+      shuffled[i] = shuffled[j];
+      shuffled[j] = temp;
+    }
+    return shuffled.slice(0, count);
+  }
+
+  /** 按题目 ID 列表查找题目（当前赛季题库，找不到的自动跳过，如赛季切换后的历史错题） */
+  getQuestionsByIds(ids: string[]): Question[] {
+    const list: Question[] = [];
+    for (const id of ids) {
+      const found = this.questions.find((q: Question) => q.id === id);
+      if (found) {
+        list.push(found);
+      }
+    }
+    return list;
+  }
+
   getRequiredCount(stage: StageId): number {
     return getStageById(stage).count;
   }

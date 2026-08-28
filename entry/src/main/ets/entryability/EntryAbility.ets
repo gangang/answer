@@ -19,6 +19,12 @@ export default class EntryAbility extends UIAbility {
       hilog.error(DOMAIN, 'AnswerApp', 'Failed to set colorMode. Cause: %{public}s', JSON.stringify(err));
     }
 
+    // 尽早同步创建数据层单例（仅持有 context，不做 IO）：
+    // Index 的 Tabs preloadItems 会在启动时预创建练习/我的 Tab，
+    // 其组件初始化会调用无参 getInstance()，若单例未建会拿到 null 导致题量统计失败
+    QuestionRepository.getInstance(this.context);
+    ProgressStore.getInstance(this.context);
+
     this.initData();
   }
 
@@ -89,7 +95,7 @@ export default class EntryAbility extends UIAbility {
   }
 
   onWindowStageCreate(windowStage: window.WindowStage): void {
-    windowStage.loadContent('pages/HomePage', async (err) => {
+    windowStage.loadContent('pages/Index', async (err) => {
       if (err.code) {
         hilog.error(DOMAIN, 'AnswerApp', 'Failed to load content. Cause: %{public}s', JSON.stringify(err));
         return;

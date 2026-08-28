@@ -5,7 +5,13 @@ import { preferences } from '@kit.ArkData';
 import { common } from '@kit.AbilityKit';
 import { UserProgress, UserProfile } from '../model/UserProgress';
 import { SeasonInfo, SeasonHistory } from '../model/SeasonInfo';
-import { PREFS_NAME, KEY_USER_PROFILE, KEY_USER_PROGRESS, KEY_SEASON_INFO, KEY_SEASON_HISTORIES } from '../utils/Constants';
+import { AnswerRecord, parseAnswerRecords, parseMasteredIds } from '../model/AnswerRecord';
+import { PREFS_NAME, KEY_USER_PROFILE, KEY_USER_PROGRESS, KEY_SEASON_INFO, KEY_SEASON_HISTORIES, KEY_ANSWER_RECORDS, KEY_MASTERED_IDS } from '../utils/Constants';
+
+/** 已掌握 ID 持久化结构 */
+interface MasteredIdsPayload {
+  ids: string[];
+}
 
 export class ProgressStore {
   private static instance: ProgressStore | null = null;
@@ -124,6 +130,53 @@ export class ProgressStore {
       await this.prefs.flush();
     } catch (e) {
       console.error(`[ProgressStore] Save season histories failed: ${JSON.stringify(e)}`);
+    }
+  }
+
+  async loadAnswerRecords(): Promise<AnswerRecord[]> {
+    if (!this.prefs) return [];
+    try {
+      const json = await this.prefs.get(KEY_ANSWER_RECORDS, '');
+      if (typeof json === 'string' && json.length > 0) {
+        return parseAnswerRecords(json);
+      }
+    } catch (e) {
+      console.error(`[ProgressStore] Load answer records failed: ${JSON.stringify(e)}`);
+    }
+    return [];
+  }
+
+  async saveAnswerRecords(records: AnswerRecord[]): Promise<void> {
+    if (!this.prefs) return;
+    try {
+      await this.prefs.put(KEY_ANSWER_RECORDS, JSON.stringify(records));
+      await this.prefs.flush();
+    } catch (e) {
+      console.error(`[ProgressStore] Save answer records failed: ${JSON.stringify(e)}`);
+    }
+  }
+
+  async loadMasteredIds(): Promise<string[]> {
+    if (!this.prefs) return [];
+    try {
+      const json = await this.prefs.get(KEY_MASTERED_IDS, '');
+      if (typeof json === 'string' && json.length > 0) {
+        return parseMasteredIds(json);
+      }
+    } catch (e) {
+      console.error(`[ProgressStore] Load mastered ids failed: ${JSON.stringify(e)}`);
+    }
+    return [];
+  }
+
+  async saveMasteredIds(ids: string[]): Promise<void> {
+    if (!this.prefs) return;
+    try {
+      const data: MasteredIdsPayload = { ids: ids };
+      await this.prefs.put(KEY_MASTERED_IDS, JSON.stringify(data));
+      await this.prefs.flush();
+    } catch (e) {
+      console.error(`[ProgressStore] Save mastered ids failed: ${JSON.stringify(e)}`);
     }
   }
 
