@@ -54,7 +54,7 @@ export struct MyTab {
             .borderRadius(20)
             .backgroundColor(ColorTheme.CARD)
             .shadow({ radius: 20, color: 'rgba(124,92,240,0.08)', offsetX: 0, offsetY: 4 })
-            .margin({ left: 20, right: 20, top: 0, bottom: 12 })
+            .margin({ left: 20, right: 20, top: 60, bottom: 12 })
             .onClick(() => { this.showEdit = true; })
 
             // ====== 统计条 ======
@@ -104,6 +104,13 @@ export struct MyTab {
                   console.error(`router pushUrl failed: ${JSON.stringify(e)}`);
                 }
               })
+              this.ListItem('🏆', '历史赛季', '各赛季成绩与学习报告', () => {
+                try {
+                  router.pushUrl({ url: 'pages/SeasonHistoryPage' });
+                } catch (e) {
+                  console.error(`router pushUrl failed: ${JSON.stringify(e)}`);
+                }
+              })
               this.ListItem('⚙️', '设置', '分类选择 / 权限说明', () => {
                 this.showSettings = true;
               })
@@ -113,11 +120,11 @@ export struct MyTab {
             }
             .width('100%')
             .margin({ left: 20, right: 20 })
-            .padding({ bottom: 150 })
           }
           .width('100%')
         }
         .scrollBar(BarState.Off)
+        .align(Alignment.TopStart)
         .layoutWeight(1)
         .width('100%')
       }

@@ -190,6 +190,7 @@ struct WrongBookPage {
           .padding({ left: 20, right: 20, top: 16, bottom: 120 })
         }
         .scrollBar(BarState.Off)
+        .align(Alignment.TopStart)
         .layoutWeight(1)
         .width('100%')
 

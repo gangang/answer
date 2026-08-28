@@ -5,11 +5,11 @@
 import { UserProgress, UserProfile } from '../model/UserProgress';
 import { SeasonInfo } from '../model/SeasonInfo';
 import { Question } from '../model/Question';
-import { WrongItem } from '../model/AnswerRecord';
+import { WrongItem, SeasonReport, CategoryStat } from '../model/AnswerRecord';
 import { StageConfig, getStageById, getNextStage } from '../model/Stage';
 import { SeasonManager } from '../data/SeasonManager';
 import { ProgressStore } from '../data/ProgressStore';
-import { DAILY_REVIVE_CARDS, SHARE_REVIVE_CARDS, MAX_ANSWER_RECORDS } from '../utils/Constants';
+import { DAILY_REVIVE_CARDS, SHARE_REVIVE_CARDS, MAX_ANSWER_RECORDS, ALL_CATEGORIES, Category } from '../utils/Constants';
 
 /** applyCorrect 返回值 */
 interface ApplyCorrectResult {
@@ -200,5 +200,43 @@ export class ProgressManager {
       mastered.push(questionId);
       await store.saveMasteredIds(mastered);
     }
+  }
+
+  /**
+   * 赛季学习报告：按日期范围（含边界）聚合答题明细，统计总量与各分类正确率
+   */
+  async getSeasonStats(startDate: string, endDate: string): Promise<SeasonReport> {
+    const records = await ProgressStore.getInstance().loadAnswerRecords();
+    const statMap: Map<Category, CategoryStat> = new Map<Category, CategoryStat>();
+    let total = 0;
+    let correct = 0;
+    for (const r of records) {
+      if (r.date < startDate || r.date > endDate) {
+        continue;
+      }
+      total++;
+      if (r.correct) {
+        correct++;
+      }
+      let stat = statMap.get(r.category);
+      if (!stat) {
+        const s: CategoryStat = { category: r.category, total: 0, correct: 0 };
+        stat = s;
+        statMap.set(r.category, s);
+      }
+      stat.total++;
+      if (r.correct) {
+        stat.correct++;
+      }
+    }
+    const categoryStats: CategoryStat[] = [];
+    for (const cat of ALL_CATEGORIES) {
+      const s = statMap.get(cat);
+      if (s && s.total > 0) {
+        categoryStats.push(s);
+      }
+    }
+    const report: SeasonReport = { total, correct, categoryStats };
+    return report;
   }
 }

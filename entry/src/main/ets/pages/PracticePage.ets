@@ -343,6 +343,7 @@ struct PracticePage {
           .width('100%')
         }
         .scrollBar(BarState.Off)
+        .align(Alignment.TopStart)
         .layoutWeight(1)
 
         // 吸底操作按钮

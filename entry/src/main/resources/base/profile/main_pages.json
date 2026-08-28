@@ -3,6 +3,8 @@
     "pages/Index",
     "pages/AnswerPage",
     "pages/PracticePage",
-    "pages/WrongBookPage"
+    "pages/WrongBookPage",
+    "pages/SeasonHistoryPage",
+    "pages/SeasonReportPage"
   ]
 }

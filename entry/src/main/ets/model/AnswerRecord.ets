@@ -68,3 +68,23 @@ export function parseMasteredIds(json: string): string[] {
   const obj = JSON.parse(json) as MasteredIdsData;
   return obj?.ids ? obj.ids.slice() : [];
 }
+
+/** 分类统计(赛季学习报告用) */
+export interface CategoryStat {
+  /** 分类 */
+  category: Category;
+  /** 该分类答题总数 */
+  total: number;
+  /** 该分类答对数 */
+  correct: number;
+}
+
+/** 赛季学习报告(按日期范围聚合答题明细) */
+export interface SeasonReport {
+  /** 答题总数 */
+  total: number;
+  /** 答对总数 */
+  correct: number;
+  /** 各分类统计(仅有数据的分类) */
+  categoryStats: CategoryStat[];
+}
