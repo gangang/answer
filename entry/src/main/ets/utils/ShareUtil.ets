@@ -33,15 +33,21 @@ export class ShareUtil {
 
   /** PixelMap 写成临时 PNG 文件并返回 file:// uri */
   static async pixelMapToUri(pixelMap: image.PixelMap, context: common.UIAbilityContext): Promise<string | null> {
-    let filePath: string = '';
     try {
-      filePath = `${context.cacheDir}/share_${Date.now()}.png`;
-      const file: fs.File = fs.openSync(filePath, fs.OpenMode.READ_WRITE | fs.OpenMode.CREATE);
+      const filePath: string = `${context.cacheDir}/share_${Date.now()}.png`;
       const packer: image.ImagePacker = image.createImagePacker();
-      const buffer: ArrayBuffer = await packer.packing(pixelMap, { format: 'image/png', quality: 100 });
-      fs.writeSync(file.fd, buffer);
-      fs.closeSync(file);
-      packer.release();
+      try {
+        const options: image.PackingOption = { format: 'image/png', quality: 100 };
+        const buffer: ArrayBuffer = await packer.packing(pixelMap, options);
+        const file: fs.File = await fs.open(filePath, fs.OpenMode.READ_WRITE | fs.OpenMode.CREATE);
+        try {
+          await fs.write(file.fd, buffer);
+        } finally {
+          await fs.close(file);
+        }
+      } finally {
+        await packer.release();
+      }
       return fileUri.getUriFromPath(filePath);
     } catch (e) {
       console.error(`[ShareUtil] pixelMapToUri failed: ${JSON.stringify(e)}`);
@@ -99,10 +105,13 @@ export class ShareUtil {
       promptAction.showToast({ message: '截图失败', duration: 2000 });
       return false;
     }
-    const ok = await ShareUtil.saveToGallery(context, pixelMap);
-    promptAction.showToast({ message: ok ? '已保存到相册' : '保存失败', duration: 2000 });
-    pixelMap.release();
-    return ok;
+    try {
+      const ok: boolean = await ShareUtil.saveToGallery(context, pixelMap);
+      promptAction.showToast({ message: ok ? '已保存到相册' : '保存失败', duration: 2000 });
+      return ok;
+    } finally {
+      await pixelMap.release();
+    }
   }
 
   /** 截图并调起系统分享面板；分享不可用时降级保存到相册 */
@@ -112,15 +121,18 @@ export class ShareUtil {
       promptAction.showToast({ message: '截图失败', duration: 2000 });
       return false;
     }
-    const ok = await ShareUtil.shareImage(context, pixelMap);
-    if (!ok) {
-      const saved = await ShareUtil.saveToGallery(context, pixelMap);
-      promptAction.showToast({
-        message: saved ? '系统分享不可用，已保存到相册' : '分享失败',
-        duration: 2000
-      });
+    try {
+      const ok: boolean = await ShareUtil.shareImage(context, pixelMap);
+      if (!ok) {
+        const saved: boolean = await ShareUtil.saveToGallery(context, pixelMap);
+        promptAction.showToast({
+          message: saved ? '系统分享不可用，已保存到相册' : '分享失败',
+          duration: 2000
+        });
+      }
+      return ok;
+    } finally {
+      await pixelMap.release();
     }
-    pixelMap.release();
-    return ok;
   }
 }
